@@ -1,0 +1,483 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261201-0@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T193000
+DTEND;TZID=America/New_York:20261201T213000
+SUMMARY:Doja Cat - Tour Ma Vie World Tour
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Doja brings the Tour Ma Vie spectacle to the Garden — one of 
+ 
+the biggest pop nights of the season. Tickets & info: https://www.ticketmas
+ 
+ter.com/doja-cat-tour-ma-vie-world-new-york-new-york-12-01-2026/event/3B006
+ 
+33A23FD3029
+URL:https://www.ticketmaster.com/doja-cat-tour-ma-vie-world-new-york-new-yo
+ 
+rk-12-01-2026/event/3B00633A23FD3029
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-1@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T200000
+DTEND;TZID=America/New_York:20261201T220000
+SUMMARY:LCD Soundsystem (16 and Over)
+LOCATION:Brooklyn Steel\, Greenpoint
+DESCRIPTION:The hometown dance-rock institution\, loud and loose in Greenpo
+ 
+int. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AA7e--
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7e--
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-2@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T193000
+DTEND;TZID=America/New_York:20261201T213000
+SUMMARY:New York Philharmonic: Rouvali Conducts Schubert’s Great Symphony
+LOCATION:David Geffen Hall\, Upper West Side-Lincoln Square
+DESCRIPTION:Schubert's ‘Great’ Ninth under Santtu-Matias Rouvali at Lin
+ 
+coln Center. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAZ-
+ 
+3f
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ-3f
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-3@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:Syd: Beard Tour
+LOCATION:Brooklyn Paramount\, Fort Greene
+DESCRIPTION:The Internet's frontwoman brings her smooth\, late-night R&B to
+ 
+ Fort Greene. Tickets & info: https://www.ticketmaster.com/syd-beard-tour-b
+ 
+rooklyn-new-york-12-01-2026/event/0000652B1DAFDDFA
+URL:https://www.ticketmaster.com/syd-beard-tour-brooklyn-new-york-12-01-202
+ 
+6/event/0000652B1DAFDDFA
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-4@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T193000
+DTEND;TZID=America/New_York:20261201T213000
+SUMMARY:Stand-up at Comedy Cellar (MacDougal Street): Jon Laster\, Rachel F
+ 
+einstein\, Geoff Chaser\, Jeff Bailey & more
+LOCATION:Comedy Cellar (MacDougal Street)\, Greenwich Village
+DESCRIPTION:Rachel Feinstein\, Jon Laster and more in the room where every 
+ 
+great comic has worked out material. Tickets & info: https://www.comedycell
+ 
+ar.com/reservations-newyork/?showid=1796153400
+URL:https://www.comedycellar.com/reservations-newyork/?showid=1796153400
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-5@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T193000
+DTEND;TZID=America/New_York:20261201T213000
+SUMMARY:Comedy Spotlight w/ Mark Normand and More! at Gotham Comedy Club
+LOCATION:Gotham Comedy Club\, Chelsea-Hudson Yards
+DESCRIPTION:Mark Normand headlines Gotham's spotlight showcase — sharp\, 
+ 
+fast\, and reliably hilarious. Tickets & info: https://gothamcomedyclub.com
+ 
+/events/comedy-spotlightmay11ktubby9
+URL:https://gothamcomedyclub.com/events/comedy-spotlightmay11ktubby9
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-6@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:Jeff Scheen Special Taping Featuring Jeff Arcuri
+LOCATION:littlefield\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Be in the room as Jeff Scheen tapes his special\, with Jeff Arc
+ 
+uri along for the ride. Tickets & info: https://www.eventbrite.com/e/jeff-s
+ 
+cheen-special-taping-featuring-jeff-arcuri-tickets-2000325996904
+URL:https://www.eventbrite.com/e/jeff-scheen-special-taping-featuring-jeff-
+ 
+arcuri-tickets-2000325996904
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-7@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T201000
+DTEND;TZID=America/New_York:20261201T221000
+SUMMARY:Raise The Red Lantern
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Zhang Yimou's ravishing 4K restoration of the Gong Li classic\,
+ 
+ held over through Thursday. Tickets & info: https://filmforum.org/film/rai
+ 
+se-the-red-lantern
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-8@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T213000
+DTEND;TZID=America/New_York:20261201T233000
+SUMMARY:Die Hard
+LOCATION:Nitehawk Cinema Williamsburg\, Williamsburg
+DESCRIPTION:The definitive December action movie\, with a drink in hand and
+ 
+ Nakatomi Plaza on screen. Tickets & info: https://nitehawkcinema.com/willi
+ 
+amsburg/movies/die-hard/
+URL:https://nitehawkcinema.com/williamsburg/movies/die-hard/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-9@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T180000
+DTEND;TZID=America/New_York:20261201T200000
+SUMMARY:Day With(out) Art 2026: seeds in a dying colony
+LOCATION:El Museo del Barrio\, East Harlem (South)
+DESCRIPTION:Four newly commissioned shorts on HIV\, colonialism\, and care 
+ 
+— free\, for World AIDS Day. Tickets & info: https://www.eventbrite.com/e
+ 
+/film-screening-day-without-art-2026-seeds-in-a-dying-colony-tickets-200321
+ 
+0065230
+URL:https://www.eventbrite.com/e/film-screening-day-without-art-2026-seeds-
+ 
+in-a-dying-colony-tickets-2003210065230
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-10@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T110000
+DTEND;TZID=America/New_York:20261201T130000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:The Rockettes' precision-kick holiday classic — the matinee i
+ 
+s the easy way in. Tickets & info: https://www.ticketmaster.com/christmas-s
+ 
+pectacular-starring-the-radio-city-new-york-new-york-12-01-2026/event/3C006
+ 
+457CF9F1FA9
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-01-2026/event/3C006457CF9F1FA9
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-11@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:A Christmas Carol
+LOCATION:Perelman Performing Arts Center\, Tribeca-Civic Center
+DESCRIPTION:Dickens' ghost story\, staged at the Perelman Center — a prop
+ 
+er start to December. Tickets & info: https://www.ticketmaster.com/event/Z7
+ 
+r9jZ1AAZyoa
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZyoa
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-12@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side-Linco
+ 
+ln Square
+DESCRIPTION:August Wilson's blues-soaked drama about dreams deferred\, at L
+ 
+incoln Center. Tickets & info: https://www.ticketmaster.com/august-wilsons-
+ 
+seven-guitars-new-york-new-york-12-01-2026/event/Z1r9uZruZqGZ1AvZo-8
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-01-2026/event/Z1r9uZruZqGZ1AvZo-8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-13@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T183000
+DTEND;TZID=America/New_York:20261201T203000
+SUMMARY:Latke Tasting & Dreidel Tournament at Essex Market!
+LOCATION:Essex Market\, Lower East Side
+DESCRIPTION:Crispy latkes\, a dreidel tournament\, and an Economy Candy pri
+ 
+ze tote — Chanukah comes early to Essex Market. Tickets & info: https://w
+ 
+ww.eventbrite.com/e/latke-tasting-dreidel-tournament-at-essex-market-ticket
+ 
+s-2004917218371
+URL:https://www.eventbrite.com/e/latke-tasting-dreidel-tournament-at-essex-
+ 
+market-tickets-2004917218371
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-14@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:Shuck Yea! and Oyster Shucking Experience
+LOCATION:Festival Cafe\, Upper East Side-Lenox Hill-Roosevelt Island
+DESCRIPTION:Learn to shuck like a pro\, then eat a dozen oysters with bubbl
+ 
+es\, wine\, or a martini. Tickets & info: https://www.eventbrite.com/e/shuc
+ 
+k-yea-and-oyster-shucking-experience-tickets-1987517313788
+URL:https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-t
+ 
+ickets-1987517313788
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-15@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T170000
+DTEND;TZID=America/New_York:20261201T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Hundreds of glowing handcrafted lanterns plus an acrobatics sho
+ 
+w\, lighting up Staten Island. Tickets & info: http://www.nycgovparks.org/e
+ 
+vents/2026/12/01/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/01/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-16@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T170000
+DTEND;TZID=America/New_York:20261201T190000
+SUMMARY:Art\, Memory & Celebration: A Multifaceted Evening at the ACFNY
+LOCATION:Austrian Cultural Forum New York\, East Midtown-Turtle Bay
+DESCRIPTION:Two book launches and a luminous seasonal installation at the A
+ 
+ustrian Cultural Forum — free. Tickets & info: https://www.eventbrite.com
+ 
+/e/art-memory-celebration-a-multifaceted-evening-at-the-acfny-tickets-20048
+ 
+21345613
+URL:https://www.eventbrite.com/e/art-memory-celebration-a-multifaceted-even
+ 
+ing-at-the-acfny-tickets-2004821345613
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-17@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T180000
+DTEND;TZID=America/New_York:20261201T200000
+SUMMARY:Art\, Music & Cocktails: An Evening with Carolee Thea's Art
+LOCATION:SPACS Gallery\, Chelsea-Hudson Yards
+DESCRIPTION:Live piano reinterprets Carolee Thea's art on the final days of
+ 
+ her Chelsea show. Tickets & info: https://www.eventbrite.com/e/art-music-c
+ 
+ocktails-an-evening-with-carolee-theas-art-tickets-2005306057399
+URL:https://www.eventbrite.com/e/art-music-cocktails-an-evening-with-carole
+ 
+e-theas-art-tickets-2005306057399
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-18@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:How to Make A Wreath
+LOCATION:20 Grand Ave\, Fort Greene
+DESCRIPTION:All materials provided\, hot drinks flowing — leave with an 8
+ 
+-inch wreath you made yourself. Tickets & info: https://luma.com/1m2jvent
+URL:https://luma.com/1m2jvent
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-19@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T180000
+DTEND;TZID=America/New_York:20261201T200000
+SUMMARY:Hands-On: Spaghetti alla Chitarra al Pomodoro
+LOCATION:Eataly NYC Downtown\, Financial District-Battery Park City
+DESCRIPTION:Roll\, cut\, and sauce your own spaghetti from scratch — with
+ 
+ antipasto and a wine pairing. Tickets & info: https://www.eventbrite.com/e
+ 
+/hands-on-spaghetti-alla-chitarra-al-pomodoro-tickets-2003550847519
+URL:https://www.eventbrite.com/e/hands-on-spaghetti-alla-chitarra-al-pomodo
+ 
+ro-tickets-2003550847519
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-20@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:The Public Theater's PUBLIC FORUM: 14th with Ava DuVernay
+LOCATION:Town Hall\, Midtown-Times Square
+DESCRIPTION:Ava DuVernay on her new film about the 14th Amendment — citiz
+ 
+enship\, due process\, and what's at stake. Tickets & info: https://www.tic
+ 
+ketmaster.com/the-public-theaters-public-forum-14th-new-york-new-york-12-01
+ 
+-2026/event/0300655DFEBA2D91
+URL:https://www.ticketmaster.com/the-public-theaters-public-forum-14th-new-
+ 
+york-new-york-12-01-2026/event/0300655DFEBA2D91
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-21@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:Casey McQuiston\, Red\, White & Royal Blue: The Private Corresponde
+ 
+nce
+LOCATION:Symphony Space\, Upper West Side (Central)
+DESCRIPTION:Red\, White & Royal Blue lives on — McQuiston shares letters 
+ 
+and postcards from Alex and Henry's next 20 years. Tickets & info: https://
+ 
+bookevents.nyc/events/casey-mcquiston-red-white-royal-blue-the-private-dec-
+ 
+1
+URL:https://bookevents.nyc/events/casey-mcquiston-red-white-royal-blue-the-
+ 
+private-dec-1
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-22@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T183000
+DTEND;TZID=America/New_York:20261201T203000
+SUMMARY:A Community Reading in honor of World AIDS Day
+LOCATION:Bureau of General Services — Queer Division\, West Village
+DESCRIPTION:A public reading of Paul Monette's Love Alone elegies at the ci
+ 
+ty's only queer bookstore. Tickets & info: https://www.eventbrite.com/e/a-c
+ 
+ommunity-reading-in-honor-of-world-aids-day-the-day-without-art-and-tickets
+ 
+-2005090237877
+URL:https://www.eventbrite.com/e/a-community-reading-in-honor-of-world-aids
+ 
+-day-the-day-without-art-and-tickets-2005090237877
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-23@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T173000
+DTEND;TZID=America/New_York:20261201T193000
+SUMMARY:Tree Lighting
+LOCATION:Bryant Park\, Midtown-Times Square
+DESCRIPTION:The 45-foot tree lights up with 12\,000 bulbs\, Olympic skaters
+ 
+\, and choirs — free\, first-come. Tickets & info: https://bryantpark.org
+ 
+/calendar/event/tree-lighting/2026-12-01
+URL:https://bryantpark.org/calendar/event/tree-lighting/2026-12-01
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-24@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T183000
+DTEND;TZID=America/New_York:20261201T203000
+SUMMARY:Asian American LitFest Kickoff Celebration & Fundraiser with Kundim
+ 
+an
+LOCATION:Spring (bar)\, Chinatown-Two Bridges
+DESCRIPTION:Kundiman kicks off the 2026 Asian American Literature Festival 
+ 
+with drag\, literaoke\, and a DJ set. Tickets & info: https://www.eventbrit
+ 
+e.com/e/asian-american-litfest-kickoff-celebration-fundraiser-with-kundiman
+ 
+-tickets-2005033142102
+URL:https://www.eventbrite.com/e/asian-american-litfest-kickoff-celebration
+ 
+-fundraiser-with-kundiman-tickets-2005033142102
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-25@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T180000
+DTEND;TZID=America/New_York:20261201T200000
+SUMMARY:NYC Time Capsule: Trivia Night with the Municipal Archives and Libr
+ 
+ary
+LOCATION:NYC Department of Records and Information Services (DORIS)\, Tribe
+ 
+ca-Civic Center
+DESCRIPTION:Test your NYC history smarts with Jeopardy champ Austin Rogers 
+ 
+hosting at the Municipal Archives. Tickets & info: https://www.eventbrite.c
+ 
+om/e/nyc-time-capsule-trivia-night-with-the-municipal-archives-and-library-
+ 
+tickets-1988584558947
+URL:https://www.eventbrite.com/e/nyc-time-capsule-trivia-night-with-the-mun
+ 
+icipal-archives-and-library-tickets-1988584558947
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-26@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T184500
+DTEND;TZID=America/New_York:20261201T204500
+SUMMARY:NYRR Open Run: Brooklyn Bridge Park
+LOCATION:Pier 6 (in Brooklyn Bridge Park)\, The Battery-Governors Island-El
+ 
+lis Island-Liberty Island
+DESCRIPTION:A free\, friendly 3-mile community run with skyline views — w
+ 
+alkers welcome too. Tickets & info: http://www.nycgovparks.org/events/2026/
+ 
+12/01/nyrr-open-run-brooklyn-bridge-park
+URL:http://www.nycgovparks.org/events/2026/12/01/nyrr-open-run-brooklyn-bri
+ 
+dge-park
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-27@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T163000
+DTEND;TZID=America/New_York:20261201T183000
+SUMMARY:NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Luxury bus from Times Square to Brooklyn's most over-the-top Ch
+ 
+ristmas lights\, hot cocoa in hand. Tickets & info: https://www.eventbrite.
+ 
+com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-198150
+ 
+7135182
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507135182
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261201-28@concierge
+DTSTAMP:20261201T130316Z
+DTSTART;TZID=America/New_York:20261201T183000
+DTEND;TZID=America/New_York:20261201T203000
+SUMMARY:St. John's Red Storm Men's Basketball v. Columbia
+LOCATION:Carnesecca Arena\, Pomonok-Electchester-Hillcrest
+DESCRIPTION:The Red Storm host Columbia in Queens — a proper early-season
+ 
+ college hoops night. Tickets & info: https://www.ticketmaster.com/st-johns
+ 
+-red-storm-mens-basketball-queens-new-york-12-01-2026/event/3B00653CC9BC5BF
+ 
+0
+URL:https://www.ticketmaster.com/st-johns-red-storm-mens-basketball-queens-
+ 
+new-york-12-01-2026/event/3B00653CC9BC5BF0
+END:VEVENT
+END:VCALENDAR

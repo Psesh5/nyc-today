@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Tuesday, December 1</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Tuesday, December 1</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-01.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Doja Cat - Tour Ma Vie World Tour">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/doja-cat-tour-ma-vie-world-new-york-new-york-12-01-2026/event/3B00633A23FD3029">Doja Cat - Tour Ma Vie World Tour</a></h3>
+<div class="meta">7:30 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>Doja brings the Tour Ma Vie spectacle to the Garden — one of the biggest pop nights of the season.</p>
+<a class="tickets" href="https://www.ticketmaster.com/doja-cat-tour-ma-vie-world-new-york-new-york-12-01-2026/event/3B00633A23FD3029">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="LCD Soundsystem (16 and Over)">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AA7e--">LCD Soundsystem (16 and Over)</a></h3>
+<div class="meta">8:00 PM · Brooklyn Steel, Greenpoint</div>
+<p>The hometown dance-rock institution, loud and loose in Greenpoint.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AA7e--">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="New York Philharmonic: Rouvali Conducts Schubert’s Great Symphony">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZ-3f">New York Philharmonic: Rouvali Conducts Schubert’s Great Symphony</a></h3>
+<div class="meta">7:30 PM · David Geffen Hall, Upper West Side-Lincoln Square</div>
+<p>Schubert&#x27;s ‘Great’ Ninth under Santtu-Matias Rouvali at Lincoln Center.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZ-3f">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Syd: Beard Tour">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/syd-beard-tour-brooklyn-new-york-12-01-2026/event/0000652B1DAFDDFA">Syd: Beard Tour</a></h3>
+<div class="meta">7:00 PM · Brooklyn Paramount, Fort Greene</div>
+<p>The Internet&#x27;s frontwoman brings her smooth, late-night R&amp;B to Fort Greene.</p>
+<a class="tickets" href="https://www.ticketmaster.com/syd-beard-tour-brooklyn-new-york-12-01-2026/event/0000652B1DAFDDFA">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-4" data-name="Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Rachel Feinstein, Geoff Chaser, Jeff Bailey &amp; more">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.comedycellar.com/reservations-newyork/?showid=1796153400">Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Rachel Feinstein, Geoff Chaser, Jeff Bailey &amp; more</a></h3>
+<div class="meta">7:30 PM · Comedy Cellar (MacDougal Street), Greenwich Village · 15</div>
+<p>Rachel Feinstein, Jon Laster and more in the room where every great comic has worked out material.</p>
+<a class="tickets" href="https://www.comedycellar.com/reservations-newyork/?showid=1796153400">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Comedy Spotlight w/ Mark Normand and More! at Gotham Comedy Club">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://gothamcomedyclub.com/events/comedy-spotlightmay11ktubby9">Comedy Spotlight w/ Mark Normand and More! at Gotham Comedy Club</a></h3>
+<div class="meta">7:30 PM · Gotham Comedy Club, Chelsea-Hudson Yards</div>
+<p>Mark Normand headlines Gotham&#x27;s spotlight showcase — sharp, fast, and reliably hilarious.</p>
+<a class="tickets" href="https://gothamcomedyclub.com/events/comedy-spotlightmay11ktubby9">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Jeff Scheen Special Taping Featuring Jeff Arcuri">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/jeff-scheen-special-taping-featuring-jeff-arcuri-tickets-2000325996904">Jeff Scheen Special Taping Featuring Jeff Arcuri</a></h3>
+<div class="meta">7:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $29.5</div>
+<p>Be in the room as Jeff Scheen tapes his special, with Jeff Arcuri along for the ride.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/jeff-scheen-special-taping-featuring-jeff-arcuri-tickets-2000325996904">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-7" data-name="Raise The Red Lantern">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/raise-the-red-lantern">Raise The Red Lantern</a></h3>
+<div class="meta">8:10 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Zhang Yimou&#x27;s ravishing 4K restoration of the Gong Li classic, held over through Thursday.</p>
+<a class="tickets" href="https://filmforum.org/film/raise-the-red-lantern">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Die Hard">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/williamsburg/movies/die-hard/">Die Hard</a></h3>
+<div class="meta">9:30 PM · Nitehawk Cinema Williamsburg, Williamsburg · 15</div>
+<p>The definitive December action movie, with a drink in hand and Nakatomi Plaza on screen.</p>
+<a class="tickets" href="https://nitehawkcinema.com/williamsburg/movies/die-hard/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Day With(out) Art 2026: seeds in a dying colony">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/film-screening-day-without-art-2026-seeds-in-a-dying-colony-tickets-2003210065230">Day With(out) Art 2026: seeds in a dying colony</a></h3>
+<div class="meta">6:00 PM · El Museo del Barrio, East Harlem (South)</div>
+<p>Four newly commissioned shorts on HIV, colonialism, and care — free, for World AIDS Day.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/film-screening-day-without-art-2026-seeds-in-a-dying-colony-tickets-2003210065230">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-10" data-name="Christmas Spectacular Starring The Radio City Rockettes">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-01-2026/event/3C006457CF9F1FA9">Christmas Spectacular Starring The Radio City Rockettes</a></h3>
+<div class="meta">11:00 AM · Radio City Music Hall, Midtown-Times Square</div>
+<p>The Rockettes&#x27; precision-kick holiday classic — the matinee is the easy way in.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-01-2026/event/3C006457CF9F1FA9">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="A Christmas Carol">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZyoa">A Christmas Carol</a></h3>
+<div class="meta">7:00 PM · Perelman Performing Arts Center, Tribeca-Civic Center</div>
+<p>Dickens&#x27; ghost story, staged at the Perelman Center — a proper start to December.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZyoa">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-01-2026/event/Z1r9uZruZqGZ1AvZo-8">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">7:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side-Lincoln Square</div>
+<p>August Wilson&#x27;s blues-soaked drama about dreams deferred, at Lincoln Center.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-01-2026/event/Z1r9uZruZqGZ1AvZo-8">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-13" data-name="Latke Tasting &amp; Dreidel Tournament at Essex Market!">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/latke-tasting-dreidel-tournament-at-essex-market-tickets-2004917218371">Latke Tasting &amp; Dreidel Tournament at Essex Market!</a></h3>
+<div class="meta">6:30 PM · Essex Market, Lower East Side · 10</div>
+<p>Crispy latkes, a dreidel tournament, and an Economy Candy prize tote — Chanukah comes early to Essex Market.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/latke-tasting-dreidel-tournament-at-essex-market-tickets-2004917218371">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Shuck Yea! and Oyster Shucking Experience">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-tickets-1987517313788">Shuck Yea! and Oyster Shucking Experience</a></h3>
+<div class="meta">7:00 PM · Festival Cafe, Upper East Side-Lenox Hill-Roosevelt Island · $156.57</div>
+<p>Learn to shuck like a pro, then eat a dozen oysters with bubbles, wine, or a martini.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-tickets-1987517313788">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-15" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/01/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor · 18</div>
+<p>Hundreds of glowing handcrafted lanterns plus an acrobatics show, lighting up Staten Island.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/01/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Art, Memory &amp; Celebration: A Multifaceted Evening at the ACFNY">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/art-memory-celebration-a-multifaceted-evening-at-the-acfny-tickets-2004821345613">Art, Memory &amp; Celebration: A Multifaceted Evening at the ACFNY</a></h3>
+<div class="meta">5:00 PM · Austrian Cultural Forum New York, East Midtown-Turtle Bay</div>
+<p>Two book launches and a luminous seasonal installation at the Austrian Cultural Forum — free.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/art-memory-celebration-a-multifaceted-evening-at-the-acfny-tickets-2004821345613">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Art, Music &amp; Cocktails: An Evening with Carolee Thea&#x27;s Art">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/art-music-cocktails-an-evening-with-carolee-theas-art-tickets-2005306057399">Art, Music &amp; Cocktails: An Evening with Carolee Thea&#x27;s Art</a></h3>
+<div class="meta">6:00 PM · SPACS Gallery, Chelsea-Hudson Yards · $39.19</div>
+<p>Live piano reinterprets Carolee Thea&#x27;s art on the final days of her Chelsea show.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/art-music-cocktails-an-evening-with-carolee-theas-art-tickets-2005306057399">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-18" data-name="How to Make A Wreath">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/1m2jvent">How to Make A Wreath</a></h3>
+<div class="meta">7:00 PM · 20 Grand Ave, Fort Greene · $85</div>
+<p>All materials provided, hot drinks flowing — leave with an 8-inch wreath you made yourself.</p>
+<a class="tickets" href="https://luma.com/1m2jvent">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Hands-On: Spaghetti alla Chitarra al Pomodoro">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/hands-on-spaghetti-alla-chitarra-al-pomodoro-tickets-2003550847519">Hands-On: Spaghetti alla Chitarra al Pomodoro</a></h3>
+<div class="meta">6:00 PM · Eataly NYC Downtown, Financial District-Battery Park City · $118.02</div>
+<p>Roll, cut, and sauce your own spaghetti from scratch — with antipasto and a wine pairing.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/hands-on-spaghetti-alla-chitarra-al-pomodoro-tickets-2003550847519">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-20" data-name="The Public Theater&#x27;s PUBLIC FORUM: 14th with Ava DuVernay">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-public-theaters-public-forum-14th-new-york-new-york-12-01-2026/event/0300655DFEBA2D91">The Public Theater&#x27;s PUBLIC FORUM: 14th with Ava DuVernay</a></h3>
+<div class="meta">7:00 PM · Town Hall, Midtown-Times Square</div>
+<p>Ava DuVernay on her new film about the 14th Amendment — citizenship, due process, and what&#x27;s at stake.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-public-theaters-public-forum-14th-new-york-new-york-12-01-2026/event/0300655DFEBA2D91">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="Casey McQuiston, Red, White &amp; Royal Blue: The Private Correspondence">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/casey-mcquiston-red-white-royal-blue-the-private-dec-1">Casey McQuiston, Red, White &amp; Royal Blue: The Private Correspondence</a></h3>
+<div class="meta">7:00 PM · Symphony Space, Upper West Side (Central) · 42</div>
+<p>Red, White &amp; Royal Blue lives on — McQuiston shares letters and postcards from Alex and Henry&#x27;s next 20 years.</p>
+<a class="tickets" href="https://bookevents.nyc/events/casey-mcquiston-red-white-royal-blue-the-private-dec-1">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="A Community Reading in honor of World AIDS Day">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/a-community-reading-in-honor-of-world-aids-day-the-day-without-art-and-tickets-2005090237877">A Community Reading in honor of World AIDS Day</a></h3>
+<div class="meta">6:30 PM · Bureau of General Services — Queer Division, West Village</div>
+<p>A public reading of Paul Monette&#x27;s Love Alone elegies at the city&#x27;s only queer bookstore.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/a-community-reading-in-honor-of-world-aids-day-the-day-without-art-and-tickets-2005090237877">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-23" data-name="Tree Lighting">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/tree-lighting/2026-12-01">Tree Lighting</a></h3>
+<div class="meta">5:30 PM · Bryant Park, Midtown-Times Square</div>
+<p>The 45-foot tree lights up with 12,000 bulbs, Olympic skaters, and choirs — free, first-come.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/tree-lighting/2026-12-01">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Asian American LitFest Kickoff Celebration &amp; Fundraiser with Kundiman">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/asian-american-litfest-kickoff-celebration-fundraiser-with-kundiman-tickets-2005033142102">Asian American LitFest Kickoff Celebration &amp; Fundraiser with Kundiman</a></h3>
+<div class="meta">6:30 PM · Spring (bar), Chinatown-Two Bridges</div>
+<p>Kundiman kicks off the 2026 Asian American Literature Festival with drag, literaoke, and a DJ set.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/asian-american-litfest-kickoff-celebration-fundraiser-with-kundiman-tickets-2005033142102">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-25" data-name="NYC Time Capsule: Trivia Night with the Municipal Archives and Library">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-time-capsule-trivia-night-with-the-municipal-archives-and-library-tickets-1988584558947">NYC Time Capsule: Trivia Night with the Municipal Archives and Library</a></h3>
+<div class="meta">6:00 PM · NYC Department of Records and Information Services (DORIS), Tribeca-Civic Center</div>
+<p>Test your NYC history smarts with Jeopardy champ Austin Rogers hosting at the Municipal Archives.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-time-capsule-trivia-night-with-the-municipal-archives-and-library-tickets-1988584558947">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-26" data-name="NYRR Open Run: Brooklyn Bridge Park">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/01/nyrr-open-run-brooklyn-bridge-park">NYRR Open Run: Brooklyn Bridge Park</a></h3>
+<div class="meta">6:45 PM · Pier 6 (in Brooklyn Bridge Park), The Battery-Governors Island-Ellis Island-Liberty Island</div>
+<p>A free, friendly 3-mile community run with skyline views — walkers welcome too.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/01/nyrr-open-run-brooklyn-bridge-park">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-27" data-name="NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507135182">NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa</a></h3>
+<div class="meta">4:30 PM · 211 W 43rd St, Midtown-Times Square · $76.53</div>
+<p>Luxury bus from Times Square to Brooklyn&#x27;s most over-the-top Christmas lights, hot cocoa in hand.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507135182">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-28" data-name="St. John&#x27;s Red Storm Men&#x27;s Basketball v. Columbia">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/st-johns-red-storm-mens-basketball-queens-new-york-12-01-2026/event/3B00653CC9BC5BF0">St. John&#x27;s Red Storm Men&#x27;s Basketball v. Columbia</a></h3>
+<div class="meta">6:30 PM · Carnesecca Arena, Pomonok-Electchester-Hillcrest</div>
+<p>The Red Storm host Columbia in Queens — a proper early-season college hoops night.</p>
+<a class="tickets" href="https://www.ticketmaster.com/st-johns-red-storm-mens-basketball-queens-new-york-12-01-2026/event/3B00653CC9BC5BF0">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-01";
+const NAMES = ["Doja Cat - Tour Ma Vie World Tour", "LCD Soundsystem (16 and Over)", "New York Philharmonic: Rouvali Conducts Schubert\u2019s Great Symphony", "Syd: Beard Tour", "Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Rachel Feinstein, Geoff Chaser, Jeff Bailey & more", "Comedy Spotlight w/ Mark Normand and More! at Gotham Comedy Club", "Jeff Scheen Special Taping Featuring Jeff Arcuri", "Raise The Red Lantern", "Die Hard", "Day With(out) Art 2026: seeds in a dying colony", "Christmas Spectacular Starring The Radio City Rockettes", "A Christmas Carol", "August Wilson's Seven Guitars", "Latke Tasting & Dreidel Tournament at Essex Market!", "Shuck Yea! and Oyster Shucking Experience", "Winter Lantern Festival", "Art, Memory & Celebration: A Multifaceted Evening at the ACFNY", "Art, Music & Cocktails: An Evening with Carolee Thea's Art", "How to Make A Wreath", "Hands-On: Spaghetti alla Chitarra al Pomodoro", "The Public Theater's PUBLIC FORUM: 14th with Ava DuVernay", "Casey McQuiston, Red, White & Royal Blue: The Private Correspondence", "A Community Reading in honor of World AIDS Day", "Tree Lighting", "Asian American LitFest Kickoff Celebration & Fundraiser with Kundiman", "NYC Time Capsule: Trivia Night with the Municipal Archives and Library", "NYRR Open Run: Brooklyn Bridge Park", "NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa", "St. John's Red Storm Men's Basketball v. Columbia"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
