@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Wednesday, December 2</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Wednesday, December 2</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-02.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Julien Baker (18 and Over)">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAA9bM">Julien Baker (18 and Over)</a></h3>
+<div class="meta">8:00 PM · Music Hall of Williamsburg, Williamsburg · $91.82</div>
+<p>The Boygenius singer brings her hushed, gut-punch solo set to Williamsburg for one night.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAA9bM">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="The Hold Steady: Storytellers Set">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-hold-steady-storytellers-set-brooklyn-new-york-12-02-2026/event/000064EFFD8D42E4">The Hold Steady: Storytellers Set</a></h3>
+<div class="meta">8:00 PM · Brooklyn Bowl, Williamsburg · $79.28</div>
+<p>Craig Finn and co. swap the big choruses for stories: a stripped-back storytelling set at Brooklyn Bowl.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-hold-steady-storytellers-set-brooklyn-new-york-12-02-2026/event/000064EFFD8D42E4">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Joe Lovano: Streams of Expression">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/joe-lovano-streams-of-expression-birdland-jazz-club-tickets/15006683">Joe Lovano: Streams of Expression</a></h3>
+<div class="meta">7:00 PM · Birdland Jazz Club, Hell&#x27;s Kitchen · $45.76</div>
+<p>A saxophone titan leads a ten-piece horn-heavy band through his Streams of Expression at Birdland.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/joe-lovano-streams-of-expression-birdland-jazz-club-tickets/15006683">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-3" data-name="George Balanchine&#x27;s The Nutcracker">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.axs.com/events/1539337/george-balanchines-the-nutcracker-tickets">George Balanchine&#x27;s The Nutcracker</a></h3>
+<div class="meta">7:00 PM · David H. Koch Theater, Upper West Side-Lincoln Square</div>
+<p>Balanchine&#x27;s beloved holiday classic, snowflakes and all, at Lincoln Center.</p>
+<a class="tickets" href="https://www.axs.com/events/1539337/george-balanchines-the-nutcracker-tickets">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">6:30 PM · New York City Center, Hell&#x27;s Kitchen · $45</div>
+<p>Opening night gala: the world premiere of Jamar Roberts&#x27; Luther Vandross tribute Power of Love kicks off Ailey&#x27;s five-week City Center season.</p>
+<a class="tickets" href="https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/02/a-christmas-carol-at-the-merchants-house">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">7:00 PM · Merchant&#x27;s House Museum, Greenwich Village · $50</div>
+<p>Dickens&#x27; tale told in a candlelit 1832 parlor, steps from where he performed it in 1867.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/02/a-christmas-carol-at-the-merchants-house">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-6" data-name="Good Eggs ft: Mark Normand, Janet McNamara, Gary Vider, JC Mendoza, Matt Ruby, Rachel Williams">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/good-eggs-ft-mark-normand-janet-mcnamara-gary-vider-jc-mendoza-matt-ruby-rachel-williams">Good Eggs ft: Mark Normand, Janet McNamara, Gary Vider, JC Mendoza, Matt Ruby, Rachel Williams</a></h3>
+<div class="meta">8:00 PM · New York Comedy Club on 4th Street · $25</div>
+<p>Mark Normand&#x27;s long-running East Village staple — one of the best weekly rooms in the city.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/good-eggs-ft-mark-normand-janet-mcnamara-gary-vider-jc-mendoza-matt-ruby-rachel-williams">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Cold Plunge with Kurt Braunohler">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/cold-plunge-with-kurt-braunohler-tickets-2003267452878">Cold Plunge with Kurt Braunohler</a></h3>
+<div class="meta">7:30 PM · Union Hall, Park Slope · $15.92</div>
+<p>Kurt Braunohler hosts a warm, weird monthly stand-up night at Union Hall with Tina Friml, Josh Gondelman and Hari Kondabolu.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/cold-plunge-with-kurt-braunohler-tickets-2003267452878">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Gina Brillon: Villan Era (The Rehearsal)">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/gina-brillon-villan-era-the-brooklyn-improv-the-main-room-tickets/14341414">Gina Brillon: Villan Era (The Rehearsal)</a></h3>
+<div class="meta">7:30 PM · Brooklyn Improv (The Main Room), Williamsburg · $31.56</div>
+<p>The Bronx-born comic rehearses her new hour Villan Era in Williamsburg — a sneak peek before it tours.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/gina-brillon-villan-era-the-brooklyn-improv-the-main-room-tickets/14341414">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-9" data-name="All Of A Sudden">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/all-of-a-sudden">All Of A Sudden</a></h3>
+<div class="meta">6:30 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Hamaguchi&#x27;s Cannes-winning new drama, Japan&#x27;s Oscar submission, on Film Forum&#x27;s big screen.</p>
+<a class="tickets" href="https://filmforum.org/film/all-of-a-sudden">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="True Stories">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/williamsburg/movies/true-stories-video-store-gems/">True Stories</a></h3>
+<div class="meta">9:30 PM · Nitehawk Cinema Williamsburg, Williamsburg · $18</div>
+<p>David Byrne&#x27;s gloriously odd 1986 small-town musical, 40th anniversary, on 35mm at Nitehawk.</p>
+<a class="tickets" href="https://nitehawkcinema.com/williamsburg/movies/true-stories-video-store-gems/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="An Evening With The New York Times Op-Docs 2026, Part 2">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/an-evening-with-the-new-york-times-op-docs-2026-part-2/">An Evening With The New York Times Op-Docs 2026, Part 2</a></h3>
+<div class="meta">6:30 PM · IFC Center, Greenwich Village</div>
+<p>Five acclaimed short docs from the Times, with the filmmakers in person for a Q&amp;A after.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/an-evening-with-the-new-york-times-op-docs-2026-part-2/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-12" data-name="Champagne &amp; Sparkling Walk-Around Tasting">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/champagne-sparkling-walk-around-tasting-tickets-2004444207583">Champagne &amp; Sparkling Walk-Around Tasting</a></h3>
+<div class="meta">5:30 PM · Verve Wine NYC, Tribeca-Civic Center · $44.52</div>
+<p>A walk-around tasting of grower Champagnes and sparkling alternatives to stock the holidays, with light bites.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/champagne-sparkling-walk-around-tasting-tickets-2004444207583">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="RICE HAS TERROIR, TOO!">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/rice-has-terroir-too-tickets-2005170839960">RICE HAS TERROIR, TOO!</a></h3>
+<div class="meta">6:00 PM · Brooklyn Kura Taproom, Sunset Park (West) · $71.21</div>
+<p>A blind rice tasting — yes, rice has terroir — with sake and snacks at Brooklyn Kura.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/rice-has-terroir-too-tickets-2005170839960">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Stacey Kutz &amp; Toni Menage Present: A Taste of Harlem!">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/stacey-kutz-toni-menage-present-a-taste-of-harlem-tickets-2001777342919">Stacey Kutz &amp; Toni Menage Present: A Taste of Harlem!</a></h3>
+<div class="meta">7:00 PM · Sounds Of Brazil, SoHo-Little Italy-Hudson Square · $55.2</div>
+<p>R&amp;B icons Monifah, Cheri Dennis and Horace Brown plus a hip-hop cypher at SOBs.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/stacey-kutz-toni-menage-present-a-taste-of-harlem-tickets-2001777342919">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-15" data-name="Sumi-e Japanese Ink Painting Workshop: Asian Dragon">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/sumi-e-japanese-ink-painting-workshop-asian-dragon-tickets-2002894532463">Sumi-e Japanese Ink Painting Workshop: Asian Dragon</a></h3>
+<div class="meta">6:00 PM · RESOBOX East Village, East Village · $65.87</div>
+<p>Paint an Asian dragon in bold ink strokes at this beginner-friendly Japanese brush-painting workshop.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/sumi-e-japanese-ink-painting-workshop-asian-dragon-tickets-2002894532463">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Soldering Workshop: Make an LED Tile">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2004867478598">Soldering Workshop: Make an LED Tile</a></h3>
+<div class="meta">6:00 PM · NYC Resistor, Downtown Brooklyn-DUMBO-Boerum Hill · $97.88</div>
+<p>Learn to solder by building a glowing LED tile at Brooklyn&#x27;s beloved hackerspace.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2004867478598">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Bag Charms 👛">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/m22ei0xn">Bag Charms 👛</a></h3>
+<div class="meta">6:30 PM · Fluffy Fluffy Cafe &amp; Bar, East Village · $34</div>
+<p>A crafty girls&#x27; night: bead your own bag charms (Christmas tree or little fish) at Fluffy Fluffy, purse included.</p>
+<a class="tickets" href="https://luma.com/m22ei0xn">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-18" data-name="Bobby Finger &amp; Lindsey Weber + Jazmine Hughes: I Want to Be Famous">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/bobby-finger-lindsey-weber-jazmine-hughes-i-want-to-be-famous-tickets-2003780541540">Bobby Finger &amp; Lindsey Weber + Jazmine Hughes: I Want to Be Famous</a></h3>
+<div class="meta">7:00 PM · Strand Books, Greenwich Village · $13.61</div>
+<p>Who? Weekly&#x27;s Bobby Finger and Lindsey Weber on their new book about fame, with New York&#x27;s Jazmine Hughes.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/bobby-finger-lindsey-weber-jazmine-hughes-i-want-to-be-famous-tickets-2003780541540">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="A Day in the Life of a Hospice Clinician">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.green-wood.com/event/a-day-in-the-life-of-a-hospice-clinician/">A Day in the Life of a Hospice Clinician</a></h3>
+<div class="meta">6:30 PM · Green-Wood Cemetery, Green-Wood Cemetery · Free</div>
+<p>Hospice clinicians talk candidly about end-of-life care in Green-Wood&#x27;s deathcare series.</p>
+<a class="tickets" href="https://www.green-wood.com/event/a-day-in-the-life-of-a-hospice-clinician/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="StorySocial Q&amp;A with: JOHN HOFFMAN (Creator, ONLY MURDERS IN THE BUILDING)">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/storysocial-qa-with-john-hoffman-creator-only-murders-in-the-building-tickets-2003949986354">StorySocial Q&amp;A with: JOHN HOFFMAN (Creator, ONLY MURDERS IN THE BUILDING)</a></h3>
+<div class="meta">7:00 PM · East Village, Greenwich Village · $99</div>
+<p>Only Murders in the Building co-creator John Hoffman takes questions from just 30 people, drinks included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/storysocial-qa-with-john-hoffman-creator-only-murders-in-the-building-tickets-2003949986354">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-21" data-name="Brooklyn Poetry Slam x BRIC present: Write On/Write Now">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.universe.com/events/brooklyn-poetry-slam-x-bric-present-write-on-write-now-tickets-1HDY7C?ref=ticketmaster">Brooklyn Poetry Slam x BRIC present: Write On/Write Now</a></h3>
+<div class="meta">6:30 PM · BRIC HOUSE, Fort Greene</div>
+<p>Brooklyn Poetry Slam founders Mahogany L. Browne and Jive Poetic lead a generative writing workshop at BRIC.</p>
+<a class="tickets" href="https://www.universe.com/events/brooklyn-poetry-slam-x-bric-present-write-on-write-now-tickets-1HDY7C?ref=ticketmaster">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Candlelit Silent Reading Night">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/candlelit-silent-reading-night-tickets-2004605648457">Candlelit Silent Reading Night</a></h3>
+<div class="meta">7:00 PM · The Twisted Spine, Williamsburg · Free</div>
+<p>Bring your book, settle in by candlelight, and read quietly among fellow book lovers in Williamsburg.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/candlelit-silent-reading-night-tickets-2004605648457">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="SKATE with Holiday Friends">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/skate-with-holiday-friends-tickets-2004689640680">SKATE with Holiday Friends</a></h3>
+<div class="meta">4:00 PM · Domino Square, Williamsburg · Free</div>
+<p>Holiday characters skate with the pros at Domino Park — free to watch, with performances at 4:30 and 6.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/skate-with-holiday-friends-tickets-2004689640680">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Opening Reception | Julie Sevilla Drake: How to Love This World">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/opening-reception-julie-sevilla-drake-how-to-love-this-world-tickets-2003940282329">Opening Reception | Julie Sevilla Drake: How to Love This World</a></h3>
+<div class="meta">3:00 PM · Textile Art Gallery NYC, Chelsea-Hudson Yards · Free</div>
+<p>Quilts and mixed-media work on joy, grief and loving a troubled world — opening reception in Chelsea.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/opening-reception-julie-sevilla-drake-how-to-love-this-world-tickets-2003940282329">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-25" data-name="Holiday Romance Book Swap">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/c9r1e9bm">Holiday Romance Book Swap</a></h3>
+<div class="meta">6:30 PM · Cafe Balearica, Williamsburg · Free</div>
+<p>Swap your well-loved romances for new-to-you titles at Cafe Balearica — gift wrap encouraged.</p>
+<a class="tickets" href="https://luma.com/c9r1e9bm">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="JAC NYC HANUKKAH HAPPY HOUR">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/fxqz2j90">JAC NYC HANUKKAH HAPPY HOUR</a></h3>
+<div class="meta">5:30 PM · Saint Tuesday, Tribeca-Civic Center · Free</div>
+<p>The Jewish Advertising Community takes over the Maccabee Bar pop-up for latkes, sufganiyot and holiday cocktails.</p>
+<a class="tickets" href="https://luma.com/fxqz2j90">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-27" data-name="Bob Dylan Walking Tour">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/bob-dylan-walking-tour-tickets-2003778617786">Bob Dylan Walking Tour</a></h3>
+<div class="meta">11:00 AM · 1 Gramercy Park W, Gramercy · $15.18</div>
+<p>A scholar-led walk through Dylan&#x27;s Greenwich Village: where he wrote &#x27;Blowin&#x27; in the Wind&#x27; and more.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/bob-dylan-walking-tour-tickets-2003778617786">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-28" data-name="Board Game Wednesdays">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/board-game-wednesdays-tickets-1999323827388">Board Game Wednesdays</a></h3>
+<div class="meta">6:00 PM · Stavros Niarchos Foundation Library, Midtown-Times Square · Free</div>
+<p>Scrabble, chess, Boggle and Bananagrams at the library — free, all levels welcome.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/board-game-wednesdays-tickets-1999323827388">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-29" data-name="Ice Skating">
+<button class="toggle" data-idx="29" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-02">Ice Skating</a></h3>
+<div class="meta">8:00 AM · Bryant Park, Midtown-Times Square · Free</div>
+<p>Free-admission skating at the Winter Village rink, open late under the lights.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-02">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-02";
+const NAMES = ["Julien Baker (18 and Over)", "The Hold Steady: Storytellers Set", "Joe Lovano: Streams of Expression", "George Balanchine's The Nutcracker", "Alvin Ailey Dance Theater", "A Christmas Carol at the Merchant's House", "Good Eggs ft: Mark Normand, Janet McNamara, Gary Vider, JC Mendoza, Matt Ruby, Rachel Williams", "Cold Plunge with Kurt Braunohler", "Gina Brillon: Villan Era (The Rehearsal)", "All Of A Sudden", "True Stories", "An Evening With The New York Times Op-Docs 2026, Part 2", "Champagne & Sparkling Walk-Around Tasting", "RICE HAS TERROIR, TOO!", "Stacey Kutz & Toni Menage Present: A Taste of Harlem!", "Sumi-e Japanese Ink Painting Workshop: Asian Dragon", "Soldering Workshop: Make an LED Tile", "Bag Charms \ud83d\udc5b", "Bobby Finger & Lindsey Weber + Jazmine Hughes: I Want to Be Famous", "A Day in the Life of a Hospice Clinician", "StorySocial Q&A with: JOHN HOFFMAN (Creator, ONLY MURDERS IN THE BUILDING)", "Brooklyn Poetry Slam x BRIC present: Write On/Write Now", "Candlelit Silent Reading Night", "SKATE with Holiday Friends", "Opening Reception | Julie Sevilla Drake: How to Love This World", "Holiday Romance Book Swap", "JAC NYC HANUKKAH HAPPY HOUR", "Bob Dylan Walking Tour", "Board Game Wednesdays", "Ice Skating"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

@@ -1,0 +1,499 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261202-0@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T200000
+DTEND;TZID=America/New_York:20261202T220000
+SUMMARY:Julien Baker (18 and Over)
+LOCATION:Music Hall of Williamsburg\, Williamsburg
+DESCRIPTION:The Boygenius singer brings her hushed\, gut-punch solo set to 
+ 
+Williamsburg for one night. Tickets & info: https://www.ticketmaster.com/ev
+ 
+ent/Z7r9jZ1AAA9bM
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA9bM
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-1@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T200000
+DTEND;TZID=America/New_York:20261202T220000
+SUMMARY:The Hold Steady: Storytellers Set
+LOCATION:Brooklyn Bowl\, Williamsburg
+DESCRIPTION:Craig Finn and co. swap the big choruses for stories: a strippe
+ 
+d-back storytelling set at Brooklyn Bowl. Tickets & info: https://www.ticke
+ 
+tmaster.com/the-hold-steady-storytellers-set-brooklyn-new-york-12-02-2026/e
+ 
+vent/000064EFFD8D42E4
+URL:https://www.ticketmaster.com/the-hold-steady-storytellers-set-brooklyn-
+ 
+new-york-12-02-2026/event/000064EFFD8D42E4
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-2@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:Joe Lovano: Streams of Expression
+LOCATION:Birdland Jazz Club\, Hell's Kitchen
+DESCRIPTION:A saxophone titan leads a ten-piece horn-heavy band through his
+ 
+ Streams of Expression at Birdland. Tickets & info: https://www.ticketweb.c
+ 
+om/event/joe-lovano-streams-of-expression-birdland-jazz-club-tickets/150066
+ 
+83
+URL:https://www.ticketweb.com/event/joe-lovano-streams-of-expression-birdla
+ 
+nd-jazz-club-tickets/15006683
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-3@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:George Balanchine's The Nutcracker
+LOCATION:David H. Koch Theater\, Upper West Side-Lincoln Square
+DESCRIPTION:Balanchine's beloved holiday classic\, snowflakes and all\, at 
+ 
+Lincoln Center. Tickets & info: https://www.axs.com/events/1539337/george-b
+ 
+alanchines-the-nutcracker-tickets
+URL:https://www.axs.com/events/1539337/george-balanchines-the-nutcracker-ti
+ 
+ckets
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-4@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Opening night gala: the world premiere of Jamar Roberts' Luther
+ 
+ Vandross tribute Power of Love kicks off Ailey's five-week City Center sea
+ 
+son. Tickets & info: https://www.nycitycenter.org/events/2026-2027-alvin-ai
+ 
+ley-american-dance-theater
+URL:https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-danc
+ 
+e-theater
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-5@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:A Christmas Carol at the Merchant's House
+LOCATION:Merchant's House Museum\, Greenwich Village
+DESCRIPTION:Dickens' tale told in a candlelit 1832 parlor\, steps from wher
+ 
+e he performed it in 1867. Tickets & info: http://www.nycgovparks.org/event
+ 
+s/2026/12/02/a-christmas-carol-at-the-merchants-house
+URL:http://www.nycgovparks.org/events/2026/12/02/a-christmas-carol-at-the-m
+ 
+erchants-house
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-6@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T200000
+DTEND;TZID=America/New_York:20261202T220000
+SUMMARY:Good Eggs ft: Mark Normand\, Janet McNamara\, Gary Vider\, JC Mendo
+ 
+za\, Matt Ruby\, Rachel Williams
+LOCATION:New York Comedy Club on 4th Street
+DESCRIPTION:Mark Normand's long-running East Village staple — one of the 
+ 
+best weekly rooms in the city. Tickets & info: https://newyorkcomedyclub.co
+ 
+m/events/good-eggs-ft-mark-normand-janet-mcnamara-gary-vider-jc-mendoza-mat
+ 
+t-ruby-rachel-williams
+URL:https://newyorkcomedyclub.com/events/good-eggs-ft-mark-normand-janet-mc
+ 
+namara-gary-vider-jc-mendoza-matt-ruby-rachel-williams
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-7@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T193000
+DTEND;TZID=America/New_York:20261202T213000
+SUMMARY:Cold Plunge with Kurt Braunohler
+LOCATION:Union Hall\, Park Slope
+DESCRIPTION:Kurt Braunohler hosts a warm\, weird monthly stand-up night at 
+ 
+Union Hall with Tina Friml\, Josh Gondelman and Hari Kondabolu. Tickets & i
+ 
+nfo: https://www.eventbrite.com/e/cold-plunge-with-kurt-braunohler-tickets-
+ 
+2003267452878
+URL:https://www.eventbrite.com/e/cold-plunge-with-kurt-braunohler-tickets-2
+ 
+003267452878
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-8@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T193000
+DTEND;TZID=America/New_York:20261202T213000
+SUMMARY:Gina Brillon: Villan Era (The Rehearsal)
+LOCATION:Brooklyn Improv (The Main Room)\, Williamsburg
+DESCRIPTION:The Bronx-born comic rehearses her new hour Villan Era in Willi
+ 
+amsburg — a sneak peek before it tours. Tickets & info: https://www.ticke
+ 
+tweb.com/event/gina-brillon-villan-era-the-brooklyn-improv-the-main-room-ti
+ 
+ckets/14341414
+URL:https://www.ticketweb.com/event/gina-brillon-villan-era-the-brooklyn-im
+ 
+prov-the-main-room-tickets/14341414
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-9@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:All Of A Sudden
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Hamaguchi's Cannes-winning new drama\, Japan's Oscar submission
+ 
+\, on Film Forum's big screen. Tickets & info: https://filmforum.org/film/a
+ 
+ll-of-a-sudden
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-10@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T213000
+DTEND;TZID=America/New_York:20261202T233000
+SUMMARY:True Stories
+LOCATION:Nitehawk Cinema Williamsburg\, Williamsburg
+DESCRIPTION:David Byrne's gloriously odd 1986 small-town musical\, 40th ann
+ 
+iversary\, on 35mm at Nitehawk. Tickets & info: https://nitehawkcinema.com/
+ 
+williamsburg/movies/true-stories-video-store-gems/
+URL:https://nitehawkcinema.com/williamsburg/movies/true-stories-video-store
+ 
+-gems/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-11@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:An Evening With The New York Times Op-Docs 2026\, Part 2
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Five acclaimed short docs from the Times\, with the filmmakers 
+ 
+in person for a Q&A after. Tickets & info: https://www.ifccenter.com/films/
+ 
+an-evening-with-the-new-york-times-op-docs-2026-part-2/
+URL:https://www.ifccenter.com/films/an-evening-with-the-new-york-times-op-d
+ 
+ocs-2026-part-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-12@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T173000
+DTEND;TZID=America/New_York:20261202T193000
+SUMMARY:Champagne & Sparkling Walk-Around Tasting
+LOCATION:Verve Wine NYC\, Tribeca-Civic Center
+DESCRIPTION:A walk-around tasting of grower Champagnes and sparkling altern
+ 
+atives to stock the holidays\, with light bites. Tickets & info: https://ww
+ 
+w.eventbrite.com/e/champagne-sparkling-walk-around-tasting-tickets-20044442
+ 
+07583
+URL:https://www.eventbrite.com/e/champagne-sparkling-walk-around-tasting-ti
+ 
+ckets-2004444207583
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-13@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:RICE HAS TERROIR\, TOO!
+LOCATION:Brooklyn Kura Taproom\, Sunset Park (West)
+DESCRIPTION:A blind rice tasting — yes\, rice has terroir — with sake a
+ 
+nd snacks at Brooklyn Kura. Tickets & info: https://www.eventbrite.com/e/ri
+ 
+ce-has-terroir-too-tickets-2005170839960
+URL:https://www.eventbrite.com/e/rice-has-terroir-too-tickets-2005170839960
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-14@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:Stacey Kutz & Toni Menage Present: A Taste of Harlem!
+LOCATION:Sounds Of Brazil\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:R&B icons Monifah\, Cheri Dennis and Horace Brown plus a hip-ho
+ 
+p cypher at SOBs. Tickets & info: https://www.eventbrite.com/e/stacey-kutz-
+ 
+toni-menage-present-a-taste-of-harlem-tickets-2001777342919
+URL:https://www.eventbrite.com/e/stacey-kutz-toni-menage-present-a-taste-of
+ 
+-harlem-tickets-2001777342919
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-15@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:Sumi-e Japanese Ink Painting Workshop: Asian Dragon
+LOCATION:RESOBOX East Village\, East Village
+DESCRIPTION:Paint an Asian dragon in bold ink strokes at this beginner-frie
+ 
+ndly Japanese brush-painting workshop. Tickets & info: https://www.eventbri
+ 
+te.com/e/sumi-e-japanese-ink-painting-workshop-asian-dragon-tickets-2002894
+ 
+532463
+URL:https://www.eventbrite.com/e/sumi-e-japanese-ink-painting-workshop-asia
+ 
+n-dragon-tickets-2002894532463
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-16@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:Soldering Workshop: Make an LED Tile
+LOCATION:NYC Resistor\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:Learn to solder by building a glowing LED tile at Brooklyn's be
+ 
+loved hackerspace. Tickets & info: https://www.eventbrite.com/e/soldering-w
+ 
+orkshop-make-an-led-tile-tickets-2004867478598
+URL:https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-ticket
+ 
+s-2004867478598
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-17@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:Bag Charms 👛
+LOCATION:Fluffy Fluffy Cafe & Bar\, East Village
+DESCRIPTION:A crafty girls' night: bead your own bag charms (Christmas tree
+ 
+ or little fish) at Fluffy Fluffy\, purse included. Tickets & info: https:/
+ 
+/luma.com/m22ei0xn
+URL:https://luma.com/m22ei0xn
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-18@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:Bobby Finger & Lindsey Weber + Jazmine Hughes: I Want to Be Famous
+LOCATION:Strand Books\, Greenwich Village
+DESCRIPTION:Who? Weekly's Bobby Finger and Lindsey Weber on their new book 
+ 
+about fame\, with New York's Jazmine Hughes. Tickets & info: https://www.ev
+ 
+entbrite.com/e/bobby-finger-lindsey-weber-jazmine-hughes-i-want-to-be-famou
+ 
+s-tickets-2003780541540
+URL:https://www.eventbrite.com/e/bobby-finger-lindsey-weber-jazmine-hughes-
+ 
+i-want-to-be-famous-tickets-2003780541540
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-19@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:A Day in the Life of a Hospice Clinician
+LOCATION:Green-Wood Cemetery\, Green-Wood Cemetery
+DESCRIPTION:Hospice clinicians talk candidly about end-of-life care in Gree
+ 
+n-Wood's deathcare series. Tickets & info: https://www.green-wood.com/event
+ 
+/a-day-in-the-life-of-a-hospice-clinician/
+URL:https://www.green-wood.com/event/a-day-in-the-life-of-a-hospice-clinici
+ 
+an/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-20@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:StorySocial Q&A with: JOHN HOFFMAN (Creator\, ONLY MURDERS IN THE B
+ 
+UILDING)
+LOCATION:East Village\, Greenwich Village
+DESCRIPTION:Only Murders in the Building co-creator John Hoffman takes ques
+ 
+tions from just 30 people\, drinks included. Tickets & info: https://www.ev
+ 
+entbrite.com/e/storysocial-qa-with-john-hoffman-creator-only-murders-in-the
+ 
+-building-tickets-2003949986354
+URL:https://www.eventbrite.com/e/storysocial-qa-with-john-hoffman-creator-o
+ 
+nly-murders-in-the-building-tickets-2003949986354
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-21@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:Brooklyn Poetry Slam x BRIC present: Write On/Write Now
+LOCATION:BRIC HOUSE\, Fort Greene
+DESCRIPTION:Brooklyn Poetry Slam founders Mahogany L. Browne and Jive Poeti
+ 
+c lead a generative writing workshop at BRIC. Tickets & info: https://www.u
+ 
+niverse.com/events/brooklyn-poetry-slam-x-bric-present-write-on-write-now-t
+ 
+ickets-1HDY7C?ref=ticketmaster
+URL:https://www.universe.com/events/brooklyn-poetry-slam-x-bric-present-wri
+ 
+te-on-write-now-tickets-1HDY7C?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-22@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:Candlelit Silent Reading Night
+LOCATION:The Twisted Spine\, Williamsburg
+DESCRIPTION:Bring your book\, settle in by candlelight\, and read quietly a
+ 
+mong fellow book lovers in Williamsburg. Tickets & info: https://www.eventb
+ 
+rite.com/e/candlelit-silent-reading-night-tickets-2004605648457
+URL:https://www.eventbrite.com/e/candlelit-silent-reading-night-tickets-200
+ 
+4605648457
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-23@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T160000
+DTEND;TZID=America/New_York:20261202T180000
+SUMMARY:SKATE with Holiday Friends
+LOCATION:Domino Square\, Williamsburg
+DESCRIPTION:Holiday characters skate with the pros at Domino Park — free 
+ 
+to watch\, with performances at 4:30 and 6. Tickets & info: https://www.eve
+ 
+ntbrite.com/e/skate-with-holiday-friends-tickets-2004689640680
+URL:https://www.eventbrite.com/e/skate-with-holiday-friends-tickets-2004689
+ 
+640680
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-24@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T150000
+DTEND;TZID=America/New_York:20261202T170000
+SUMMARY:Opening Reception | Julie Sevilla Drake: How to Love This World
+LOCATION:Textile Art Gallery NYC\, Chelsea-Hudson Yards
+DESCRIPTION:Quilts and mixed-media work on joy\, grief and loving a trouble
+ 
+d world — opening reception in Chelsea. Tickets & info: https://www.event
+ 
+brite.com/e/opening-reception-julie-sevilla-drake-how-to-love-this-world-ti
+ 
+ckets-2003940282329
+URL:https://www.eventbrite.com/e/opening-reception-julie-sevilla-drake-how-
+ 
+to-love-this-world-tickets-2003940282329
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-25@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T183000
+DTEND;TZID=America/New_York:20261202T203000
+SUMMARY:Holiday Romance Book Swap
+LOCATION:Cafe Balearica\, Williamsburg
+DESCRIPTION:Swap your well-loved romances for new-to-you titles at Cafe Bal
+ 
+earica — gift wrap encouraged. Tickets & info: https://luma.com/c9r1e9bm
+URL:https://luma.com/c9r1e9bm
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-26@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T173000
+DTEND;TZID=America/New_York:20261202T193000
+SUMMARY:JAC NYC HANUKKAH HAPPY HOUR
+LOCATION:Saint Tuesday\, Tribeca-Civic Center
+DESCRIPTION:The Jewish Advertising Community takes over the Maccabee Bar po
+ 
+p-up for latkes\, sufganiyot and holiday cocktails. Tickets & info: https:/
+ 
+/luma.com/fxqz2j90
+URL:https://luma.com/fxqz2j90
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-27@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T110000
+DTEND;TZID=America/New_York:20261202T130000
+SUMMARY:Bob Dylan Walking Tour
+LOCATION:1 Gramercy Park W\, Gramercy
+DESCRIPTION:A scholar-led walk through Dylan's Greenwich Village: where he 
+ 
+wrote 'Blowin' in the Wind' and more. Tickets & info: https://www.eventbrit
+ 
+e.com/e/bob-dylan-walking-tour-tickets-2003778617786
+URL:https://www.eventbrite.com/e/bob-dylan-walking-tour-tickets-20037786177
+ 
+86
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-28@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:Board Game Wednesdays
+LOCATION:Stavros Niarchos Foundation Library\, Midtown-Times Square
+DESCRIPTION:Scrabble\, chess\, Boggle and Bananagrams at the library — fr
+ 
+ee\, all levels welcome. Tickets & info: https://www.eventbrite.com/e/board
+ 
+-game-wednesdays-tickets-1999323827388
+URL:https://www.eventbrite.com/e/board-game-wednesdays-tickets-199932382738
+ 
+8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261202-29@concierge
+DTSTAMP:20261202T130702Z
+DTSTART;TZID=America/New_York:20261202T080000
+DTEND;TZID=America/New_York:20261202T100000
+SUMMARY:Ice Skating
+LOCATION:Bryant Park\, Midtown-Times Square
+DESCRIPTION:Free-admission skating at the Winter Village rink\, open late u
+ 
+nder the lights. Tickets & info: https://bryantpark.org/calendar/event/copy
+ 
+-ice-skating-rink-at-bryant-park-late-closing/2026-12-02
+URL:https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-p
+ 
+ark-late-closing/2026-12-02
+END:VEVENT
+END:VCALENDAR
