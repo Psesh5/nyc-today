@@ -1,0 +1,473 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261203-0@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T200000
+DTEND;TZID=America/New_York:20261203T220000
+SUMMARY:LCD Soundsystem (16 and Over)
+LOCATION:Brooklyn Steel\, Greenpoint
+DESCRIPTION:The dance-punk legends close out another Brooklyn Steel residen
+ 
+cy night — expect the hits\, the strobes\, and a very sweaty room. Ticket
+ 
+s & info: https://www.ticketmaster.com/event/Z7r9jZ1AA7Foo
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Foo
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-1@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T200000
+DTEND;TZID=America/New_York:20261203T220000
+SUMMARY:Brent Faiyaz Live: I Spent The Night With Brent Faiyaz
+LOCATION:Barclays Center\, Park Slope
+DESCRIPTION:The R&B star brings his smooth\, late-night sound to Barclays f
+ 
+or one big arena night. Tickets & info: https://www.ticketmaster.com/brent-
+ 
+faiyaz-live-i-spent-the-brooklyn-new-york-12-03-2026/event/3000652F86C01F5C
+URL:https://www.ticketmaster.com/brent-faiyaz-live-i-spent-the-brooklyn-new
+ 
+-york-12-03-2026/event/3000652F86C01F5C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-2@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T200000
+DTEND;TZID=America/New_York:20261203T220000
+SUMMARY:Jim James (Solo Acoustic) - Wowed Out Tour
+LOCATION:Town Hall\, Midtown-Times Square
+DESCRIPTION:My Morning Jacket's frontman strips it all back for a solo acou
+ 
+stic night at Town Hall. Tickets & info: https://www.ticketmaster.com/jim-j
+ 
+ames-solo-acoustic-wowed-out-new-york-new-york-12-03-2026/event/030064EFF81
+ 
+C2102
+URL:https://www.ticketmaster.com/jim-james-solo-acoustic-wowed-out-new-york
+ 
+-new-york-12-03-2026/event/030064EFF81C2102
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-3@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T200000
+DTEND;TZID=America/New_York:20261203T220000
+SUMMARY:Ingrid Michaelson 20th Annual Holiday Hop - Ages 16+
+LOCATION:Webster Hall\, East Village
+DESCRIPTION:Her 20th annual Holiday Hop — a cozy\, carol-filled Webster H
+ 
+all tradition. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AA
+ 
+vI4O
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvI4O
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-4@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T110000
+DTEND;TZID=America/New_York:20261203T130000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:Ninety minutes of precision kicks\, toy soldiers\, and the Para
+ 
+de of the Wooden Soldiers — the definitive NYC Christmas show. Tickets & 
+ 
+info: https://www.ticketmaster.com/christmas-spectacular-starring-the-radio
+ 
+-city-new-york-new-york-12-03-2026/event/3C006457CFBE1FBA
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-03-2026/event/3C006457CFBE1FBA
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-5@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Buena Vista Social Club
+LOCATION:Gerald Schoenfeld Theatre\, Midtown-Times Square
+DESCRIPTION:The Cuban songbook comes alive on Broadway — joyful\, warm\, 
+ 
+and impossible to sit still through. Tickets & info: https://www.ticketmast
+ 
+er.com/buena-vista-social-club-new-york-new-york-12-03-2026/event/Z1r9uZruZ
+ 
+qGZ1AvZ6FI
+URL:https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york-
+ 
+12-03-2026/event/Z1r9uZruZqGZ1AvZ6FI
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-6@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Operation Mincemeat: A New Musical
+LOCATION:John Golden Theatre\, Hell's Kitchen
+DESCRIPTION:The Olivier-winning WWII caper musical: spies\, a corpse\, and 
+ 
+a lot of jokes. Tickets & info: https://www.ticketmaster.com/operation-minc
+ 
+emeat-a-new-musical-new-york-new-york-12-03-2026/event/Z1r9uZruZqGZ17Jejs
+URL:https://www.ticketmaster.com/operation-mincemeat-a-new-musical-new-york
+ 
+-new-york-12-03-2026/event/Z1r9uZruZqGZ17Jejs
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-7@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T184500
+DTEND;TZID=America/New_York:20261203T204500
+SUMMARY:Stand-up at Comedy Cellar (MacDougal Street): Jon Laster\, Julio Di
+ 
+az\, Geoff Chaser\, Erin Jackson & more
+LOCATION:Comedy Cellar (MacDougal Street)\, Greenwich Village
+DESCRIPTION:The MacDougal Street room at 6:45 — the classic Village lineu
+ 
+p\, up close. Tickets & info: https://www.comedycellar.com/reservations-new
+ 
+york/?showid=1796323500
+URL:https://www.comedycellar.com/reservations-newyork/?showid=1796323500
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-8@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Joey Diaz at Gotham Comedy Club
+LOCATION:Gotham Comedy Club\, Chelsea-Hudson Yards
+DESCRIPTION:The Cuban Missile himself\, unfiltered\, at Gotham for one nigh
+ 
+t. Tickets & info: https://gothamcomedyclub.com/events/joey-diaziyfcvii
+URL:https://gothamcomedyclub.com/events/joey-diaziyfcvii
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-9@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T193000
+DTEND;TZID=America/New_York:20261203T213000
+SUMMARY:ANIA MAGLIANO: PEACH FUZZ
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:The sharp\, deadpan British comic brings her Peach Fuzz hour to
+ 
+ the Bell House. Tickets & info: https://www.ticketmaster.com/ania-magliano
+ 
+-peach-fuzz-brooklyn-new-york-12-03-2026/event/3000649C48FDC724
+URL:https://www.ticketmaster.com/ania-magliano-peach-fuzz-brooklyn-new-york
+ 
+-12-03-2026/event/3000649C48FDC724
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-10@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T200000
+DTEND;TZID=America/New_York:20261203T220000
+SUMMARY:Hobocop: The Only No-Crowdwork Comedy Show in NYC!
+LOCATION:The Grisly Pear\, West Village
+DESCRIPTION:NYC's only no-crowdwork comedy show — all jokes\, zero audien
+ 
+ce participation\, at the Grisly Pear. Tickets & info: https://www.eventbri
+ 
+te.com/e/hobocop-the-only-no-crowdwork-comedy-show-in-nyc-tickets-199270606
+ 
+0469
+URL:https://www.eventbrite.com/e/hobocop-the-only-no-crowdwork-comedy-show-
+ 
+in-nyc-tickets-1992706060469
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-11@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T191500
+DTEND;TZID=America/New_York:20261203T211500
+SUMMARY:Memento
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Nolan's backwards noir on the big screen — still a puzzle wor
+ 
+th re-solving. Tickets & info: https://metrograph.com/film/9999005093-memen
+ 
+to/
+URL:https://metrograph.com/film/9999005093-memento/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-12@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T205000
+DTEND;TZID=America/New_York:20261203T225000
+SUMMARY:Rome\, Open City
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Rossellini's neorealist landmark\, 80 years on\, in a pristine 
+ 
+Film Forum print. Tickets & info: https://filmforum.org/film/rome-open-city
+ 
+-rossellini-120
+URL:https://filmforum.org/film/rome-open-city-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-13@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T161500
+DTEND;TZID=America/New_York:20261203T181500
+SUMMARY:Madison Square Park Holiday Festival & Tree Lighting
+LOCATION:Madison Square Park\, Flatiron
+DESCRIPTION:The park's holiday festival peaks at 5pm when the tree lights u
+ 
+p — free\, no RSVP needed. Tickets & info: https://madisonsquarepark.org/
+ 
+community/calendar/event/madison-square-park-holiday-tree-lighting/
+URL:https://madisonsquarepark.org/community/calendar/event/madison-square-p
+ 
+ark-holiday-tree-lighting/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-14@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T170000
+DTEND;TZID=America/New_York:20261203T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Snug Harbor glows with hundreds of handmade lanterns — Staten
+ 
+ Island's best-kept holiday secret\, and it's free. Tickets & info: http://
+ 
+www.nycgovparks.org/events/2026/12/03/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/03/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-15@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T180000
+DTEND;TZID=America/New_York:20261203T200000
+SUMMARY:Opening Reception: 44th Annual Wreath Interpretations at the Arsena
+ 
+l Gallery
+LOCATION:Arsenal (in Central Park)\, Central Park
+DESCRIPTION:The Arsenal's annual wreath show opens tonight — 40+ designer
+ 
+s reimagine the holiday wreath\, free. Tickets & info: http://www.nycgovpar
+ 
+ks.org/events/2026/12/03/opening-reception-44th-annual-wreath-interpretatio
+ 
+ns-at-the
+URL:http://www.nycgovparks.org/events/2026/12/03/opening-reception-44th-ann
+ 
+ual-wreath-interpretations-at-the
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-16@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T163000
+DTEND;TZID=America/New_York:20261203T183000
+SUMMARY:Chainmail Jewelry Workshop
+LOCATION:Tiny Arts Supply\, Ridgewood
+DESCRIPTION:Link by link\, make your own chainmail bracelet at Tiny Arts Su
+ 
+pply. Tickets & info: https://www.eventbrite.com/e/chainmail-jewelry-worksh
+ 
+op-tickets-2004751405420
+URL:https://www.eventbrite.com/e/chainmail-jewelry-workshop-tickets-2004751
+ 
+405420
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-17@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T183000
+DTEND;TZID=America/New_York:20261203T203000
+SUMMARY:Public Craft Night Mondays and Thursdays!
+LOCATION:NYC Resistor\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:Bring a project\, borrow the tools: NYC Resistor's free Thursda
+ 
+y craft night. Tickets & info: https://www.eventbrite.com/e/public-craft-ni
+ 
+ght-mondays-and-thursdays-tickets-1992098749987
+URL:https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-t
+ 
+ickets-1992098749987
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-18@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T170000
+DTEND;TZID=America/New_York:20261203T190000
+SUMMARY:La Posada Christmas Bar - NYC
+LOCATION:NexoNYC\, Midtown-Times Square
+DESCRIPTION:A pop-up posada bar with holiday cocktails and Mexican Christma
+ 
+s spirit. Tickets & info: https://www.universe.com/events/la-posada-christm
+ 
+as-bar-nyc-tickets-Z40WMF?ref=ticketmaster
+URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40
+ 
+WMF?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-19@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T183000
+DTEND;TZID=America/New_York:20261203T203000
+SUMMARY:Rare & Seasonal Finds: Wine & Cheese Tasting
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Rare and seasonal bottles paired with Murray's best cheeses —
+ 
+ a proper West Village tasting. Tickets & info: https://www.eventbrite.com/
+ 
+e/rare-seasonal-finds-wine-cheese-tasting-tickets-1998260872060
+URL:https://www.eventbrite.com/e/rare-seasonal-finds-wine-cheese-tasting-ti
+ 
+ckets-1998260872060
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-20@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Bodega Cats of New York at Afterword Bookshop
+LOCATION:Afterword Bookshop
+DESCRIPTION:A love letter to the city's four-legged shopkeepers\, at Afterw
+ 
+ord Bookshop — free. Tickets & info: https://bookevents.nyc/events/bodega
+ 
+-cats-of-new-york-at-afterword-bookshop-dec-3-2026
+URL:https://bookevents.nyc/events/bodega-cats-of-new-york-at-afterword-book
+ 
+shop-dec-3-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-21@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Nerd Nite: SantaCon\, Bizarre Product Testing\, and Theft of St. Ni
+ 
+ck’s Corpse
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:SantaCon science\, bizarre product testing\, and the theft of S
+ 
+t. Nick's corpse — Caveat's wonderfully weird lecture night. Tickets & in
+ 
+fo: https://www.eventbrite.com/e/nerd-nite-santacon-bizarre-product-testing
+ 
+-and-theft-of-st-nicks-corpse-tickets-2002678540425
+URL:https://www.eventbrite.com/e/nerd-nite-santacon-bizarre-product-testing
+ 
+-and-theft-of-st-nicks-corpse-tickets-2002678540425
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-22@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Fred Moten & Brandon López Craft Talk: Music and Poetry Discompose
+ 
+d
+LOCATION:Elizabeth Kray Hall\, Poets House\, Financial District-Battery Par
+ 
+k City
+DESCRIPTION:The poet and theorist talks music and poetry with bassist Brand
+ 
+on López at Poets House. Tickets & info: https://poetshouse.org/event/fred
+ 
+-moten-craft-talk/
+URL:https://poetshouse.org/event/fred-moten-craft-talk/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-23@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T080000
+DTEND;TZID=America/New_York:20261203T100000
+SUMMARY:Climate Coffee NYC
+LOCATION:Café-Flor / Bar 21\, Chelsea-Hudson Yards
+DESCRIPTION:Start the day with the city's climate crowd over coffee in the 
+ 
+East Village — free (request to join). Tickets & info: https://luma.com/x
+ 
+70yztid
+URL:https://luma.com/x70yztid
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-24@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T180000
+DTEND;TZID=America/New_York:20261203T200000
+SUMMARY:Insider's Tour: DUMBO First Thursday Gallery Walk
+LOCATION:Thea Grant | Antique\, Vintage & Custom Jewelry\, Downtown Brookly
+ 
+n-DUMBO-Boerum Hill
+DESCRIPTION:First Thursday in DUMBO: a guided stroll through the neighborho
+ 
+od's galleries with the Art Meetup crew. Tickets & info: https://www.eventb
+ 
+rite.com/e/insiders-tour-dumbo-first-thursday-gallery-walk-tickets-20047291
+ 
+95991
+URL:https://www.eventbrite.com/e/insiders-tour-dumbo-first-thursday-gallery
+ 
+-walk-tickets-2004729195991
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-25@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:New York Rangers vs. San Jose Sharks
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:The Blueshirts host the Sharks at the Garden — standing room 
+ 
+still available. Tickets & info: https://www.ticketmaster.com/new-york-rang
+ 
+ers-vs-san-jose-new-york-new-york-12-03-2026/event/3B0064F1B1DE4464
+URL:https://www.ticketmaster.com/new-york-rangers-vs-san-jose-new-york-new-
+ 
+york-12-03-2026/event/3B0064F1B1DE4464
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-26@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T080000
+DTEND;TZID=America/New_York:20261203T100000
+SUMMARY:Ice Skating
+LOCATION:Bryant Park\, Midtown-Times Square
+DESCRIPTION:Glide under the lights at Bryant Park's free-admission rink (re
+ 
+ntals extra). Tickets & info: https://bryantpark.org/calendar/event/copy-ic
+ 
+e-skating-rink-at-bryant-park-late-closing/2026-12-03
+URL:https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-p
+ 
+ark-late-closing/2026-12-03
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-27@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T180000
+DTEND;TZID=America/New_York:20261203T200000
+SUMMARY:NYC AI Demos #13: Unicorns
+LOCATION:The Refinery at Domino Offices\, Williamsburg
+DESCRIPTION:The city's builders demo what they've shipped — this month's 
+ 
+theme: unicorns. Free at Domino (request to join). Tickets & info: https://
+ 
+luma.com/nyc13
+URL:https://luma.com/nyc13
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261203-28@concierge
+DTSTAMP:20261203T134749Z
+DTSTART;TZID=America/New_York:20261203T190000
+DTEND;TZID=America/New_York:20261203T210000
+SUMMARY:Jeopardy! Bar League at House of Wax @Alamo Drafthouse Brooklyn
+LOCATION:House of Wax @Alamo Drafthouse Brooklyn\, Downtown Brooklyn-DUMBO-
+ 
+Boerum Hill
+DESCRIPTION:Test your buzzer skills at Alamo Drafthouse's weekly Jeopardy! 
+ 
+league night. Tickets & info: https://www.geekswhodrink.com/venues/28660450
+ 
+48
+URL:https://www.geekswhodrink.com/venues/2866045048
+END:VEVENT
+END:VCALENDAR

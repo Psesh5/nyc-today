@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Thursday, December 3</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Thursday, December 3</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-03.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="LCD Soundsystem (16 and Over)">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AA7Foo">LCD Soundsystem (16 and Over)</a></h3>
+<div class="meta">8:00 PM · Brooklyn Steel, Greenpoint</div>
+<p>The dance-punk legends close out another Brooklyn Steel residency night — expect the hits, the strobes, and a very sweaty room.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AA7Foo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Brent Faiyaz Live: I Spent The Night With Brent Faiyaz">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/brent-faiyaz-live-i-spent-the-brooklyn-new-york-12-03-2026/event/3000652F86C01F5C">Brent Faiyaz Live: I Spent The Night With Brent Faiyaz</a></h3>
+<div class="meta">8:00 PM · Barclays Center, Park Slope · $158.1</div>
+<p>The R&amp;B star brings his smooth, late-night sound to Barclays for one big arena night.</p>
+<a class="tickets" href="https://www.ticketmaster.com/brent-faiyaz-live-i-spent-the-brooklyn-new-york-12-03-2026/event/3000652F86C01F5C">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Jim James (Solo Acoustic) - Wowed Out Tour">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/jim-james-solo-acoustic-wowed-out-new-york-new-york-12-03-2026/event/030064EFF81C2102">Jim James (Solo Acoustic) - Wowed Out Tour</a></h3>
+<div class="meta">8:00 PM · Town Hall, Midtown-Times Square · $60.6</div>
+<p>My Morning Jacket&#x27;s frontman strips it all back for a solo acoustic night at Town Hall.</p>
+<a class="tickets" href="https://www.ticketmaster.com/jim-james-solo-acoustic-wowed-out-new-york-new-york-12-03-2026/event/030064EFF81C2102">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Ingrid Michaelson 20th Annual Holiday Hop - Ages 16+">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvI4O">Ingrid Michaelson 20th Annual Holiday Hop - Ages 16+</a></h3>
+<div class="meta">8:00 PM · Webster Hall, East Village · $81.09</div>
+<p>Her 20th annual Holiday Hop — a cozy, carol-filled Webster Hall tradition.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvI4O">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-4" data-name="Christmas Spectacular Starring The Radio City Rockettes">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-03-2026/event/3C006457CFBE1FBA">Christmas Spectacular Starring The Radio City Rockettes</a></h3>
+<div class="meta">11:00 AM · Radio City Music Hall, Midtown-Times Square · $75</div>
+<p>Ninety minutes of precision kicks, toy soldiers, and the Parade of the Wooden Soldiers — the definitive NYC Christmas show.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-03-2026/event/3C006457CFBE1FBA">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Buena Vista Social Club">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york-12-03-2026/event/Z1r9uZruZqGZ1AvZ6FI">Buena Vista Social Club</a></h3>
+<div class="meta">7:00 PM · Gerald Schoenfeld Theatre, Midtown-Times Square · $187.62</div>
+<p>The Cuban songbook comes alive on Broadway — joyful, warm, and impossible to sit still through.</p>
+<a class="tickets" href="https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york-12-03-2026/event/Z1r9uZruZqGZ1AvZ6FI">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Operation Mincemeat: A New Musical">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/operation-mincemeat-a-new-musical-new-york-new-york-12-03-2026/event/Z1r9uZruZqGZ17Jejs">Operation Mincemeat: A New Musical</a></h3>
+<div class="meta">7:00 PM · John Golden Theatre, Hell&#x27;s Kitchen · $76.8</div>
+<p>The Olivier-winning WWII caper musical: spies, a corpse, and a lot of jokes.</p>
+<a class="tickets" href="https://www.ticketmaster.com/operation-mincemeat-a-new-musical-new-york-new-york-12-03-2026/event/Z1r9uZruZqGZ17Jejs">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-7" data-name="Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Julio Diaz, Geoff Chaser, Erin Jackson &amp; more">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.comedycellar.com/reservations-newyork/?showid=1796323500">Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Julio Diaz, Geoff Chaser, Erin Jackson &amp; more</a></h3>
+<div class="meta">6:45 PM · Comedy Cellar (MacDougal Street), Greenwich Village · $18</div>
+<p>The MacDougal Street room at 6:45 — the classic Village lineup, up close.</p>
+<a class="tickets" href="https://www.comedycellar.com/reservations-newyork/?showid=1796323500">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Joey Diaz at Gotham Comedy Club">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://gothamcomedyclub.com/events/joey-diaziyfcvii">Joey Diaz at Gotham Comedy Club</a></h3>
+<div class="meta">7:00 PM · Gotham Comedy Club, Chelsea-Hudson Yards · $30</div>
+<p>The Cuban Missile himself, unfiltered, at Gotham for one night.</p>
+<a class="tickets" href="https://gothamcomedyclub.com/events/joey-diaziyfcvii">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="ANIA MAGLIANO: PEACH FUZZ">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/ania-magliano-peach-fuzz-brooklyn-new-york-12-03-2026/event/3000649C48FDC724">ANIA MAGLIANO: PEACH FUZZ</a></h3>
+<div class="meta">7:30 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>The sharp, deadpan British comic brings her Peach Fuzz hour to the Bell House.</p>
+<a class="tickets" href="https://www.ticketmaster.com/ania-magliano-peach-fuzz-brooklyn-new-york-12-03-2026/event/3000649C48FDC724">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Hobocop: The Only No-Crowdwork Comedy Show in NYC!">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/hobocop-the-only-no-crowdwork-comedy-show-in-nyc-tickets-1992706060469">Hobocop: The Only No-Crowdwork Comedy Show in NYC!</a></h3>
+<div class="meta">8:00 PM · The Grisly Pear, West Village · $23.18</div>
+<p>NYC&#x27;s only no-crowdwork comedy show — all jokes, zero audience participation, at the Grisly Pear.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/hobocop-the-only-no-crowdwork-comedy-show-in-nyc-tickets-1992706060469">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-11" data-name="Memento">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999005093-memento/">Memento</a></h3>
+<div class="meta">7:15 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Nolan&#x27;s backwards noir on the big screen — still a puzzle worth re-solving.</p>
+<a class="tickets" href="https://metrograph.com/film/9999005093-memento/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Rome, Open City">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/rome-open-city-rossellini-120">Rome, Open City</a></h3>
+<div class="meta">8:50 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Rossellini&#x27;s neorealist landmark, 80 years on, in a pristine Film Forum print.</p>
+<a class="tickets" href="https://filmforum.org/film/rome-open-city-rossellini-120">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-13" data-name="Madison Square Park Holiday Festival &amp; Tree Lighting">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://madisonsquarepark.org/community/calendar/event/madison-square-park-holiday-tree-lighting/">Madison Square Park Holiday Festival &amp; Tree Lighting</a></h3>
+<div class="meta">4:15 PM · Madison Square Park, Flatiron · Free</div>
+<p>The park&#x27;s holiday festival peaks at 5pm when the tree lights up — free, no RSVP needed.</p>
+<a class="tickets" href="https://madisonsquarepark.org/community/calendar/event/madison-square-park-holiday-tree-lighting/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/03/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor · Free</div>
+<p>Snug Harbor glows with hundreds of handmade lanterns — Staten Island&#x27;s best-kept holiday secret, and it&#x27;s free.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/03/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Opening Reception: 44th Annual Wreath Interpretations at the Arsenal Gallery">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/03/opening-reception-44th-annual-wreath-interpretations-at-the">Opening Reception: 44th Annual Wreath Interpretations at the Arsenal Gallery</a></h3>
+<div class="meta">6:00 PM · Arsenal (in Central Park), Central Park · Free</div>
+<p>The Arsenal&#x27;s annual wreath show opens tonight — 40+ designers reimagine the holiday wreath, free.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/03/opening-reception-44th-annual-wreath-interpretations-at-the">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-16" data-name="Chainmail Jewelry Workshop">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/chainmail-jewelry-workshop-tickets-2004751405420">Chainmail Jewelry Workshop</a></h3>
+<div class="meta">4:30 PM · Tiny Arts Supply, Ridgewood</div>
+<p>Link by link, make your own chainmail bracelet at Tiny Arts Supply.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/chainmail-jewelry-workshop-tickets-2004751405420">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Public Craft Night Mondays and Thursdays!">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098749987">Public Craft Night Mondays and Thursdays!</a></h3>
+<div class="meta">6:30 PM · NYC Resistor, Downtown Brooklyn-DUMBO-Boerum Hill · Free</div>
+<p>Bring a project, borrow the tools: NYC Resistor&#x27;s free Thursday craft night.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098749987">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-18" data-name="La Posada Christmas Bar - NYC">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?ref=ticketmaster">La Posada Christmas Bar - NYC</a></h3>
+<div class="meta">5:00 PM · NexoNYC, Midtown-Times Square</div>
+<p>A pop-up posada bar with holiday cocktails and Mexican Christmas spirit.</p>
+<a class="tickets" href="https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?ref=ticketmaster">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Rare &amp; Seasonal Finds: Wine &amp; Cheese Tasting">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/rare-seasonal-finds-wine-cheese-tasting-tickets-1998260872060">Rare &amp; Seasonal Finds: Wine &amp; Cheese Tasting</a></h3>
+<div class="meta">6:30 PM · Murray&#x27;s Cheese Shop, West Village</div>
+<p>Rare and seasonal bottles paired with Murray&#x27;s best cheeses — a proper West Village tasting.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/rare-seasonal-finds-wine-cheese-tasting-tickets-1998260872060">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-20" data-name="Bodega Cats of New York at Afterword Bookshop">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/bodega-cats-of-new-york-at-afterword-bookshop-dec-3-2026">Bodega Cats of New York at Afterword Bookshop</a></h3>
+<div class="meta">7:00 PM · Afterword Bookshop · Free</div>
+<p>A love letter to the city&#x27;s four-legged shopkeepers, at Afterword Bookshop — free.</p>
+<a class="tickets" href="https://bookevents.nyc/events/bodega-cats-of-new-york-at-afterword-bookshop-dec-3-2026">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="Nerd Nite: SantaCon, Bizarre Product Testing, and Theft of St. Nick’s Corpse">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nerd-nite-santacon-bizarre-product-testing-and-theft-of-st-nicks-corpse-tickets-2002678540425">Nerd Nite: SantaCon, Bizarre Product Testing, and Theft of St. Nick’s Corpse</a></h3>
+<div class="meta">7:00 PM · Caveat, Lower East Side</div>
+<p>SantaCon science, bizarre product testing, and the theft of St. Nick&#x27;s corpse — Caveat&#x27;s wonderfully weird lecture night.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nerd-nite-santacon-bizarre-product-testing-and-theft-of-st-nicks-corpse-tickets-2002678540425">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Fred Moten &amp; Brandon López Craft Talk: Music and Poetry Discomposed">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://poetshouse.org/event/fred-moten-craft-talk/">Fred Moten &amp; Brandon López Craft Talk: Music and Poetry Discomposed</a></h3>
+<div class="meta">7:00 PM · Elizabeth Kray Hall, Poets House, Financial District-Battery Park City · $10</div>
+<p>The poet and theorist talks music and poetry with bassist Brandon López at Poets House.</p>
+<a class="tickets" href="https://poetshouse.org/event/fred-moten-craft-talk/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-23" data-name="Climate Coffee NYC">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/x70yztid">Climate Coffee NYC</a></h3>
+<div class="meta">8:00 AM · Café-Flor / Bar 21, Chelsea-Hudson Yards · Free</div>
+<p>Start the day with the city&#x27;s climate crowd over coffee in the East Village — free (request to join).</p>
+<a class="tickets" href="https://luma.com/x70yztid">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-24" data-name="Insider&#x27;s Tour: DUMBO First Thursday Gallery Walk">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/insiders-tour-dumbo-first-thursday-gallery-walk-tickets-2004729195991">Insider&#x27;s Tour: DUMBO First Thursday Gallery Walk</a></h3>
+<div class="meta">6:00 PM · Thea Grant | Antique, Vintage &amp; Custom Jewelry, Downtown Brooklyn-DUMBO-Boerum Hill</div>
+<p>First Thursday in DUMBO: a guided stroll through the neighborhood&#x27;s galleries with the Art Meetup crew.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/insiders-tour-dumbo-first-thursday-gallery-walk-tickets-2004729195991">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-25" data-name="New York Rangers vs. San Jose Sharks">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-rangers-vs-san-jose-new-york-new-york-12-03-2026/event/3B0064F1B1DE4464">New York Rangers vs. San Jose Sharks</a></h3>
+<div class="meta">7:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square · $70.2</div>
+<p>The Blueshirts host the Sharks at the Garden — standing room still available.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-rangers-vs-san-jose-new-york-new-york-12-03-2026/event/3B0064F1B1DE4464">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-26" data-name="Ice Skating">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-03">Ice Skating</a></h3>
+<div class="meta">8:00 AM · Bryant Park, Midtown-Times Square · Free</div>
+<p>Glide under the lights at Bryant Park&#x27;s free-admission rink (rentals extra).</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-03">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tech</h2>
+
+<article class="event" id="event-27" data-name="NYC AI Demos #13: Unicorns">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/nyc13">NYC AI Demos #13: Unicorns</a></h3>
+<div class="meta">6:00 PM · The Refinery at Domino Offices, Williamsburg · Free</div>
+<p>The city&#x27;s builders demo what they&#x27;ve shipped — this month&#x27;s theme: unicorns. Free at Domino (request to join).</p>
+<a class="tickets" href="https://luma.com/nyc13">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-28" data-name="Jeopardy! Bar League at House of Wax @Alamo Drafthouse Brooklyn">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.geekswhodrink.com/venues/2866045048">Jeopardy! Bar League at House of Wax @Alamo Drafthouse Brooklyn</a></h3>
+<div class="meta">7:00 PM · House of Wax @Alamo Drafthouse Brooklyn, Downtown Brooklyn-DUMBO-Boerum Hill</div>
+<p>Test your buzzer skills at Alamo Drafthouse&#x27;s weekly Jeopardy! league night.</p>
+<a class="tickets" href="https://www.geekswhodrink.com/venues/2866045048">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-03";
+const NAMES = ["LCD Soundsystem (16 and Over)", "Brent Faiyaz Live: I Spent The Night With Brent Faiyaz", "Jim James (Solo Acoustic) - Wowed Out Tour", "Ingrid Michaelson 20th Annual Holiday Hop - Ages 16+", "Christmas Spectacular Starring The Radio City Rockettes", "Buena Vista Social Club", "Operation Mincemeat: A New Musical", "Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Julio Diaz, Geoff Chaser, Erin Jackson & more", "Joey Diaz at Gotham Comedy Club", "ANIA MAGLIANO: PEACH FUZZ", "Hobocop: The Only No-Crowdwork Comedy Show in NYC!", "Memento", "Rome, Open City", "Madison Square Park Holiday Festival & Tree Lighting", "Winter Lantern Festival", "Opening Reception: 44th Annual Wreath Interpretations at the Arsenal Gallery", "Chainmail Jewelry Workshop", "Public Craft Night Mondays and Thursdays!", "La Posada Christmas Bar - NYC", "Rare & Seasonal Finds: Wine & Cheese Tasting", "Bodega Cats of New York at Afterword Bookshop", "Nerd Nite: SantaCon, Bizarre Product Testing, and Theft of St. Nick\u2019s Corpse", "Fred Moten & Brandon L\u00f3pez Craft Talk: Music and Poetry Discomposed", "Climate Coffee NYC", "Insider's Tour: DUMBO First Thursday Gallery Walk", "New York Rangers vs. San Jose Sharks", "Ice Skating", "NYC AI Demos #13: Unicorns", "Jeopardy! Bar League at House of Wax @Alamo Drafthouse Brooklyn"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
