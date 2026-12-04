@@ -1,0 +1,477 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261204-0@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T153000
+DTEND;TZID=America/New_York:20261204T173000
+SUMMARY:Grand Army Plaza Menorah Lighting
+LOCATION:Prospect Park\, Prospect Park
+DESCRIPTION:First night of Chanukah: Brooklyn's biggest menorah lights up G
+ 
+rand Army Plaza\, with live music and hot latkes for all. Tickets & info: h
+ 
+ttps://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-
+ 
+12-04/
+URL:https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/
+ 
+2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-1@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T193000
+DTEND;TZID=America/New_York:20261204T213000
+SUMMARY:The 8 Nights of Hanukkah with Yo La Tengo
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:Night one of Yo La Tengo's beloved eight-night Hanukkah run at 
+ 
+the Bowery — the indie institution's annual holiday ritual. Tickets & inf
+ 
+o: https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-
+ 
+york-12-04-2026/event/000064F0DFF524D2
+URL:https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new
+ 
+-york-12-04-2026/event/000064F0DFF524D2
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-2@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T200000
+DTEND;TZID=America/New_York:20261204T220000
+SUMMARY:Julien Baker (18 and Over)
+LOCATION:Music Hall of Williamsburg\, Williamsburg
+DESCRIPTION:Julien Baker's hushed\, gut-punch songwriting fills Music Hall 
+ 
+of Williamsburg. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1
+ 
+AAA9bz
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA9bz
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-3@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T200000
+DTEND;TZID=America/New_York:20261204T220000
+SUMMARY:Cindy Blackman Santana
+LOCATION:Blue Note Jazz Club - NY\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Drummer Cindy Blackman Santana leads her band through a late se
+ 
+t at the Blue Note. Tickets & info: https://www.ticketweb.com/event/cindy-b
+ 
+lackman-santana-blue-note-jazz-club-tickets/15031953
+URL:https://www.ticketweb.com/event/cindy-blackman-santana-blue-note-jazz-c
+ 
+lub-tickets/15031953
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-4@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T200000
+DTEND;TZID=America/New_York:20261204T220000
+SUMMARY:The Chelsea Symphony: Holiday
+LOCATION:St. Paul's German Evangelical Lutheran Church\, Chelsea-Hudson Yar
+ 
+ds
+DESCRIPTION:Prokofiev\, Ellington's Nutcracker Suite and Sleigh Ride\, with
+ 
+ Carol Kane narrating 'The Night Before Christmas.' Tickets & info: https:/
+ 
+/www.eventbrite.com/e/the-chelsea-symphony-holiday-tickets-1999442134247
+URL:https://www.eventbrite.com/e/the-chelsea-symphony-holiday-tickets-19994
+ 
+42134247
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-5@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T100000
+DTEND;TZID=America/New_York:20261204T120000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:Ninety minutes of precision kicks\, toy soldiers\, and the Para
+ 
+de of the Wooden Soldiers — the definitive NYC Christmas show. Tickets & 
+ 
+info: https://www.ticketmaster.com/christmas-spectacular-starring-the-radio
+ 
+-city-new-york-new-york-12-04-2026/event/3C006457CFC31FBC
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-04-2026/event/3C006457CFC31FBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-6@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T193000
+DTEND;TZID=America/New_York:20261204T213000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Ailey's company brings its season to City Center — Revelation
+ 
+s and all. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAvxxF
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxxF
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-7@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T193000
+DTEND;TZID=America/New_York:20261204T213000
+SUMMARY:Oh\, Mary!
+LOCATION:Lyceum Theatre\, Midtown-Times Square
+DESCRIPTION:The deliriously funny Broadway hit about Mary Todd Lincoln — 
+ 
+still the best laugh in Midtown. Tickets & info: https://www.ticketmaster.c
+ 
+om/oh-mary-new-york-new-york-12-04-2026/event/Z1r9uZruZqGZ17J9xZ
+URL:https://www.ticketmaster.com/oh-mary-new-york-new-york-12-04-2026/event
+ 
+/Z1r9uZruZqGZ17J9xZ
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-8@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T200000
+DTEND;TZID=America/New_York:20261204T220000
+SUMMARY:George Balanchine's The Nutcracker
+LOCATION:David H. Koch Theater\, Upper West Side-Lincoln Square
+DESCRIPTION:Balanchine's Nutcracker\, all snowflakes and sugarplums\, at Li
+ 
+ncoln Center. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAZ
+ 
+e-P
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZe-P
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-9@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T180000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Rohan Joshi
+LOCATION:Gramercy Theatre\, Gramercy
+DESCRIPTION:Indian stand-up star Rohan Joshi brings his sharp\, self-deprec
+ 
+ating hour to Gramercy Theatre. Tickets & info: https://www.ticketmaster.co
+ 
+m/rohan-joshi-new-york-new-york-12-04-2026/event/000064E8BBCBE04C
+URL:https://www.ticketmaster.com/rohan-joshi-new-york-new-york-12-04-2026/e
+ 
+vent/000064E8BBCBE04C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-10@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T184500
+DTEND;TZID=America/New_York:20261204T204500
+SUMMARY:Stand-up at Comedy Cellar (MacDougal Street): Jon Laster\, Lenny Ma
+ 
+rcus\, Greer Barnes\, Colin Quinn & more
+LOCATION:Comedy Cellar (MacDougal Street)\, Greenwich Village
+DESCRIPTION:Colin Quinn\, Greer Barnes and Lynne Koplitz on the MacDougal S
+ 
+treet bill — the classic Village room. Tickets & info: https://www.comedy
+ 
+cellar.com/reservations-newyork/?showid=1796409900
+URL:https://www.comedycellar.com/reservations-newyork/?showid=1796409900
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-11@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:Comedy Night at Don't Tell Mama!
+LOCATION:Don't Tell Mama\, Midtown-Times Square
+DESCRIPTION:Stand-up in the legendary Restaurant Row room — Olga Namer\, 
+ 
+Tom Kelly and more\, plus an after-party across the street. Tickets & info:
+ 
+ https://KillerComedyDec4.eventbrite.com
+URL:https://KillerComedyDec4.eventbrite.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-12@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T200000
+DTEND;TZID=America/New_York:20261204T220000
+SUMMARY:Billy Crystal
+LOCATION:Imperial Theatre - NY\, Hell's Kitchen
+DESCRIPTION:Billy Crystal's solo show '860' — a rare\, limited Broadway r
+ 
+un from the comedy legend. Tickets & info: https://www.ticketmaster.com/bil
+ 
+ly-crystal-860-new-york-new-york-12-04-2026/event/Z1r9uZruZqGZ1AvZa_x
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-04-
+ 
+2026/event/Z1r9uZruZqGZ1AvZa_x
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-13@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Capra's holiday classic on 35mm at IFC — the 7 PM show is the
+ 
+ one to catch. Tickets & info: https://www.ifccenter.com/films/its-a-wonder
+ 
+ful-life/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-14@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:On Cinematography: A Conversation with Arthur Jafa
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Julie Dash's Daughters of the Dust on the big screen\, then Art
+ 
+hur Jafa talks cinematography with Shawn Peters. Tickets & info: https://me
+ 
+trograph.com/film/9999005112-on-cinematography-a-conversation-with-arthur-j
+ 
+afa/
+URL:https://metrograph.com/film/9999005112-on-cinematography-a-conversation
+ 
+-with-arthur-jafa/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-15@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T232500
+DTEND;TZID=America/New_York:20261205T012500
+SUMMARY:Tokyo Godfathers
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Satoshi Kon's Christmas-set anime gem\, late-night at IFC — t
+ 
+hree drifters\, one found baby\, one wild night. Tickets & info: https://ww
+ 
+w.ifccenter.com/films/tokyo-godfathers/
+URL:https://www.ifccenter.com/films/tokyo-godfathers/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-16@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T090000
+DTEND;TZID=America/New_York:20261204T110000
+SUMMARY:44th Annual Wreath Interpretations at the Arsenal Gallery
+LOCATION:Arsenal (in Central Park)\, Central Park
+DESCRIPTION:Thirty-one gloriously weird handcrafted wreaths — spray-paint
+ 
+ cans\, found gloves\, old tech — free at the Arsenal Gallery. Tickets & 
+ 
+info: http://www.nycgovparks.org/events/2026/12/04/44th-annual-wreath-inter
+ 
+pretations-at-the-arsenal-gallery
+URL:http://www.nycgovparks.org/events/2026/12/04/44th-annual-wreath-interpr
+ 
+etations-at-the-arsenal-gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-17@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Handcrafted lanterns\, acrobats and face-changing performers li
+ 
+ght up Snug Harbor for its 50th anniversary season. Tickets & info: http://
+ 
+www.nycgovparks.org/events/2026/12/04/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/04/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-18@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T190000
+SUMMARY:The Brooklyn Rare Book Fair
+LOCATION:XX V\, Williamsburg
+DESCRIPTION:Friday preview night: thousands of rare books and ephemera in a
+ 
+ North Williamsburg loft\, before the weekend crowds. Tickets & info: https
+ 
+://www.eventbrite.com/e/the-brooklyn-rare-book-fair-tickets-2003779377057
+URL:https://www.eventbrite.com/e/the-brooklyn-rare-book-fair-tickets-200377
+ 
+9377057
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-19@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T180000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Strong Rope First Friday: Ellie d'Eustachio
+LOCATION:Strong Rope Brewery\, Red Hook
+DESCRIPTION:First Friday opening for textile artist Ellie d'Eustachio at St
+ 
+rong Rope Brewery — DJ\, food truck\, and a proper Brooklyn brewery hang.
+ 
+ Tickets & info: https://partiful.com/e/XE4kgHFJy3HiHHwPtqO5?c=kaHobYh3
+URL:https://partiful.com/e/XE4kgHFJy3HiHHwPtqO5?c=kaHobYh3
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-20@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T190000
+SUMMARY:Free Tasting: Old Norse Jule Danish Holiday Mead at Union Square Wi
+ 
+nes
+LOCATION:Union Square Wine & Spirits\, Greenwich Village
+DESCRIPTION:Denmark's once-a-year holiday mead\, poured free at Union Squar
+ 
+e Wines — plus Viking Blod and Odin's Skull. Tickets & info: https://www.
+ 
+eventbrite.com/e/free-tasting-old-norse-jule-danish-holiday-mead-at-union-s
+ 
+quare-wines-tickets-2005215408265
+URL:https://www.eventbrite.com/e/free-tasting-old-norse-jule-danish-holiday
+ 
+-mead-at-union-square-wines-tickets-2005215408265
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-21@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T183000
+DTEND;TZID=America/New_York:20261204T203000
+SUMMARY:SALE Melt & Mingle: Raclette Party & Cheese Tasting
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:A guided cheese tasting and wine at Murray's\, then everything 
+ 
+draped in melted raclette. Tickets & info: https://www.eventbrite.com/e/sal
+ 
+e-melt-mingle-raclette-party-cheese-tasting-registration-2000190273953
+URL:https://www.eventbrite.com/e/sale-melt-mingle-raclette-party-cheese-tas
+ 
+ting-registration-2000190273953
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-22@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:Truffle & Wine Dinner featuring Urbani Truffles
+LOCATION:Eataly NYC Flatiron\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Five courses of white and black truffle at Eataly Flatiron's Ba
+ 
+r Milano\, each paired with serious Italian wine. Tickets & info: https://w
+ 
+ww.eventbrite.com/e/truffle-wine-dinner-featuring-urbani-truffles-tickets-2
+ 
+004312790511
+URL:https://www.eventbrite.com/e/truffle-wine-dinner-featuring-urbani-truff
+ 
+les-tickets-2004312790511
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-23@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:Book Launch: Register the Missing with Ansley Moon
+LOCATION:Cafe con Libros\, Crown Heights (North)
+DESCRIPTION:Poet Ansley Moon launches Register the Missing — a collection
+ 
+ on adoption\, immigration and the silences that follow — at Cafe con Lib
+ 
+ros. Tickets & info: https://bookevents.nyc/events/ansley-moon-dec-4-2026
+URL:https://bookevents.nyc/events/ansley-moon-dec-4-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-24@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:Rebecca Carroll & Kiese Laymon in Conversation~Surviving The White 
+ 
+Gaze at Five
+LOCATION:Gladys Books & Wine\, Bedford-Stuyvesant (East)
+DESCRIPTION:Rebecca Carroll and Kiese Laymon talk Surviving the White Gaze\
+ 
+, five years on — $20 includes a signed copy. Tickets & info: https://boo
+ 
+kevents.nyc/events/kiese-laymon-gladys-books-wine-dec-4-2026
+URL:https://bookevents.nyc/events/kiese-laymon-gladys-books-wine-dec-4-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-25@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T180000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Holiday Craft Session
+LOCATION:​PLANTED CAFE\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Make your own holiday cards and gift wrap with Climate Designer
+ 
+s NYC at Planted Cafe — bring scrap paper and magazines. Tickets & info: 
+ 
+https://luma.com/711rhia8
+URL:https://luma.com/711rhia8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-26@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T190000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:Wine 101: Where It Is
+LOCATION:Liz's Book Bar\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Why do the same few wine regions dominate every shelf? Liz's Bo
+ 
+ok Bar charts the wine world — with 4–5 tastes included. Tickets & info
+ 
+: https://www.eventbrite.com/e/wine-101-where-it-is-tickets-2004913686808
+URL:https://www.eventbrite.com/e/wine-101-where-it-is-tickets-2004913686808
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-27@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T190000
+SUMMARY:The Dach Society of New York: Glühwein Event
+LOCATION:Cork Wine Bar (Seaport)\, Financial District-Battery Park City
+DESCRIPTION:Glühwein under the lights at Cork Wine Bar in the Seaport — 
+ 
+$40 covers two glasses\; pay ahead via Zelle or Venmo. Tickets & info: http
+ 
+s://luma.com/67af1pam
+URL:https://luma.com/67af1pam
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-28@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T163000
+DTEND;TZID=America/New_York:20261204T183000
+SUMMARY:NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Express luxury bus from Times Square to Brooklyn's most over-th
+ 
+e-top holiday lights\, with hot cocoa and a cookie. Tickets & info: https:/
+ 
+/www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-coco
+ 
+a-tickets-1981507138191
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507138191
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261204-29@concierge
+DTSTAMP:20261204T130627Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T190000
+SUMMARY:🗽 NYC Founders: In Person Meetup
+LOCATION:LOLITA\, Midtown-Times Square
+DESCRIPTION:A relaxed founder happy hour at Lolita in Midtown — bring wha
+ 
+t you're building\, leave with a useful connection. Tickets & info: https:/
+ 
+/luma.com/7eq8lwcw
+URL:https://luma.com/7eq8lwcw
+END:VEVENT
+END:VCALENDAR
