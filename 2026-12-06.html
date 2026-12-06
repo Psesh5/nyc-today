@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Sunday, December 6</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Sunday, December 6</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-06.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="The 8 Nights of Hanukkah with Yo La Tengo">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-06-2026/event/000064F1B07C5542">The 8 Nights of Hanukkah with Yo La Tengo</a></h3>
+<div class="meta">7:30 PM · Bowery Ballroom, Lower East Side · $50</div>
+<p>Night three of Yo La Tengo&#x27;s eight-night Hanukkah residency — the indie institution&#x27;s annual holiday ritual, back at the Bowery.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-06-2026/event/000064F1B07C5542">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="The World Famous Harlem Gospel Choir">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14266754">The World Famous Harlem Gospel Choir</a></h3>
+<div class="meta">1:30 PM · Blue Note Jazz Club, Greenwich Village · $38.24</div>
+<p>The world-famous Harlem Gospel Choir brings its joyful, roof-raising harmonies to the Blue Note for a Sunday matinee.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14266754">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Grand Army Plaza Menorah Lighting">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-06/">Grand Army Plaza Menorah Lighting</a></h3>
+<div class="meta">4:00 PM · Prospect Park, Prospect Park</div>
+<p>Night three of Chanukah: Brooklyn&#x27;s biggest menorah lights Grand Army Plaza, with live music and latkes.</p>
+<a class="tickets" href="https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-06/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Candlelight: A Service of Lessons &amp; Carols">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/candlelight-a-service-of-lessons-carols-tickets-2004067058520">Candlelight: A Service of Lessons &amp; Carols</a></h3>
+<div class="meta">4:00 PM · 7 Rutherford Pl, Gramercy</div>
+<p>Carols, candles and readings in a candlelit Gramercy church — a quiet, beautiful way to spend a Sunday afternoon.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/candlelight-a-service-of-lessons-carols-tickets-2004067058520">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-4" data-name="George Balanchine&#x27;s The Nutcracker">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZex4">George Balanchine&#x27;s The Nutcracker</a></h3>
+<div class="meta">1:00 PM · David H. Koch Theater, Upper West Side-Lincoln Square</div>
+<p>Balanchine&#x27;s Nutcracker at Lincoln Center: the definitive New York holiday ballet, snowflakes, sugar plums and all.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZex4">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Christmas Spectacular Starring The Radio City Rockettes">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-06-2026/event/3C006457CFFA1FDE">Christmas Spectacular Starring The Radio City Rockettes</a></h3>
+<div class="meta">10:00 AM · Radio City Music Hall, Midtown-Times Square</div>
+<p>The Rockettes&#x27; Christmas Spectacular — high kicks, living nativity and 90 minutes of pure New York holiday tradition.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-06-2026/event/3C006457CFFA1FDE">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxx8">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">2:00 PM · New York City Center, Hell&#x27;s Kitchen</div>
+<p>Alvin Ailey&#x27;s company returns to City Center with its signature blend of power, grace and Revelations&#x27; roof-raising finale.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxx8">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/06/a-christmas-carol-at-the-merchants-house">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">6:00 PM · Merchant&#x27;s House Museum, Greenwich Village</div>
+<p>Dickens&#x27; Christmas Carol read aloud in a candlelit 1832 merchant&#x27;s house — small, atmospheric and free.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/06/a-christmas-carol-at-the-merchants-house">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-8" data-name="Sammy Obeid: A New York Witty Sunday">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/sammy-obeid-a-new-york-witty-sunday-tickets-2003531842675">Sammy Obeid: A New York Witty Sunday</a></h3>
+<div class="meta">3:30 PM · Gerald W Lynch Theater, Upper West Side-Lincoln Square</div>
+<p>Stand-up Sammy Obeid brings his quick-witted, crowd-work-heavy set to the Upper West Side for a Sunday matinee.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/sammy-obeid-a-new-york-witty-sunday-tickets-2003531842675">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="The Sunday Reset ft. Reg Thomas, Nico Carney, Ayanna Dookie, Elle Orlando, and Chris Renois">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-sunday-reset-ft-reg-brooklyn-improv-the-main-room-tickets/15075323">The Sunday Reset ft. Reg Thomas, Nico Carney, Ayanna Dookie, Elle Orlando, and Chris Renois</a></h3>
+<div class="meta">7:00 PM · Brooklyn Improv (The Main Room), Williamsburg · $20.37</div>
+<p>Five comics, one Brooklyn stage — a laid-back Sunday-night lineup at Brooklyn Improv&#x27;s main room.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-sunday-reset-ft-reg-brooklyn-improv-the-main-room-tickets/15075323">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="About Last Night: Dating Disaster Stories NYC!">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/about-last-night-dating-disaster-stories-nyc-tickets-2003928039711">About Last Night: Dating Disaster Stories NYC!</a></h3>
+<div class="meta">8:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>New Yorkers recount their worst dates on stage — cringe, catharsis and a lot of laughs at littlefield.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/about-last-night-dating-disaster-stories-nyc-tickets-2003928039711">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-11" data-name="It&#x27;s a Wonderful Life">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/its-a-wonderful-life/">It&#x27;s a Wonderful Life</a></h3>
+<div class="meta">7:00 PM · IFC Center, Greenwich Village</div>
+<p>Capra&#x27;s holiday classic on 35mm at the IFC — the 7pm show is the one to catch.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/its-a-wonderful-life/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Home Alone">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/williamsburg/movies/home-alone/">Home Alone</a></h3>
+<div class="meta">11:15 AM · Nitehawk Cinema Williamsburg, Williamsburg · $9</div>
+<p>A morning screening of Home Alone at Nitehawk — pizza, a big screen and Kevin McCallister&#x27;s greatest hits.</p>
+<a class="tickets" href="https://nitehawkcinema.com/williamsburg/movies/home-alone/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Daughters of the Dust">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999002729-daughters-of-the-dust/">Daughters of the Dust</a></h3>
+<div class="meta">2:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Julie Dash&#x27;s landmark 1991 film, restored in 4K — a lyrical, essential piece of American cinema at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999002729-daughters-of-the-dust/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-14" data-name="Winter Haven Opening Weekend">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/06/winter-haven-opening-weekend">Winter Haven Opening Weekend</a></h3>
+<div class="meta">10:00 AM · Wave Hill, Riverdale-Spuyten Duyvil</div>
+<p>Wave Hill&#x27;s winter season opens with art, ice carving and Hudson views — a gorgeous Bronx garden escape.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/06/winter-haven-opening-weekend">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Art of Manga @ Brooklyn Museum">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/m2tuvxqo">Art of Manga @ Brooklyn Museum</a></h3>
+<div class="meta">11:00 AM · Brooklyn Museum, Prospect Park</div>
+<p>Join a friendly group visit to the Brooklyn Museum&#x27;s manga exhibition, then wander the museum on your own.</p>
+<a class="tickets" href="https://luma.com/m2tuvxqo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="The Greenpointers Analog Holiday Market">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-greenpointers-analog-holiday-market-tickets-2005726393636">The Greenpointers Analog Holiday Market</a></h3>
+<div class="meta">1:00 PM · 67 West St, Greenpoint</div>
+<p>An old-school holiday market in the Greenpoint Loft: makers, mulled wine, $5 drinks and free donuts for the first thousand.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-greenpointers-analog-holiday-market-tickets-2005726393636">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Holiday Festival &amp; Tree Lighting Celebration">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/06/holiday-festival-tree-lighting-celebration">Holiday Festival &amp; Tree Lighting Celebration</a></h3>
+<div class="meta">3:00 PM · Great Lawn (in Astoria Park), Astoria Park</div>
+<p>Astoria Park&#x27;s free holiday festival and tree lighting — carols, crafts and community on the Great Lawn.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/06/holiday-festival-tree-lighting-celebration">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="LES Holiday Parade 2026">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://rundown.city/nyc/e/65012/">LES Holiday Parade 2026</a></h3>
+<div class="meta">11:00 AM · Grand Street (Allen St to Orchard St), Lower East Side · Free</div>
+<p>The Lower East Side&#x27;s annual holiday parade rolls down Grand Street with marching bands, dancers and neighborhood cheer.</p>
+<a class="tickets" href="https://rundown.city/nyc/e/65012/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-19" data-name="Sunday Greenmarket at Bartel-Pritchard Square">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.prospectpark.org/event/sunday-greenmarket-at-bartel-pritchard-square-4/2026-12-06/">Sunday Greenmarket at Bartel-Pritchard Square</a></h3>
+<div class="meta">9:00 AM · Prospect Park, Prospect Park</div>
+<p>Stock up on local produce, baked goods and fresh-caught fish at Prospect Park&#x27;s Sunday greenmarket.</p>
+<a class="tickets" href="https://www.prospectpark.org/event/sunday-greenmarket-at-bartel-pritchard-square-4/2026-12-06/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Bin Bin Sake&#x27;s 5th Annual Holiday Market">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/bin-bin-sakes-5th-annual-holiday-market-tickets-2004789950710">Bin Bin Sake&#x27;s 5th Annual Holiday Market</a></h3>
+<div class="meta">12:00 PM · Rule of Thirds, Greenpoint</div>
+<p>A sake-soaked holiday market at Rule of Thirds: tastings, gifts and Greenpoint&#x27;s best pours.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/bin-bin-sakes-5th-annual-holiday-market-tickets-2004789950710">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-21" data-name="Flash Class: Cavatelli | Eataly SoHo Anniversary Edition">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/flash-class-cavatelli-eataly-soho-anniversary-edition-tickets-2005490951422">Flash Class: Cavatelli | Eataly SoHo Anniversary Edition</a></h3>
+<div class="meta">11:00 AM · Eataly Soho, SoHo-Little Italy-Hudson Square</div>
+<p>Learn to roll fresh cavatelli by hand at Eataly SoHo — a quick, delicious flash class.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/flash-class-cavatelli-eataly-soho-anniversary-edition-tickets-2005490951422">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="From Roll to Book · Yituo Lab + spec collective">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/euo7bo9u">From Roll to Book · Yituo Lab + spec collective</a></h3>
+<div class="meta">1:00 PM · 56 Bogart St, East Williamsburg · $26</div>
+<p>Turn a roll of paper into an accordion zine: a hands-on large-format printing and bookbinding workshop in Bushwick.</p>
+<a class="tickets" href="https://luma.com/euo7bo9u">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-23" data-name="La Cultura Shop: NYC&#x27;s Biggest All Latino Holiday Mercado">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/culturashop2">La Cultura Shop: NYC&#x27;s Biggest All Latino Holiday Mercado</a></h3>
+<div class="meta">11:00 AM · 155 Water St, Downtown Brooklyn-DUMBO-Boerum Hill · $13.5</div>
+<p>NYC&#x27;s biggest all-Latino holiday mercado: 30 Latino-owned brands, mezcal, coquito and a live DJ in DUMBO.</p>
+<a class="tickets" href="https://luma.com/culturashop2">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Astoria Philosophy Book Club: Frantz Fanon’s The Wretched of the Earth [CH 1-2]">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/zl1s8kyq">Astoria Philosophy Book Club: Frantz Fanon’s The Wretched of the Earth [CH 1-2]</a></h3>
+<div class="meta">2:30 PM · QED Astoria, Astoria (North)-Ditmars-Steinway</div>
+<p>A neighborhood read of Fanon&#x27;s The Wretched of the Earth, chapters 1–2, over coffee at QED Astoria.</p>
+<a class="tickets" href="https://luma.com/zl1s8kyq">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-25" data-name="Mark Kurlansky discusses SALT: A World History at B&amp;N Union Square">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/mark-kurlansky-discusses-salt-a-world-history-at-bn-union-square-tickets-2004044856112">Mark Kurlansky discusses SALT: A World History at B&amp;N Union Square</a></h3>
+<div class="meta">3:00 PM · Barnes &amp; Noble, Midtown South-Flatiron-Union Square · $36.29</div>
+<p>Mark Kurlansky on SALT — the history of the world through a pinch of salt — at Barnes &amp; Noble Union Square.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/mark-kurlansky-discusses-salt-a-world-history-at-bn-union-square-tickets-2004044856112">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="Lectures on Tap - &quot;How 2026 Changed Mathematics Forever&quot;">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lectures-on-tap-how-2026-changed-mathematics-forever-tickets-2004679779184">Lectures on Tap - &quot;How 2026 Changed Mathematics Forever&quot;</a></h3>
+<div class="meta">6:30 PM · Tribeca, Tribeca-Civic Center</div>
+<p>A bar-room lecture on how 2026 changed mathematics forever — big ideas, cold drinks, no homework.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lectures-on-tap-how-2026-changed-mathematics-forever-tickets-2004679779184">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-27" data-name="Exclusive Tour Inside the Woolworth Building: Holiday Edition">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/exclusive-tour-inside-the-woolworth-building-holiday-edition-registration-2003408725428">Exclusive Tour Inside the Woolworth Building: Holiday Edition</a></h3>
+<div class="meta">11:00 AM · The Woolworth Building (Inside Lobby), Financial District-Battery Park City</div>
+<p>Step inside the Woolworth Building&#x27;s gilded lobby on a holiday-edition tour of the 1913 skyscraper.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/exclusive-tour-inside-the-woolworth-building-holiday-edition-registration-2003408725428">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-28" data-name="New York Knicks v. Washington Wizards">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-knicks-v-washington-wizards-new-york-new-york-12-06-2026/event/3B006511E9248643">New York Knicks v. Washington Wizards</a></h3>
+<div class="meta">6:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>The Knicks host the Wizards at the Garden on a Sunday night — a classic MSG evening.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-knicks-v-washington-wizards-new-york-new-york-12-06-2026/event/3B006511E9248643">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-06";
+const NAMES = ["The 8 Nights of Hanukkah with Yo La Tengo", "The World Famous Harlem Gospel Choir", "Grand Army Plaza Menorah Lighting", "Candlelight: A Service of Lessons & Carols", "George Balanchine's The Nutcracker", "Christmas Spectacular Starring The Radio City Rockettes", "Alvin Ailey Dance Theater", "A Christmas Carol at the Merchant's House", "Sammy Obeid: A New York Witty Sunday", "The Sunday Reset ft. Reg Thomas, Nico Carney, Ayanna Dookie, Elle Orlando, and Chris Renois", "About Last Night: Dating Disaster Stories NYC!", "It's a Wonderful Life", "Home Alone", "Daughters of the Dust", "Winter Haven Opening Weekend", "Art of Manga @ Brooklyn Museum", "The Greenpointers Analog Holiday Market", "Holiday Festival & Tree Lighting Celebration", "LES Holiday Parade 2026", "Sunday Greenmarket at Bartel-Pritchard Square", "Bin Bin Sake's 5th Annual Holiday Market", "Flash Class: Cavatelli | Eataly SoHo Anniversary Edition", "From Roll to Book \u00b7 Yituo Lab + spec collective", "La Cultura Shop: NYC's Biggest All Latino Holiday Mercado", "Astoria Philosophy Book Club: Frantz Fanon\u2019s The Wretched of the Earth [CH 1-2]", "Mark Kurlansky discusses SALT: A World History at B&N Union Square", "Lectures on Tap - \"How 2026 Changed Mathematics Forever\"", "Exclusive Tour Inside the Woolworth Building: Holiday Edition", "New York Knicks v. Washington Wizards"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261206-0@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T193000
+DTEND;TZID=America/New_York:20261206T213000
+SUMMARY:The 8 Nights of Hanukkah with Yo La Tengo
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:Night three of Yo La Tengo's eight-night Hanukkah residency —
+ 
+ the indie institution's annual holiday ritual\, back at the Bowery. Ticket
+ 
+s & info: https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-yo
+ 
+rk-new-york-12-06-2026/event/000064F1B07C5542
+URL:https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new
+ 
+-york-12-06-2026/event/000064F1B07C5542
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-1@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T133000
+DTEND;TZID=America/New_York:20261206T153000
+SUMMARY:The World Famous Harlem Gospel Choir
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:The world-famous Harlem Gospel Choir brings its joyful\, roof-r
+ 
+aising harmonies to the Blue Note for a Sunday matinee. Tickets & info: htt
+ 
+ps://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-
+ 
+club-tickets/14266754
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-not
+ 
+e-jazz-club-tickets/14266754
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-2@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T160000
+DTEND;TZID=America/New_York:20261206T180000
+SUMMARY:Grand Army Plaza Menorah Lighting
+LOCATION:Prospect Park\, Prospect Park
+DESCRIPTION:Night three of Chanukah: Brooklyn's biggest menorah lights Gran
+ 
+d Army Plaza\, with live music and latkes. Tickets & info: https://www.pros
+ 
+pectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-06/
+URL:https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/
+ 
+2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-3@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T160000
+DTEND;TZID=America/New_York:20261206T180000
+SUMMARY:Candlelight: A Service of Lessons & Carols
+LOCATION:7 Rutherford Pl\, Gramercy
+DESCRIPTION:Carols\, candles and readings in a candlelit Gramercy church 
+ 
+ a quiet\, beautiful way to spend a Sunday afternoon. Tickets & info: http
+ 
+s://www.eventbrite.com/e/candlelight-a-service-of-lessons-carols-tickets-20
+ 
+04067058520
+URL:https://www.eventbrite.com/e/candlelight-a-service-of-lessons-carols-ti
+ 
+ckets-2004067058520
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-4@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T130000
+DTEND;TZID=America/New_York:20261206T150000
+SUMMARY:George Balanchine's The Nutcracker
+LOCATION:David H. Koch Theater\, Upper West Side-Lincoln Square
+DESCRIPTION:Balanchine's Nutcracker at Lincoln Center: the definitive New Y
+ 
+ork holiday ballet\, snowflakes\, sugar plums and all. Tickets & info: http
+ 
+s://www.ticketmaster.com/event/Z7r9jZ1AAZex4
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZex4
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-5@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T100000
+DTEND;TZID=America/New_York:20261206T120000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:The Rockettes' Christmas Spectacular — high kicks\, living na
+ 
+tivity and 90 minutes of pure New York holiday tradition. Tickets & info: h
+ 
+ttps://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-n
+ 
+ew-york-new-york-12-06-2026/event/3C006457CFFA1FDE
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-06-2026/event/3C006457CFFA1FDE
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-6@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T140000
+DTEND;TZID=America/New_York:20261206T160000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Alvin Ailey's company returns to City Center with its signature
+ 
+ blend of power\, grace and Revelations' roof-raising finale. Tickets & inf
+ 
+o: https://www.ticketmaster.com/event/Z7r9jZ1AAvxx8
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxx8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-7@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T180000
+DTEND;TZID=America/New_York:20261206T200000
+SUMMARY:A Christmas Carol at the Merchant's House
+LOCATION:Merchant's House Museum\, Greenwich Village
+DESCRIPTION:Dickens' Christmas Carol read aloud in a candlelit 1832 merchan
+ 
+t's house — small\, atmospheric and free. Tickets & info: http://www.nycg
+ 
+ovparks.org/events/2026/12/06/a-christmas-carol-at-the-merchants-house
+URL:http://www.nycgovparks.org/events/2026/12/06/a-christmas-carol-at-the-m
+ 
+erchants-house
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-8@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T153000
+DTEND;TZID=America/New_York:20261206T173000
+SUMMARY:Sammy Obeid: A New York Witty Sunday
+LOCATION:Gerald W Lynch Theater\, Upper West Side-Lincoln Square
+DESCRIPTION:Stand-up Sammy Obeid brings his quick-witted\, crowd-work-heavy
+ 
+ set to the Upper West Side for a Sunday matinee. Tickets & info: https://w
+ 
+ww.eventbrite.com/e/sammy-obeid-a-new-york-witty-sunday-tickets-20035318426
+ 
+75
+URL:https://www.eventbrite.com/e/sammy-obeid-a-new-york-witty-sunday-ticket
+ 
+s-2003531842675
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-9@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T190000
+DTEND;TZID=America/New_York:20261206T210000
+SUMMARY:The Sunday Reset ft. Reg Thomas\, Nico Carney\, Ayanna Dookie\, Ell
+ 
+e Orlando\, and Chris Renois
+LOCATION:Brooklyn Improv (The Main Room)\, Williamsburg
+DESCRIPTION:Five comics\, one Brooklyn stage — a laid-back Sunday-night l
+ 
+ineup at Brooklyn Improv's main room. Tickets & info: https://www.ticketweb
+ 
+.com/event/the-sunday-reset-ft-reg-brooklyn-improv-the-main-room-tickets/15
+ 
+075323
+URL:https://www.ticketweb.com/event/the-sunday-reset-ft-reg-brooklyn-improv
+ 
+-the-main-room-tickets/15075323
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-10@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T200000
+DTEND;TZID=America/New_York:20261206T220000
+SUMMARY:About Last Night: Dating Disaster Stories NYC!
+LOCATION:littlefield\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:New Yorkers recount their worst dates on stage — cringe\, cat
+ 
+harsis and a lot of laughs at littlefield. Tickets & info: https://www.even
+ 
+tbrite.com/e/about-last-night-dating-disaster-stories-nyc-tickets-200392803
+ 
+9711
+URL:https://www.eventbrite.com/e/about-last-night-dating-disaster-stories-n
+ 
+yc-tickets-2003928039711
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-11@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T190000
+DTEND;TZID=America/New_York:20261206T210000
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Capra's holiday classic on 35mm at the IFC — the 7pm show is 
+ 
+the one to catch. Tickets & info: https://www.ifccenter.com/films/its-a-won
+ 
+derful-life/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-12@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T111500
+DTEND;TZID=America/New_York:20261206T131500
+SUMMARY:Home Alone
+LOCATION:Nitehawk Cinema Williamsburg\, Williamsburg
+DESCRIPTION:A morning screening of Home Alone at Nitehawk — pizza\, a big
+ 
+ screen and Kevin McCallister's greatest hits. Tickets & info: https://nite
+ 
+hawkcinema.com/williamsburg/movies/home-alone/
+URL:https://nitehawkcinema.com/williamsburg/movies/home-alone/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-13@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T140000
+DTEND;TZID=America/New_York:20261206T160000
+SUMMARY:Daughters of the Dust
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Julie Dash's landmark 1991 film\, restored in 4K — a lyrical\
+ 
+, essential piece of American cinema at Metrograph. Tickets & info: https:/
+ 
+/metrograph.com/film/9999002729-daughters-of-the-dust/
+URL:https://metrograph.com/film/9999002729-daughters-of-the-dust/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-14@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T100000
+DTEND;TZID=America/New_York:20261206T120000
+SUMMARY:Winter Haven Opening Weekend
+LOCATION:Wave Hill\, Riverdale-Spuyten Duyvil
+DESCRIPTION:Wave Hill's winter season opens with art\, ice carving and Huds
+ 
+on views — a gorgeous Bronx garden escape. Tickets & info: http://www.nyc
+ 
+govparks.org/events/2026/12/06/winter-haven-opening-weekend
+URL:http://www.nycgovparks.org/events/2026/12/06/winter-haven-opening-weeke
+ 
+nd
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-15@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T110000
+DTEND;TZID=America/New_York:20261206T130000
+SUMMARY:Art of Manga @ Brooklyn Museum
+LOCATION:Brooklyn Museum\, Prospect Park
+DESCRIPTION:Join a friendly group visit to the Brooklyn Museum's manga exhi
+ 
+bition\, then wander the museum on your own. Tickets & info: https://luma.c
+ 
+om/m2tuvxqo
+URL:https://luma.com/m2tuvxqo
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-16@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T130000
+DTEND;TZID=America/New_York:20261206T150000
+SUMMARY:The Greenpointers Analog Holiday Market
+LOCATION:67 West St\, Greenpoint
+DESCRIPTION:An old-school holiday market in the Greenpoint Loft: makers\, m
+ 
+ulled wine\, $5 drinks and free donuts for the first thousand. Tickets & in
+ 
+fo: https://www.eventbrite.com/e/the-greenpointers-analog-holiday-market-ti
+ 
+ckets-2005726393636
+URL:https://www.eventbrite.com/e/the-greenpointers-analog-holiday-market-ti
+ 
+ckets-2005726393636
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-17@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T150000
+DTEND;TZID=America/New_York:20261206T170000
+SUMMARY:Holiday Festival & Tree Lighting Celebration
+LOCATION:Great Lawn (in Astoria Park)\, Astoria Park
+DESCRIPTION:Astoria Park's free holiday festival and tree lighting — caro
+ 
+ls\, crafts and community on the Great Lawn. Tickets & info: http://www.nyc
+ 
+govparks.org/events/2026/12/06/holiday-festival-tree-lighting-celebration
+URL:http://www.nycgovparks.org/events/2026/12/06/holiday-festival-tree-ligh
+ 
+ting-celebration
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-18@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T110000
+DTEND;TZID=America/New_York:20261206T130000
+SUMMARY:LES Holiday Parade 2026
+LOCATION:Grand Street (Allen St to Orchard St)\, Lower East Side
+DESCRIPTION:The Lower East Side's annual holiday parade rolls down Grand St
+ 
+reet with marching bands\, dancers and neighborhood cheer. Tickets & info: 
+ 
+https://rundown.city/nyc/e/65012/
+URL:https://rundown.city/nyc/e/65012/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-19@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T090000
+DTEND;TZID=America/New_York:20261206T110000
+SUMMARY:Sunday Greenmarket at Bartel-Pritchard Square
+LOCATION:Prospect Park\, Prospect Park
+DESCRIPTION:Stock up on local produce\, baked goods and fresh-caught fish a
+ 
+t Prospect Park's Sunday greenmarket. Tickets & info: https://www.prospectp
+ 
+ark.org/event/sunday-greenmarket-at-bartel-pritchard-square-4/2026-12-06/
+URL:https://www.prospectpark.org/event/sunday-greenmarket-at-bartel-pritcha
+ 
+rd-square-4/2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-20@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T120000
+DTEND;TZID=America/New_York:20261206T140000
+SUMMARY:Bin Bin Sake's 5th Annual Holiday Market
+LOCATION:Rule of Thirds\, Greenpoint
+DESCRIPTION:A sake-soaked holiday market at Rule of Thirds: tastings\, gift
+ 
+s and Greenpoint's best pours. Tickets & info: https://www.eventbrite.com/e
+ 
+/bin-bin-sakes-5th-annual-holiday-market-tickets-2004789950710
+URL:https://www.eventbrite.com/e/bin-bin-sakes-5th-annual-holiday-market-ti
+ 
+ckets-2004789950710
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-21@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T110000
+DTEND;TZID=America/New_York:20261206T130000
+SUMMARY:Flash Class: Cavatelli | Eataly SoHo Anniversary Edition
+LOCATION:Eataly Soho\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Learn to roll fresh cavatelli by hand at Eataly SoHo — a quic
+ 
+k\, delicious flash class. Tickets & info: https://www.eventbrite.com/e/fla
+ 
+sh-class-cavatelli-eataly-soho-anniversary-edition-tickets-2005490951422
+URL:https://www.eventbrite.com/e/flash-class-cavatelli-eataly-soho-annivers
+ 
+ary-edition-tickets-2005490951422
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-22@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T130000
+DTEND;TZID=America/New_York:20261206T150000
+SUMMARY:From Roll to Book · Yituo Lab + spec collective
+LOCATION:56 Bogart St\, East Williamsburg
+DESCRIPTION:Turn a roll of paper into an accordion zine: a hands-on large-f
+ 
+ormat printing and bookbinding workshop in Bushwick. Tickets & info: https:
+ 
+//luma.com/euo7bo9u
+URL:https://luma.com/euo7bo9u
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-23@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T110000
+DTEND;TZID=America/New_York:20261206T130000
+SUMMARY:La Cultura Shop: NYC's Biggest All Latino Holiday Mercado
+LOCATION:155 Water St\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:NYC's biggest all-Latino holiday mercado: 30 Latino-owned brand
+ 
+s\, mezcal\, coquito and a live DJ in DUMBO. Tickets & info: https://luma.c
+ 
+om/culturashop2
+URL:https://luma.com/culturashop2
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-24@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T143000
+DTEND;TZID=America/New_York:20261206T163000
+SUMMARY:Astoria Philosophy Book Club: Frantz Fanon’s The Wretched of the 
+ 
+Earth [CH 1-2]
+LOCATION:QED Astoria\, Astoria (North)-Ditmars-Steinway
+DESCRIPTION:A neighborhood read of Fanon's The Wretched of the Earth\, chap
+ 
+ters 1–2\, over coffee at QED Astoria. Tickets & info: https://luma.com/z
+ 
+l1s8kyq
+URL:https://luma.com/zl1s8kyq
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-25@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T150000
+DTEND;TZID=America/New_York:20261206T170000
+SUMMARY:Mark Kurlansky discusses SALT: A World History at B&N Union Square
+LOCATION:Barnes & Noble\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Mark Kurlansky on SALT — the history of the world through a p
+ 
+inch of salt — at Barnes & Noble Union Square. Tickets & info: https://ww
+ 
+w.eventbrite.com/e/mark-kurlansky-discusses-salt-a-world-history-at-bn-unio
+ 
+n-square-tickets-2004044856112
+URL:https://www.eventbrite.com/e/mark-kurlansky-discusses-salt-a-world-hist
+ 
+ory-at-bn-union-square-tickets-2004044856112
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-26@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T183000
+DTEND;TZID=America/New_York:20261206T203000
+SUMMARY:Lectures on Tap - "How 2026 Changed Mathematics Forever"
+LOCATION:Tribeca\, Tribeca-Civic Center
+DESCRIPTION:A bar-room lecture on how 2026 changed mathematics forever — 
+ 
+big ideas\, cold drinks\, no homework. Tickets & info: https://www.eventbri
+ 
+te.com/e/lectures-on-tap-how-2026-changed-mathematics-forever-tickets-20046
+ 
+79779184
+URL:https://www.eventbrite.com/e/lectures-on-tap-how-2026-changed-mathemati
+ 
+cs-forever-tickets-2004679779184
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-27@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T110000
+DTEND;TZID=America/New_York:20261206T130000
+SUMMARY:Exclusive Tour Inside the Woolworth Building: Holiday Edition
+LOCATION:The Woolworth Building (Inside Lobby)\, Financial District-Battery
+ 
+ Park City
+DESCRIPTION:Step inside the Woolworth Building's gilded lobby on a holiday-
+ 
+edition tour of the 1913 skyscraper. Tickets & info: https://www.eventbrite
+ 
+.com/e/exclusive-tour-inside-the-woolworth-building-holiday-edition-registr
+ 
+ation-2003408725428
+URL:https://www.eventbrite.com/e/exclusive-tour-inside-the-woolworth-buildi
+ 
+ng-holiday-edition-registration-2003408725428
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261206-28@concierge
+DTSTAMP:20261206T133658Z
+DTSTART;TZID=America/New_York:20261206T180000
+DTEND;TZID=America/New_York:20261206T200000
+SUMMARY:New York Knicks v. Washington Wizards
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:The Knicks host the Wizards at the Garden on a Sunday night —
+ 
+ a classic MSG evening. Tickets & info: https://www.ticketmaster.com/new-yo
+ 
+rk-knicks-v-washington-wizards-new-york-new-york-12-06-2026/event/3B006511E
+ 
+9248643
+URL:https://www.ticketmaster.com/new-york-knicks-v-washington-wizards-new-y
+ 
+ork-new-york-12-06-2026/event/3B006511E9248643
+END:VEVENT
+END:VCALENDAR
