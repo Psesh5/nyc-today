@@ -1,0 +1,437 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261207-0@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T200000
+DTEND;TZID=America/New_York:20261207T220000
+SUMMARY:Leslie Odom Jr.
+LOCATION:Stern Auditorium / Perelman Stage at Carnegie Hall\, Hell's Kitche
+ 
+n
+DESCRIPTION:The Hamilton star brings his Christmas tour to Carnegie Hall fo
+ 
+r one night of holiday classics and originals. Tickets & info: https://www.
+ 
+tickpick.com/buy-leslie-odom-jr--tickets-carnegie-hall-isaac-stern-auditori
+ 
+um-12-7-26-7pm/7913782/
+URL:https://www.tickpick.com/buy-leslie-odom-jr--tickets-carnegie-hall-isaa
+ 
+c-stern-auditorium-12-7-26-7pm/7913782/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-1@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T173000
+DTEND;TZID=America/New_York:20261207T193000
+SUMMARY:Vince Giordano and the Nighthawks
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:Grammy-winning 1920s jazz\, straight from the Boardwalk Empire 
+ 
+soundtrack\, in Birdland's early set. Tickets & info: https://www.ticketweb
+ 
+.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006
+ 
+533
+URL:https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdl
+ 
+and-theater-tickets/15006533
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-2@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Bella Kay\, Matt Quinn (Mt. Joy) & Taylor Meier (Caamp) 
+LOCATION:Brooklyn Bowl\, Williamsburg
+DESCRIPTION:Three indie-folk favorites share one Brooklyn Bowl stage for a 
+ 
+Backline benefit\, with a Lake Street Dive-led house band. Tickets & info: 
+ 
+https://www.ticketmaster.com/bella-kay-matt-quinn-mt-joy-brooklyn-new-york-
+ 
+12-07-2026/event/000065660008AFEC
+URL:https://www.ticketmaster.com/bella-kay-matt-quinn-mt-joy-brooklyn-new-y
+ 
+ork-12-07-2026/event/000065660008AFEC
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-3@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T180000
+DTEND;TZID=America/New_York:20261207T200000
+SUMMARY:DAVID BENOIT CHRISTMAS - A Tribute to Charlie Brown
+LOCATION:Iridium\, Midtown-Times Square
+DESCRIPTION:The pianist behind the Charlie Brown Christmas sound plays the 
+ 
+whole beloved score live at the Iridium. Tickets & info: https://www.ticket
+ 
+web.com/event/david-benoit-christmas-iridium-tickets/14380984
+URL:https://www.ticketweb.com/event/david-benoit-christmas-iridium-tickets/
+ 
+14380984
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-4@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T180000
+DTEND;TZID=America/New_York:20261207T200000
+SUMMARY:Grand Army Plaza Menorah Lighting
+LOCATION:Prospect Park\, Prospect Park
+DESCRIPTION:Brooklyn's giant menorah lights up for night four\, with live m
+ 
+usic\, latkes\, and gifts for the kids — free. Tickets & info: https://ww
+ 
+w.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-07/
+URL:https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/
+ 
+2026-12-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-5@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T182000
+DTEND;TZID=America/New_York:20261207T202000
+SUMMARY:I Don'T Want To Be A Man
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Two rediscovered silent Lubitsch farces from 1916–18\, with l
+ 
+ive piano and translated intertitles. Tickets & info: https://filmforum.org
+ 
+/film/i-dont-want-to-be-a-man-silent-lubitsch
+URL:https://filmforum.org/film/i-dont-want-to-be-a-man-silent-lubitsch
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-6@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T211500
+DTEND;TZID=America/New_York:20261207T231500
+SUMMARY:Memento
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Nolan's backwards neo-noir on 35mm at Metrograph — still the 
+ 
+best puzzle in the building. Tickets & info: https://metrograph.com/film/99
+ 
+99005093-memento/
+URL:https://metrograph.com/film/9999005093-memento/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-7@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T211500
+DTEND;TZID=America/New_York:20261207T231500
+SUMMARY:Hundreds of Beavers
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:The slapstick beaver epic returns for a holiday show with its f
+ 
+ight choreographer in person. (The 6:30 show is sold out\; 9:15 has seats.)
+ 
+ Tickets & info: https://www.ifccenter.com/films/hundreds-of-beavers/
+URL:https://www.ifccenter.com/films/hundreds-of-beavers/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-8@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Colin Quinn Returns to The CQ Room at Comedy Cellar
+LOCATION:Comedy Cellar\, Greenwich Village
+DESCRIPTION:The SNL alum and NYC comedy institution holds court in the CQ R
+ 
+oom with Nick Griffin. Tickets & info: https://www.comedycellar.com/reserva
+ 
+tions-newyork/?showid=1796670000
+URL:https://www.comedycellar.com/reservations-newyork/?showid=1796670000
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-9@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T193000
+DTEND;TZID=America/New_York:20261207T213000
+SUMMARY:Good Eggs ft: Mark Normand\, Caroline Hanes\, Matt Ruby\, Shivani D
+ 
+ave
+LOCATION:New York Comedy Club Upper West Side
+DESCRIPTION:Mark Normand's long-running UWS showcase — one of the best we
+ 
+ekly shows in the city. Tickets & info: https://newyorkcomedyclub.com/event
+ 
+s/mark-normand-caroline-hanes-matt-ruby-shivani-dave
+URL:https://newyorkcomedyclub.com/events/mark-normand-caroline-hanes-matt-r
+ 
+uby-shivani-dave
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-10@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T213000
+DTEND;TZID=America/New_York:20261207T233000
+SUMMARY:Tomorrow is Tonight
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:A sci-fi variety show set in 2070: clowning\, sketch\, puppets\
+ 
+, and interactive video games at Caveat. Tickets & info: https://www.eventb
+ 
+rite.com/e/tomorrow-is-tonight-tickets-2004094066301
+URL:https://www.eventbrite.com/e/tomorrow-is-tonight-tickets-2004094066301
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-11@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Here There Are Blueberries
+LOCATION:Barrymore Theatre-NY\, Hell's Kitchen
+DESCRIPTION:The acclaimed Holocaust drama moves to Broadway — a searing\,
+ 
+ essential night of theater. Tickets & info: https://www.ticketmaster.com/h
+ 
+ere-there-are-blueberries-new-york-new-york-12-07-2026/event/Z1r9uZruZqGZ1A
+ 
+vZ3_s
+URL:https://www.ticketmaster.com/here-there-are-blueberries-new-york-new-yo
+ 
+rk-12-07-2026/event/Z1r9uZruZqGZ1AvZ3_s
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-12@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Six (New York\, NY)
+LOCATION:Lena Horne Theatre\, Midtown-Times Square
+DESCRIPTION:Henry VIII's ex-wives as pop divas — 80 minutes of pure Broad
+ 
+way joy. Tickets & info: https://www.ticketmaster.com/six-new-york-ny-new-y
+ 
+ork-new-york-12-07-2026/event/Z1r9uZrrZbpZ1AeFoqo
+URL:https://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-07-20
+ 
+26/event/Z1r9uZrrZbpZ1AeFoqo
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-13@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T200000
+DTEND;TZID=America/New_York:20261207T220000
+SUMMARY:The Moth StorySLAM
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Five-minute true stories on 'Home for the Holidays' — funny\,
+ 
+ messy\, and very Brooklyn. Tickets & info: https://www.ticketmaster.com/th
+ 
+e-moth-storyslam-brooklyn-new-york-12-07-2026/event/300064BB1ED8EA7D
+URL:https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-07
+ 
+-2026/event/300064BB1ED8EA7D
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-14@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Jordan Roth + Richie Jackson: Radical Acts of Unrelenting Beauty
+LOCATION:Strand Books\, Greenwich Village
+DESCRIPTION:The Broadway producer on his Louvre fashion-performance book\, 
+ 
+in conversation at the Strand's Rare Book Room. Tickets & info: https://www
+ 
+.eventbrite.com/e/jordan-roth-richie-jackson-radical-acts-of-unrelenting-be
+ 
+auty-tickets-2003781494390
+URL:https://www.eventbrite.com/e/jordan-roth-richie-jackson-radical-acts-of
+ 
+-unrelenting-beauty-tickets-2003781494390
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-15@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T180000
+DTEND;TZID=America/New_York:20261207T200000
+SUMMARY:Disintegration 33 1/3: Andi Harriman in Conversation with Leila Tay
+ 
+lor
+LOCATION:Brooklyn Public Library\, Crown Heights (North)
+DESCRIPTION:A deep dive into The Cure's Disintegration with the post-punk h
+ 
+istorian\, free at BPL's central branch. Tickets & info: https://bookevents
+ 
+.nyc/events/andi-harriman-brooklyn-public-library-dec-7-2026
+URL:https://bookevents.nyc/events/andi-harriman-brooklyn-public-library-dec
+ 
+-7-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-16@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T183000
+DTEND;TZID=America/New_York:20261207T203000
+SUMMARY:Nuyorican Bowery Slam
+LOCATION:Bowery Poetry Club\, Greenwich Village
+DESCRIPTION:The legendary Monday-night poetry slam\, back at the Bowery Poe
+ 
+try Club — sign up to perform or just watch. Tickets & info: https://www.
+ 
+eventbrite.com/e/nuyorican-bowery-slam-tickets-1998786205346
+URL:https://www.eventbrite.com/e/nuyorican-bowery-slam-tickets-199878620534
+ 
+6
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-17@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T170000
+DTEND;TZID=America/New_York:20261207T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Hundreds of handcrafted glowing lanterns plus a Chinese acrobat
+ 
+ics show\, out at Snug Harbor. Tickets & info: http://www.nycgovparks.org/e
+ 
+vents/2026/12/07/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/07/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-18@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T180000
+DTEND;TZID=America/New_York:20261207T200000
+SUMMARY:Queens Together's 5th Annual International Food Expo @ NY Hall of S
+ 
+cience
+LOCATION:New York Hall of Science\, Flushing Meadows-Corona Park
+DESCRIPTION:Forty Queens restaurants under one roof at the Hall of Science 
+ 
+— unlimited tastings for a good cause. Tickets & info: https://www.eventb
+ 
+rite.com/e/queens-togethers-5th-annual-international-food-expo-ny-hall-of-s
+ 
+cience-registration-2005032896367
+URL:https://www.eventbrite.com/e/queens-togethers-5th-annual-international-
+ 
+food-expo-ny-hall-of-science-registration-2005032896367
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-19@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T130000
+DTEND;TZID=America/New_York:20261207T150000
+SUMMARY:Catalog Cupping - Counter Culture Coffee New York
+LOCATION:Counter Culture Coffee New York Training Center\, SoHo-Little Ital
+ 
+y-Hudson Square
+DESCRIPTION:Taste Counter Culture's whole rotating menu\, one small cup at 
+ 
+a time\, free at their SoHo training center. Tickets & info: https://www.ev
+ 
+entbrite.com/e/catalog-cupping-counter-culture-coffee-new-york-tickets-1976
+ 
+620199225
+URL:https://www.eventbrite.com/e/catalog-cupping-counter-culture-coffee-new
+ 
+-york-tickets-1976620199225
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-20@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T170000
+DTEND;TZID=America/New_York:20261207T190000
+SUMMARY:beading workshop for gaza
+LOCATION:BOYFRIEND co-op café + bar\, Bushwick (West)
+DESCRIPTION:Make beads\, take home a kit — every dollar goes to Gaza mutu
+ 
+al aid. Nearly full when we checked. Tickets & info: https://luma.com/c0dzc
+ 
+y9v
+URL:https://luma.com/c0dzcy9v
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-21@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T183000
+DTEND;TZID=America/New_York:20261207T203000
+SUMMARY:Figure Drawing @ Enoch's Coffee in Hudson Yards Every Monday
+LOCATION:Enoch's\, Chelsea-Hudson Yards
+DESCRIPTION:Two hours of live-model drawing over coffee in Hudson Yards\, e
+ 
+very Monday. Tickets & info: https://www.eventbrite.com/e/figure-drawing-en
+ 
+ochs-coffee-in-hudson-yards-every-monday-tickets-1992769834218
+URL:https://www.eventbrite.com/e/figure-drawing-enochs-coffee-in-hudson-yar
+ 
+ds-every-monday-tickets-1992769834218
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-22@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Gilmore Girls Trivia
+LOCATION:Slattery's Midtown Pub\, Midtown-Times Square
+DESCRIPTION:Five rounds of Stars Hollow at Slattery's — free to play\, $2
+ 
+0 food/drink minimum. Tickets & info: https://www.eventbrite.com/e/gilmore-
+ 
+girls-trivia-tickets-2002979290978
+URL:https://www.eventbrite.com/e/gilmore-girls-trivia-tickets-2002979290978
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-23@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:New York Rangers vs. New Jersey Devils
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Hudson River rivalry night at the Garden — the Devils arrive 
+ 
+22-8\, the Rangers looking to spoil it. Tickets & info: https://www.ticketm
+ 
+aster.com/new-york-rangers-vs-new-jersey-new-york-new-york-12-07-2026/event
+ 
+/3B0064F1B1DF4468
+URL:https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-ne
+ 
+w-york-12-07-2026/event/3B0064F1B1DF4468
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-24@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T163000
+DTEND;TZID=America/New_York:20261207T183000
+SUMMARY:NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Luxury bus from Times Square to Brooklyn's most over-the-top li
+ 
+ghts\, with hot cocoa and a cookie included. Tickets & info: https://www.ev
+ 
+entbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-ticke
+ 
+ts-1981507141200
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507141200
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261207-25@concierge
+DTSTAMP:20261207T130350Z
+DTSTART;TZID=America/New_York:20261207T170000
+DTEND;TZID=America/New_York:20261207T190000
+SUMMARY:Celebrating Religious Diversity & Building Connections Across Tradi
+ 
+tions
+LOCATION:The Town Hall\, Midtown-Times Square
+DESCRIPTION:An evening of music\, art-making\, and conversation on religiou
+ 
+s tolerance at the Town Hall — free\, first come\, first served (60 seats
+ 
+). Tickets & info: https://www.eventbrite.com/e/celebrating-religious-diver
+ 
+sity-building-connections-across-traditions-tickets-2004907632700
+URL:https://www.eventbrite.com/e/celebrating-religious-diversity-building-c
+ 
+onnections-across-traditions-tickets-2004907632700
+END:VEVENT
+END:VCALENDAR

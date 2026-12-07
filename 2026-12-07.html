@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Monday, December 7</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Monday, December 7</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-07.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Leslie Odom Jr.">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.tickpick.com/buy-leslie-odom-jr--tickets-carnegie-hall-isaac-stern-auditorium-12-7-26-7pm/7913782/">Leslie Odom Jr.</a></h3>
+<div class="meta">8:00 PM · Stern Auditorium / Perelman Stage at Carnegie Hall, Hell&#x27;s Kitchen · $135</div>
+<p>The Hamilton star brings his Christmas tour to Carnegie Hall for one night of holiday classics and originals.</p>
+<a class="tickets" href="https://www.tickpick.com/buy-leslie-odom-jr--tickets-carnegie-hall-isaac-stern-auditorium-12-7-26-7pm/7913782/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Vince Giordano and the Nighthawks">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006533">Vince Giordano and the Nighthawks</a></h3>
+<div class="meta">5:30 PM · Birdland Theater, Hell&#x27;s Kitchen · $24.91</div>
+<p>Grammy-winning 1920s jazz, straight from the Boardwalk Empire soundtrack, in Birdland&#x27;s early set.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006533">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Bella Kay, Matt Quinn (Mt. Joy) &amp; Taylor Meier (Caamp) ">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/bella-kay-matt-quinn-mt-joy-brooklyn-new-york-12-07-2026/event/000065660008AFEC">Bella Kay, Matt Quinn (Mt. Joy) &amp; Taylor Meier (Caamp) </a></h3>
+<div class="meta">7:00 PM · Brooklyn Bowl, Williamsburg · $51</div>
+<p>Three indie-folk favorites share one Brooklyn Bowl stage for a Backline benefit, with a Lake Street Dive-led house band.</p>
+<a class="tickets" href="https://www.ticketmaster.com/bella-kay-matt-quinn-mt-joy-brooklyn-new-york-12-07-2026/event/000065660008AFEC">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="DAVID BENOIT CHRISTMAS - A Tribute to Charlie Brown">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/david-benoit-christmas-iridium-tickets/14380984">DAVID BENOIT CHRISTMAS - A Tribute to Charlie Brown</a></h3>
+<div class="meta">6:00 PM · Iridium, Midtown-Times Square · $67.84</div>
+<p>The pianist behind the Charlie Brown Christmas sound plays the whole beloved score live at the Iridium.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/david-benoit-christmas-iridium-tickets/14380984">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Grand Army Plaza Menorah Lighting">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-07/">Grand Army Plaza Menorah Lighting</a></h3>
+<div class="meta">6:00 PM · Prospect Park, Prospect Park</div>
+<p>Brooklyn&#x27;s giant menorah lights up for night four, with live music, latkes, and gifts for the kids — free.</p>
+<a class="tickets" href="https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-07/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-5" data-name="I Don&#x27;T Want To Be A Man">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/i-dont-want-to-be-a-man-silent-lubitsch">I Don&#x27;T Want To Be A Man</a></h3>
+<div class="meta">6:20 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Two rediscovered silent Lubitsch farces from 1916–18, with live piano and translated intertitles.</p>
+<a class="tickets" href="https://filmforum.org/film/i-dont-want-to-be-a-man-silent-lubitsch">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Memento">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999005093-memento/">Memento</a></h3>
+<div class="meta">9:15 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Nolan&#x27;s backwards neo-noir on 35mm at Metrograph — still the best puzzle in the building.</p>
+<a class="tickets" href="https://metrograph.com/film/9999005093-memento/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Hundreds of Beavers">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/hundreds-of-beavers/">Hundreds of Beavers</a></h3>
+<div class="meta">9:15 PM · IFC Center, Greenwich Village</div>
+<p>The slapstick beaver epic returns for a holiday show with its fight choreographer in person. (The 6:30 show is sold out; 9:15 has seats.)</p>
+<a class="tickets" href="https://www.ifccenter.com/films/hundreds-of-beavers/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-8" data-name="Colin Quinn Returns to The CQ Room at Comedy Cellar">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.comedycellar.com/reservations-newyork/?showid=1796670000">Colin Quinn Returns to The CQ Room at Comedy Cellar</a></h3>
+<div class="meta">7:00 PM · Comedy Cellar, Greenwich Village · $15</div>
+<p>The SNL alum and NYC comedy institution holds court in the CQ Room with Nick Griffin.</p>
+<a class="tickets" href="https://www.comedycellar.com/reservations-newyork/?showid=1796670000">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Good Eggs ft: Mark Normand, Caroline Hanes, Matt Ruby, Shivani Dave">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/mark-normand-caroline-hanes-matt-ruby-shivani-dave">Good Eggs ft: Mark Normand, Caroline Hanes, Matt Ruby, Shivani Dave</a></h3>
+<div class="meta">7:30 PM · New York Comedy Club Upper West Side · $25</div>
+<p>Mark Normand&#x27;s long-running UWS showcase — one of the best weekly shows in the city.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/mark-normand-caroline-hanes-matt-ruby-shivani-dave">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Tomorrow is Tonight">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/tomorrow-is-tonight-tickets-2004094066301">Tomorrow is Tonight</a></h3>
+<div class="meta">9:30 PM · Caveat, Lower East Side · $18.76</div>
+<p>A sci-fi variety show set in 2070: clowning, sketch, puppets, and interactive video games at Caveat.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/tomorrow-is-tonight-tickets-2004094066301">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-11" data-name="Here There Are Blueberries">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/here-there-are-blueberries-new-york-new-york-12-07-2026/event/Z1r9uZruZqGZ1AvZ3_s">Here There Are Blueberries</a></h3>
+<div class="meta">7:00 PM · Barrymore Theatre-NY, Hell&#x27;s Kitchen · $49</div>
+<p>The acclaimed Holocaust drama moves to Broadway — a searing, essential night of theater.</p>
+<a class="tickets" href="https://www.ticketmaster.com/here-there-are-blueberries-new-york-new-york-12-07-2026/event/Z1r9uZruZqGZ1AvZ3_s">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Six (New York, NY)">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-07-2026/event/Z1r9uZrrZbpZ1AeFoqo">Six (New York, NY)</a></h3>
+<div class="meta">7:00 PM · Lena Horne Theatre, Midtown-Times Square · $101</div>
+<p>Henry VIII&#x27;s ex-wives as pop divas — 80 minutes of pure Broadway joy.</p>
+<a class="tickets" href="https://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-07-2026/event/Z1r9uZrrZbpZ1AeFoqo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="The Moth StorySLAM">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-07-2026/event/300064BB1ED8EA7D">The Moth StorySLAM</a></h3>
+<div class="meta">8:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $31</div>
+<p>Five-minute true stories on &#x27;Home for the Holidays&#x27; — funny, messy, and very Brooklyn.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-07-2026/event/300064BB1ED8EA7D">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-14" data-name="Jordan Roth + Richie Jackson: Radical Acts of Unrelenting Beauty">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/jordan-roth-richie-jackson-radical-acts-of-unrelenting-beauty-tickets-2003781494390">Jordan Roth + Richie Jackson: Radical Acts of Unrelenting Beauty</a></h3>
+<div class="meta">7:00 PM · Strand Books, Greenwich Village · $13.61</div>
+<p>The Broadway producer on his Louvre fashion-performance book, in conversation at the Strand&#x27;s Rare Book Room.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/jordan-roth-richie-jackson-radical-acts-of-unrelenting-beauty-tickets-2003781494390">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Disintegration 33 1/3: Andi Harriman in Conversation with Leila Taylor">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/andi-harriman-brooklyn-public-library-dec-7-2026">Disintegration 33 1/3: Andi Harriman in Conversation with Leila Taylor</a></h3>
+<div class="meta">6:00 PM · Brooklyn Public Library, Crown Heights (North)</div>
+<p>A deep dive into The Cure&#x27;s Disintegration with the post-punk historian, free at BPL&#x27;s central branch.</p>
+<a class="tickets" href="https://bookevents.nyc/events/andi-harriman-brooklyn-public-library-dec-7-2026">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-16" data-name="Nuyorican Bowery Slam">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nuyorican-bowery-slam-tickets-1998786205346">Nuyorican Bowery Slam</a></h3>
+<div class="meta">6:30 PM · Bowery Poetry Club, Greenwich Village · $20</div>
+<p>The legendary Monday-night poetry slam, back at the Bowery Poetry Club — sign up to perform or just watch.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nuyorican-bowery-slam-tickets-1998786205346">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/07/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor · $18</div>
+<p>Hundreds of handcrafted glowing lanterns plus a Chinese acrobatics show, out at Snug Harbor.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/07/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-18" data-name="Queens Together&#x27;s 5th Annual International Food Expo @ NY Hall of Science">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/queens-togethers-5th-annual-international-food-expo-ny-hall-of-science-registration-2005032896367">Queens Together&#x27;s 5th Annual International Food Expo @ NY Hall of Science</a></h3>
+<div class="meta">6:00 PM · New York Hall of Science, Flushing Meadows-Corona Park</div>
+<p>Forty Queens restaurants under one roof at the Hall of Science — unlimited tastings for a good cause.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/queens-togethers-5th-annual-international-food-expo-ny-hall-of-science-registration-2005032896367">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Catalog Cupping - Counter Culture Coffee New York">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/catalog-cupping-counter-culture-coffee-new-york-tickets-1976620199225">Catalog Cupping - Counter Culture Coffee New York</a></h3>
+<div class="meta">1:00 PM · Counter Culture Coffee New York Training Center, SoHo-Little Italy-Hudson Square</div>
+<p>Taste Counter Culture&#x27;s whole rotating menu, one small cup at a time, free at their SoHo training center.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/catalog-cupping-counter-culture-coffee-new-york-tickets-1976620199225">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-20" data-name="beading workshop for gaza">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/c0dzcy9v">beading workshop for gaza</a></h3>
+<div class="meta">5:00 PM · BOYFRIEND co-op café + bar, Bushwick (West) · $25</div>
+<p>Make beads, take home a kit — every dollar goes to Gaza mutual aid. Nearly full when we checked.</p>
+<a class="tickets" href="https://luma.com/c0dzcy9v">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="Figure Drawing @ Enoch&#x27;s Coffee in Hudson Yards Every Monday">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/figure-drawing-enochs-coffee-in-hudson-yards-every-monday-tickets-1992769834218">Figure Drawing @ Enoch&#x27;s Coffee in Hudson Yards Every Monday</a></h3>
+<div class="meta">6:30 PM · Enoch&#x27;s, Chelsea-Hudson Yards · $20</div>
+<p>Two hours of live-model drawing over coffee in Hudson Yards, every Monday.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/figure-drawing-enochs-coffee-in-hudson-yards-every-monday-tickets-1992769834218">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-22" data-name="Gilmore Girls Trivia">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/gilmore-girls-trivia-tickets-2002979290978">Gilmore Girls Trivia</a></h3>
+<div class="meta">7:00 PM · Slattery&#x27;s Midtown Pub, Midtown-Times Square</div>
+<p>Five rounds of Stars Hollow at Slattery&#x27;s — free to play, $20 food/drink minimum.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/gilmore-girls-trivia-tickets-2002979290978">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-23" data-name="New York Rangers vs. New Jersey Devils">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-new-york-12-07-2026/event/3B0064F1B1DF4468">New York Rangers vs. New Jersey Devils</a></h3>
+<div class="meta">7:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square · $136</div>
+<p>Hudson River rivalry night at the Garden — the Devils arrive 22-8, the Rangers looking to spoil it.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-new-york-12-07-2026/event/3B0064F1B1DF4468">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-24" data-name="NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507141200">NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa</a></h3>
+<div class="meta">4:30 PM · 211 W 43rd St, Midtown-Times Square</div>
+<p>Luxury bus from Times Square to Brooklyn&#x27;s most over-the-top lights, with hot cocoa and a cookie included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507141200">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-25" data-name="Celebrating Religious Diversity &amp; Building Connections Across Traditions">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/celebrating-religious-diversity-building-connections-across-traditions-tickets-2004907632700">Celebrating Religious Diversity &amp; Building Connections Across Traditions</a></h3>
+<div class="meta">5:00 PM · The Town Hall, Midtown-Times Square</div>
+<p>An evening of music, art-making, and conversation on religious tolerance at the Town Hall — free, first come, first served (60 seats).</p>
+<a class="tickets" href="https://www.eventbrite.com/e/celebrating-religious-diversity-building-connections-across-traditions-tickets-2004907632700">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-07";
+const NAMES = ["Leslie Odom Jr.", "Vince Giordano and the Nighthawks", "Bella Kay, Matt Quinn (Mt. Joy) & Taylor Meier (Caamp) ", "DAVID BENOIT CHRISTMAS - A Tribute to Charlie Brown", "Grand Army Plaza Menorah Lighting", "I Don'T Want To Be A Man", "Memento", "Hundreds of Beavers", "Colin Quinn Returns to The CQ Room at Comedy Cellar", "Good Eggs ft: Mark Normand, Caroline Hanes, Matt Ruby, Shivani Dave", "Tomorrow is Tonight", "Here There Are Blueberries", "Six (New York, NY)", "The Moth StorySLAM", "Jordan Roth + Richie Jackson: Radical Acts of Unrelenting Beauty", "Disintegration 33 1/3: Andi Harriman in Conversation with Leila Taylor", "Nuyorican Bowery Slam", "Winter Lantern Festival", "Queens Together's 5th Annual International Food Expo @ NY Hall of Science", "Catalog Cupping - Counter Culture Coffee New York", "beading workshop for gaza", "Figure Drawing @ Enoch's Coffee in Hudson Yards Every Monday", "Gilmore Girls Trivia", "New York Rangers vs. New Jersey Devils", "NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa", "Celebrating Religious Diversity & Building Connections Across Traditions"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
