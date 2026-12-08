@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Tuesday, December 8</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Tuesday, December 8</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-08.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Luna, Starcleaner Reunion, Jimmy Cicero">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/luna-starcleaner-reunion-jimmy-cicero-tickets-2001389466771">Luna, Starcleaner Reunion, Jimmy Cicero</a></h3>
+<div class="meta">7:00 PM · Elsewhere - The Hall, East Williamsburg · $46.93</div>
+<p>Luna&#x27;s dreamy guitar haze returns to Elsewhere&#x27;s Hall, with a Starcleaner reunion in support.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/luna-starcleaner-reunion-jimmy-cicero-tickets-2001389466771">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Underoath - Define the Great Line 20th Anniversary Tour">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/underoath-define-the-great-line-20th-brooklyn-new-york-12-08-2026/event/000064C3E233C4B1">Underoath - Define the Great Line 20th Anniversary Tour</a></h3>
+<div class="meta">6:30 PM · Brooklyn Paramount, Fort Greene · $85.86</div>
+<p>Underoath plays their landmark album Define the Great Line front to back for its 20th anniversary.</p>
+<a class="tickets" href="https://www.ticketmaster.com/underoath-define-the-great-line-20th-brooklyn-new-york-12-08-2026/event/000064C3E233C4B1">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Dizzy Gillespie All-Stars">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/dizzy-gillespie-all-stars-blue-note-jazz-club-tickets/14453224">Dizzy Gillespie All-Stars</a></h3>
+<div class="meta">8:00 PM · Blue Note Jazz Club, Greenwich Village · $38.24</div>
+<p>A trumpet-led all-star band keeps Dizzy&#x27;s bebop flame lit at the Blue Note.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/dizzy-gillespie-all-stars-blue-note-jazz-club-tickets/14453224">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-28" data-name="Nick and the Old Sport Present: The Lennon Season Show featuring Nick and the Old Sport, Kevin Corrigan Band, and the Lennon Tribute with Special Guests.">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/nick-and-the-old-sport-lucindas-tickets/15083213">Nick and the Old Sport Present: The Lennon Season Show featuring Nick and the Old Sport, Kevin Corrigan Band, and the Lennon Tribute with Special Guests.</a></h3>
+<div class="meta">9:40 PM · Lucinda&#x27;s, East Village</div>
+<p>A free late-night Lennon-season tribute at Lucinda&#x27;s, with the Kevin Corrigan Band and special guests.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/nick-and-the-old-sport-lucindas-tickets/15083213">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-29" data-name="Toninho Horta Quintet">
+<button class="toggle" data-idx="29" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/toninho-horta-quintet-jazzcultural-tickets/14382504">Toninho Horta Quintet</a></h3>
+<div class="meta">7:30 PM · Jazzcultural, Hell&#x27;s Kitchen · $43.7</div>
+<p>Brazilian guitar legend Toninho Horta leads a quintet at the intimate Jazzcultural room.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/toninho-horta-quintet-jazzcultural-tickets/14382504">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-3" data-name="Christmas Spectacular Starring The Radio City Rockettes">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-08-2026/event/3C006457D037200F">Christmas Spectacular Starring The Radio City Rockettes</a></h3>
+<div class="meta">11:00 AM · Radio City Music Hall, Midtown-Times Square · $75</div>
+<p>The Rockettes&#x27; precision kicks and the Parade of the Wooden Soldiers — the city&#x27;s defining holiday show.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-08-2026/event/3C006457D037200F">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-25" data-name="SACRIFICES: The Musical (World Premiere)">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/sacrifices-the-musical-world-premiere-tickets-1994748303874">SACRIFICES: The Musical (World Premiere)</a></h3>
+<div class="meta">8:00 PM · The Angel Orensanz Foundation, Lower East Side · $29.58</div>
+<p>A world-premiere musical set in ancient Jerusalem, fusing Eastern and Western traditions, at the Angel Orensanz Foundation.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/sacrifices-the-musical-world-premiere-tickets-1994748303874">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="Echo">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://thetanknyc.org/calendar-1/echo">Echo</a></h3>
+<div class="meta">9:30 PM · The Tank</div>
+<p>A dance-and-text retelling of Echo and Narcissus, told through the female experience, at The Tank.</p>
+<a class="tickets" href="https://thetanknyc.org/calendar-1/echo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="The Bartender">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-bartender-tickets-2005429895803">The Bartender</a></h3>
+<div class="meta">7:00 PM · Rodeo, Crown Heights (South) · $20</div>
+<p>A play about the goings-on in a bar, performed in an actual bar in Crown Heights — cocktail hour included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-bartender-tickets-2005429895803">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-4" data-name="Nice Try ft: Michael Kosta, Drew Lynch, Katie Boyle, Ashley Austin Morris, Ophira Eisenberg, Kunal C. Arora">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/nice-try-ft-michael-kosta-drew-lynch-katie-boyle-ashley-austin-morris-ophira-eisenberg-kunal-c-arora">Nice Try ft: Michael Kosta, Drew Lynch, Katie Boyle, Ashley Austin Morris, Ophira Eisenberg, Kunal C. Arora</a></h3>
+<div class="meta">8:00 PM · New York Comedy Club on 4th Street · $9</div>
+<p>Daily Show correspondent Michael Kosta hosts pros trying brand-new material for the first time — just $9.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/nice-try-ft-michael-kosta-drew-lynch-katie-boyle-ashley-austin-morris-ophira-eisenberg-kunal-c-arora">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="PUNDERDOME®: NYC’s Comedy PUN-SLAM Compuntition is December 8!">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/punderdome-nycs-comedy-pun-slam-compuntition-is-december-8-tickets-2003588724811">PUNDERDOME®: NYC’s Comedy PUN-SLAM Compuntition is December 8!</a></h3>
+<div class="meta">8:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $14.86</div>
+<p>NYC&#x27;s cult pun-slam returns to littlefield: two-minute pun routines, a clap-o-meter, and an all-star champs tournament.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/punderdome-nycs-comedy-pun-slam-compuntition-is-december-8-tickets-2003588724811">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="PRETTY MAJOR Hosted by Jay Jurden">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/pretty-major-hosted-by-jay-jurden-tickets-2004713898235">PRETTY MAJOR Hosted by Jay Jurden</a></h3>
+<div class="meta">7:30 PM · Union Hall, Park Slope · $15.92</div>
+<p>Jay Jurden&#x27;s Vulture-presented comedy and variety night, with a stacked lineup at Union Hall.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/pretty-major-hosted-by-jay-jurden-tickets-2004713898235">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Not Ripe Bananas">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://westsidecomedyclub.com/shows/not-ripe-bananas-9276">Not Ripe Bananas</a></h3>
+<div class="meta">8:00 PM · West Side Comedy Club, Upper West Side (Central)</div>
+<p>Free weekly show where comics workshop fresh material at the Upper West Side&#x27;s cozy club — no cover, no minimum.</p>
+<a class="tickets" href="https://westsidecomedyclub.com/shows/not-ripe-bananas-9276">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-7" data-name="It&#x27;s a Wonderful Life">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/its-a-wonderful-life/">It&#x27;s a Wonderful Life</a></h3>
+<div class="meta">7:00 PM · IFC Center, Greenwich Village</div>
+<p>Capra&#x27;s Christmas classic on the big screen, in IFC&#x27;s annual holiday run.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/its-a-wonderful-life/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Violent Night 2">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/prospectpark/movies/violent-night-2/">Violent Night 2</a></h3>
+<div class="meta">7:45 PM · Nitehawk Cinema Prospect Park, Prospect Park · $18</div>
+<p>David Harbour&#x27;s mall-trapped Santa dishes out violent justice again — loud, gory holiday fun at Nitehawk.</p>
+<a class="tickets" href="https://nitehawkcinema.com/prospectpark/movies/violent-night-2/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="The Friend&#x27;S House Is Here">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/the-friends-house-is-here">The Friend&#x27;S House Is Here</a></h3>
+<div class="meta">7:45 PM · Film Forum, SoHo-Little Italy-Hudson Square · $9</div>
+<p>Sundance jury winner: two Tehran artists navigate friendship and resistance in a film shot in secret.</p>
+<a class="tickets" href="https://filmforum.org/film/the-friends-house-is-here">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-10" data-name="John Strausbaugh | Duchamp Takes New York">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/john-strausbaugh-stavros-niarchos-foundation-dec-8-2026">John Strausbaugh | Duchamp Takes New York</a></h3>
+<div class="meta">6:30 PM · Stavros Niarchos Foundation Library, Midtown-Times Square</div>
+<p>John Strausbaugh on Marcel Duchamp&#x27;s New York years — the artist who upended modern art — free at the library.</p>
+<a class="tickets" href="https://bookevents.nyc/events/john-strausbaugh-stavros-niarchos-foundation-dec-8-2026">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="RISK! live show and story slam in New York">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/risk-live-show-and-story-slam-in-new-york-tickets-1872523751949">RISK! live show and story slam in New York</a></h3>
+<div class="meta">7:00 PM · Caveat, Lower East Side · $16.7</div>
+<p>True stories people never thought they&#x27;d dare to share, live at Caveat with a mini story slam.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/risk-live-show-and-story-slam-in-new-york-tickets-1872523751949">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Informal Proofs 008 | Mark Henry Phillips &amp; James Hinton">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/0snrxx2g">Informal Proofs 008 | Mark Henry Phillips &amp; James Hinton</a></h3>
+<div class="meta">6:30 PM · Threes Brewing Greenpoint, Greenpoint</div>
+<p>A monthly salon for artists, engineers, and researchers — tonight, the composer behind Serial and Radiolab on AI and music.</p>
+<a class="tickets" href="https://luma.com/0snrxx2g">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-13" data-name="44th Annual Wreath Interpretations at the Arsenal Gallery">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/08/44th-annual-wreath-interpretations-at-the-arsenal-gallery">44th Annual Wreath Interpretations at the Arsenal Gallery</a></h3>
+<div class="meta">9:00 AM · Arsenal (in Central Park), Central Park</div>
+<p>31 handcrafted wreaths made from found gloves, spray-paint cans, and old tech — free at the Arsenal Gallery.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/08/44th-annual-wreath-interpretations-at-the-arsenal-gallery">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Pixels and Poetics [exhibition opening]">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643">Pixels and Poetics [exhibition opening]</a></h3>
+<div class="meta">6:00 PM · Bohemian National Hall, Upper East Side-Lenox Hill-Roosevelt Island</div>
+<p>A free exhibition opening on photography and AI, with a curator tour and a live performance at Bohemian National Hall.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-15" data-name="La Posada Christmas Bar - NYC">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?ref=ticketmaster">La Posada Christmas Bar - NYC</a></h3>
+<div class="meta">5:00 PM · NexoNYC, Midtown-Times Square</div>
+<p>A Latin-inspired Christmas pop-up bar in Times Square: twinkling lights, holiday cocktails, and live DJs.</p>
+<a class="tickets" href="https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?ref=ticketmaster">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Shuck Yea! and Oyster Shucking Experience">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-tickets-1987517320809">Shuck Yea! and Oyster Shucking Experience</a></h3>
+<div class="meta">7:00 PM · Festival Cafe, Upper East Side-Lenox Hill-Roosevelt Island · $156.57</div>
+<p>Learn to shuck a dozen oysters with bubbles, white wine, or a martini — a hands-on, date-night-ready class.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-tickets-1987517320809">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-17" data-name="Menorah Lighting">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/08/menorah-lighting">Menorah Lighting</a></h3>
+<div class="meta">5:00 PM · Garibaldi Plaza (in Washington Square Park), Greenwich Village</div>
+<p>Chabad House Bowery lights the menorah in Washington Square Park — free, and the tree lights right after.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/08/menorah-lighting">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Tree Lighting">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/08/tree-lighting">Tree Lighting</a></h3>
+<div class="meta">6:00 PM · Arch Plaza (in Washington Square Park), Greenwich Village</div>
+<p>The Washington Square Association lights the holiday tree beneath the Arch — a Greenwich Village tradition.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/08/tree-lighting">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-19" data-name="Prime Time Tuesday with NYC Trivia League at Time Out Market USQ | Free">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/prime-time-tuesday-with-nyc-trivia-league-at-time-out-market-usq-free-tickets-2001402910983">Prime Time Tuesday with NYC Trivia League at Time Out Market USQ | Free</a></h3>
+<div class="meta">6:00 PM · Time Out Market USQ, East Village</div>
+<p>Six rounds of free pop-culture trivia at Time Out Market Union Square — bring your smartest friends.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/prime-time-tuesday-with-nyc-trivia-league-at-time-out-market-usq-free-tickets-2001402910983">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-20" data-name="Japanese Tea Ceremony workshop at the Table">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/japanese-tea-ceremony-workshop-at-the-table-tickets-2003257017666">Japanese Tea Ceremony workshop at the Table</a></h3>
+<div class="meta">1:00 PM · RESOBOX East Village, East Village · $65.87</div>
+<p>Learn chanoyu, the 800-year-old way of tea, whisking matcha at the table at RESOBOX.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/japanese-tea-ceremony-workshop-at-the-table-tickets-2003257017666">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-21" data-name="Ice Skating">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-08">Ice Skating</a></h3>
+<div class="meta">8:00 AM · Bryant Park, Midtown-Times Square</div>
+<p>Free-admission skating under the Winter Village lights — bring your own skates or rent a pair.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-08">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-22" data-name="NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507142203">NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa</a></h3>
+<div class="meta">4:30 PM · 211 W 43rd St, Midtown-Times Square · $76.53</div>
+<p>A luxury bus from Times Square to Brooklyn&#x27;s most extravagant holiday lights, with hot cocoa and a guide.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507142203">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-23" data-name="Jimmy V Classic">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/jimmy-v-classic-new-york-new-york-12-08-2026/event/3B006515D5CB98C3">Jimmy V Classic</a></h3>
+<div class="meta">6:30 PM · Madison Square Garden, Midtown South-Flatiron-Union Square · $60.84</div>
+<p>College basketball&#x27;s annual Jimmy V Classic returns to Madison Square Garden.</p>
+<a class="tickets" href="https://www.ticketmaster.com/jimmy-v-classic-new-york-new-york-12-08-2026/event/3B006515D5CB98C3">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-08";
+const NAMES = ["Luna, Starcleaner Reunion, Jimmy Cicero", "Underoath - Define the Great Line 20th Anniversary Tour", "Dizzy Gillespie All-Stars", "Christmas Spectacular Starring The Radio City Rockettes", "Nice Try ft: Michael Kosta, Drew Lynch, Katie Boyle, Ashley Austin Morris, Ophira Eisenberg, Kunal C. Arora", "PUNDERDOME\u00ae: NYC\u2019s Comedy PUN-SLAM Compuntition is December 8!", "PRETTY MAJOR Hosted by Jay Jurden", "It's a Wonderful Life", "Violent Night 2", "The Friend'S House Is Here", "John Strausbaugh | Duchamp Takes New York", "RISK! live show and story slam in New York", "Informal Proofs 008 | Mark Henry Phillips & James Hinton", "44th Annual Wreath Interpretations at the Arsenal Gallery", "Pixels and Poetics [exhibition opening]", "La Posada Christmas Bar - NYC", "Shuck Yea! and Oyster Shucking Experience", "Menorah Lighting", "Tree Lighting", "Prime Time Tuesday with NYC Trivia League at Time Out Market USQ | Free", "Japanese Tea Ceremony workshop at the Table", "Ice Skating", "NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa", "Jimmy V Classic", "Not Ripe Bananas", "SACRIFICES: The Musical (World Premiere)", "Echo", "The Bartender", "Nick and the Old Sport Present: The Lennon Season Show featuring Nick and the Old Sport, Kevin Corrigan Band, and the Lennon Tribute with Special Guests.", "Toninho Horta Quintet"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
