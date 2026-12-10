@@ -1,0 +1,489 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261210-0@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T213000
+SUMMARY:The 8 Nights of Hanukkah with Yo La Tengo
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:Yo La Tengo's beloved eight-night Hanukkah run kicks off — gu
+ 
+itars\, guests\, and surprises at the Bowery. Tickets & info: https://www.t
+ 
+icketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-10-2026/
+ 
+event/000064F1C5A0D638
+URL:https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new
+ 
+-york-12-10-2026/event/000064F1C5A0D638
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-1@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:GWAR
+LOCATION:Palladium Times Square \, Midtown-Times Square
+DESCRIPTION:Intergalactic costumed chaos: GWAR brings the blood\, the riffs
+ 
+\, and the spectacle to Times Square. Tickets & info: https://www.ticketmas
+ 
+ter.com/gwar-new-york-city-new-york-12-10-2026/event/00006491EEBB49A8
+URL:https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/eve
+ 
+nt/00006491EEBB49A8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-2@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T200000
+DTEND;TZID=America/New_York:20261210T220000
+SUMMARY:Rhye (16 and Over)
+LOCATION:Brooklyn Steel\, Greenpoint
+DESCRIPTION:Rhye's velvet falsetto and slow-burn R&B fill Brooklyn Steel. T
+ 
+ickets & info: https://www.ticketmaster.com/event/Z7r9jZ1A7POP6
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7POP6
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-3@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:Emmet Cohen
+LOCATION:Birdland\, Hell's Kitchen
+DESCRIPTION:Piano-trio jazz the old-school way — Emmet Cohen holds court 
+ 
+at Birdland. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAv7
+ 
+va
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv7va
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-4@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T110000
+DTEND;TZID=America/New_York:20261210T130000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:The Rockettes' Christmas Spectacular — high kicks and pure Ne
+ 
+w York holiday. Tickets & info: https://www.ticketmaster.com/christmas-spec
+ 
+tacular-starring-the-radio-city-new-york-new-york-12-10-2026/event/3C006457
+ 
+D0622026
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-10-2026/event/3C006457D0622026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-5@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:A Christmas Carol at the Merchant's House
+LOCATION:Merchant's House Museum\, Greenwich Village
+DESCRIPTION:Dickens read aloud in a candlelit 1832 parlor — free\, and th
+ 
+e coziest hour in the city. Tickets & info: http://www.nycgovparks.org/even
+ 
+ts/2026/12/10/a-christmas-carol-at-the-merchants-house
+URL:http://www.nycgovparks.org/events/2026/12/10/a-christmas-carol-at-the-m
+ 
+erchants-house
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-6@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:Billy Crystal
+LOCATION:Imperial Theatre - NY\, Hell's Kitchen
+DESCRIPTION:Billy Crystal live on Broadway — an evening of stories from a
+ 
+ New York original. Tickets & info: https://www.ticketmaster.com/billy-crys
+ 
+tal-860-new-york-new-york-12-10-2026/event/Z1r9uZruZqGZ1AvZa_O
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-10-
+ 
+2026/event/Z1r9uZruZqGZ1AvZa_O
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-7@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T213000
+SUMMARY:Elon Gold's Hanukkah Tour 2026
+LOCATION:Beacon Theatre\, Upper West Side (Central)
+DESCRIPTION:Elon Gold's Hanukkah tour lands at the Beacon — holiday stand
+ 
+-up with a Jewish twist. Tickets & info: https://www.ticketmaster.com/elon-
+ 
+golds-hanukkah-tour-2026-new-york-new-york-12-10-2026/event/3B00645CCD56555
+ 
+2
+URL:https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new
+ 
+-york-12-10-2026/event/3B00645CCD565552
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-8@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T213000
+SUMMARY:Judah Friedlander\, Katie Boyle\, Daniel Geneen\, Caroline Hanes\, 
+ 
+Terry Thomas Jr.
+LOCATION:New York Comedy Club Upper West Side
+DESCRIPTION:Judah Friedlander headlines a free early show at the Comedy Clu
+ 
+b's Upper West Side room. Tickets & info: https://newyorkcomedyclub.com/eve
+ 
+nts/judah-friedlander-katie-boyle-daniel-geneen-caroline-hanes-terry-thomas
+ 
+-jr
+URL:https://newyorkcomedyclub.com/events/judah-friedlander-katie-boyle-dani
+ 
+el-geneen-caroline-hanes-terry-thomas-jr
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-9@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:The Christmas classic on the big screen\, the way Capra intende
+ 
+d. Tickets & info: https://www.ifccenter.com/films/its-a-wonderful-life/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-10@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T180000
+DTEND;TZID=America/New_York:20261210T200000
+SUMMARY:5Point Adventure Film Festival 2026
+LOCATION:SVA Theatre\, Chelsea-Hudson Yards
+DESCRIPTION:Big-mountain films and wild adventure docs at SVA Theatre. Tick
+ 
+ets & info: https://www.eventbrite.com/e/5point-adventure-film-festival-202
+ 
+6-tickets-1998671801160
+URL:https://www.eventbrite.com/e/5point-adventure-film-festival-2026-ticket
+ 
+s-1998671801160
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-11@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T172000
+DTEND;TZID=America/New_York:20261210T192000
+SUMMARY:Rashomon
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Kurosawa's Rashomon on the big screen — the film that rewired
+ 
+ cinema. Tickets & info: https://metrograph.com/film/9999000358-rashomon/
+URL:https://metrograph.com/film/9999000358-rashomon/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-12@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:BookTalk: Michael Lewis & Lena Dunham
+LOCATION:Cherry Lane Theatre\, West Village
+DESCRIPTION:Michael Lewis and Lena Dunham in conversation — two very diff
+ 
+erent New York storytellers\, one stage. Tickets & info: https://www.ticket
+ 
+master.com/event/Z7r9jZ1AAAMZO
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAMZO
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-13@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:CBH Talk | The N-Word: Elizabeth Pryor on Her Famous Father and the
+ 
+ Word That Defines Them Both
+LOCATION:Brooklyn Public Library\, Crown Heights (North)
+DESCRIPTION:Historian Elizabeth Pryor on her father Richard Pryor and the w
+ 
+ord that defined them both\, at Brooklyn Public Library. Tickets & info: ht
+ 
+tps://www.bklynlibrary.org/calendar/cbh-talk-n-word-elizabeth-center-for-br
+ 
+ooklyn-20261210-0630pm
+URL:https://www.bklynlibrary.org/calendar/cbh-talk-n-word-elizabeth-center-
+ 
+for-brooklyn-20261210-0630pm
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-14@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:Susan Meiselas presents No Kings\, with Eduardo Cadava & Laura Wexl
+ 
+er
+LOCATION:P&T Knitwear\, Lower East Side
+DESCRIPTION:Legendary photographer Susan Meiselas presents No Kings with Ed
+ 
+uardo Cadava and Laura Wexler. Tickets & info: https://www.eventbrite.com/e
+ 
+/susan-meiselas-presents-no-kings-with-eduardo-cadava-laura-wexler-tickets-
+ 
+2005090673179
+URL:https://www.eventbrite.com/e/susan-meiselas-presents-no-kings-with-edua
+ 
+rdo-cadava-laura-wexler-tickets-2005090673179
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-15@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:New York reads Man in the Mirror: Part III
+LOCATION:McNally Jackson Seaport\, Financial District-Battery Park City
+DESCRIPTION:Anand Giridharadas reads from Man in the Mirror at McNally Jack
+ 
+son Seaport — free. Tickets & info: https://bookevents.nyc/events/giridha
+ 
+radas-mcnally-jackson-seaport-dec-10-2026
+URL:https://bookevents.nyc/events/giridharadas-mcnally-jackson-seaport-dec-
+ 
+10-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-16@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T190000
+SUMMARY:Free Wine Tasting – One House\, Four Champagnes
+LOCATION:Millesima USA LLC\, Upper East Side-Lenox Hill-Roosevelt Island
+DESCRIPTION:Four champagnes\, one house\, zero dollars — a free tasting o
+ 
+n the Upper East Side. Tickets & info: https://www.eventbrite.com/e/free-wi
+ 
+ne-tasting-one-house-four-champagnes-tickets-2004824042680
+URL:https://www.eventbrite.com/e/free-wine-tasting-one-house-four-champagne
+ 
+s-tickets-2004824042680
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-17@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T200000
+DTEND;TZID=America/New_York:20261210T220000
+SUMMARY:Cheese Fundamentals
+LOCATION:Spitfire Cheese & Sundry\, Hell's Kitchen
+DESCRIPTION:Learn your cheddars from your chèvres at a proper cheese class
+ 
+ in Hell's Kitchen. Tickets & info: https://www.eventbrite.com/e/cheese-fun
+ 
+damentals-tickets-1999307140477
+URL:https://www.eventbrite.com/e/cheese-fundamentals-tickets-1999307140477
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-18@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:House of Yes XMAS SPECTACULAR!
+LOCATION:House of Yes\, Bushwick (West)
+DESCRIPTION:House of Yes goes full holiday spectacular — glitter\, aerial
+ 
+ists\, and chaos in the best way. Tickets & info: https://www.eventbrite.co
+ 
+m/e/house-of-yes-xmas-spectacular-tickets-2005987941934
+URL:https://www.eventbrite.com/e/house-of-yes-xmas-spectacular-tickets-2005
+ 
+987941934
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-19@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Snug Harbor glows with hundreds of lanterns — a free walk-thr
+ 
+ough light show on Staten Island. Tickets & info: http://www.nycgovparks.or
+ 
+g/events/2026/12/10/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/10/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-20@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T180000
+DTEND;TZID=America/New_York:20261210T200000
+SUMMARY:Free Paint & Sip Night (with Free Clay Night after!)
+LOCATION:The Tiny Cupboard\, Bushwick (East)
+DESCRIPTION:Free paint\, free clay\, BYO creativity — an open studio nigh
+ 
+t in Bushwick. Tickets & info: https://www.eventbrite.com/e/free-paint-sip-
+ 
+night-with-free-clay-night-after-tickets-2003509566045
+URL:https://www.eventbrite.com/e/free-paint-sip-night-with-free-clay-night-
+ 
+after-tickets-2003509566045
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-21@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T200000
+DTEND;TZID=America/New_York:20261210T220000
+SUMMARY:Trivia Night at The Grey Dog (Chelsea)
+LOCATION:The Grey Dog - Chelsea\, Chelsea-Hudson Yards
+DESCRIPTION:Thursday trivia at the Grey Dog in Chelsea — bring a team\, o
+ 
+rder the pancakes for dinner. Tickets & info: https://www.eventbrite.com/e/
+ 
+trivia-night-at-the-grey-dog-chelsea-tickets-2002852086506
+URL:https://www.eventbrite.com/e/trivia-night-at-the-grey-dog-chelsea-ticke
+ 
+ts-2002852086506
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-22@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T213000
+SUMMARY:Charpentier Christmas
+LOCATION:Co-Cathedral of St. Joseph\, Prospect Heights
+DESCRIPTION:A candlelit Christmas choral program at the Co-Cathedral of St.
+ 
+ Joseph — Charpentier\, carols\, and calm. Tickets & info: https://www.ev
+ 
+entbrite.com/e/charpentier-christmas-tickets-1992595583028
+URL:https://www.eventbrite.com/e/charpentier-christmas-tickets-199259558302
+ 
+8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-23@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:Cocktails + Convo: Brooklyn | A Night Out with New Friends
+LOCATION:Bar of the Week\, East Williamsburg
+DESCRIPTION:New friends\, good drinks — a low-key Thursday social in East
+ 
+ Williamsburg. Tickets & info: https://www.eventbrite.com/e/cocktails-convo
+ 
+-manhattan-a-night-out-with-new-friends-tickets-1990291137369
+URL:https://www.eventbrite.com/e/cocktails-convo-manhattan-a-night-out-with
+ 
+-new-friends-tickets-1990291137369
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-24@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T110000
+DTEND;TZID=America/New_York:20261210T130000
+SUMMARY:Holiday Ceramic Ornament Painting Workshop at Brush & Bow
+LOCATION:Brush and Bow Gallery\, East Village
+DESCRIPTION:Paint a ceramic ornament for the tree — a slow\, crafty morni
+ 
+ng in the East Village. Tickets & info: https://www.eventbrite.com/e/holida
+ 
+y-ceramic-ornament-painting-workshop-at-brush-bow-tickets-2005993056231
+URL:https://www.eventbrite.com/e/holiday-ceramic-ornament-painting-workshop
+ 
+-at-brush-bow-tickets-2005993056231
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-25@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:NYC Holiday Lights Social Walk
+LOCATION:138 W 34th St.\, Midtown South-Flatiron-Union Square
+DESCRIPTION:A social stroll past the city's best holiday windows and lights
+ 
+ — meet at Herald Square. Tickets & info: https://www.eventbrite.com/e/ny
+ 
+c-holiday-lights-social-walk-tickets-2006067834896
+URL:https://www.eventbrite.com/e/nyc-holiday-lights-social-walk-tickets-200
+ 
+6067834896
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-26@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:Our Lady of the Clouds
+LOCATION:Brooklyn Art Haus\, Williamsburg
+DESCRIPTION:A new play at Brooklyn Art Haus — an evening of theater off t
+ 
+he Broadway grid. Tickets & info: https://www.eventbrite.com/e/our-lady-of-
+ 
+the-clouds-tickets-2002762033154
+URL:https://www.eventbrite.com/e/our-lady-of-the-clouds-tickets-20027620331
+ 
+54
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-27@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T190000
+SUMMARY:Broadway Under The Stars
+LOCATION:The Shops at Columbus Circle\, Upper West Side-Lincoln Square
+DESCRIPTION:Broadway performers take the stage at Columbus Circle for an ou
+ 
+tdoor holiday set. Tickets & info: https://www.eventbrite.com/e/broadway-un
+ 
+der-the-stars-tickets-2004623189924
+URL:https://www.eventbrite.com/e/broadway-under-the-stars-tickets-200462318
+ 
+9924
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-28@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T213000
+SUMMARY:Sole Blue: Michela Marino Lerman
+LOCATION:David Rubenstein Atrium\, Lincoln Center\, Upper West Side-Lincoln
+ 
+ Square
+DESCRIPTION:Tap as a living extension of the blues — Michela Marino Lerma
+ 
+n's new work\, free at the Lincoln Center Atrium. Just show up. Tickets & i
+ 
+nfo: https://www.lincolncenter.org/series/lincoln-center-presents/sole-blue
+ 
+-michela-marino-lerman-395
+URL:https://www.lincolncenter.org/series/lincoln-center-presents/sole-blue-
+ 
+michela-marino-lerman-395
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261210-29@concierge
+DTSTAMP:20261210T141223Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T213000
+SUMMARY:Brooklyn Nets v. New Orleans Pelicans
+LOCATION:Barclays Center\, Park Slope
+DESCRIPTION:The Nets host the Pelicans at Barclays — resale seats from $2
+ 
+7 if you want a night at the arena. Tickets & info: https://www.ticketmaste
+ 
+r.com/brooklyn-nets-v-new-orleans-pelicans-brooklyn-new-york-12-10-2026/eve
+ 
+nt/300064FBC58C4B96
+URL:https://www.ticketmaster.com/brooklyn-nets-v-new-orleans-pelicans-brook
+ 
+lyn-new-york-12-10-2026/event/300064FBC58C4B96
+END:VEVENT
+END:VCALENDAR

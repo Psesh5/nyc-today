@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Thursday, December 10</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Thursday, December 10</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-10.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="The 8 Nights of Hanukkah with Yo La Tengo">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-10-2026/event/000064F1C5A0D638">The 8 Nights of Hanukkah with Yo La Tengo</a></h3>
+<div class="meta">7:30 PM · Bowery Ballroom, Lower East Side</div>
+<p>Yo La Tengo&#x27;s beloved eight-night Hanukkah run kicks off — guitars, guests, and surprises at the Bowery.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-10-2026/event/000064F1C5A0D638">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="GWAR">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/event/00006491EEBB49A8">GWAR</a></h3>
+<div class="meta">7:00 PM · Palladium Times Square , Midtown-Times Square · $55.81</div>
+<p>Intergalactic costumed chaos: GWAR brings the blood, the riffs, and the spectacle to Times Square.</p>
+<a class="tickets" href="https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/event/00006491EEBB49A8">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Rhye (16 and Over)">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1A7POP6">Rhye (16 and Over)</a></h3>
+<div class="meta">8:00 PM · Brooklyn Steel, Greenpoint</div>
+<p>Rhye&#x27;s velvet falsetto and slow-burn R&amp;B fill Brooklyn Steel.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1A7POP6">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Emmet Cohen">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAv7va">Emmet Cohen</a></h3>
+<div class="meta">7:00 PM · Birdland, Hell&#x27;s Kitchen</div>
+<p>Piano-trio jazz the old-school way — Emmet Cohen holds court at Birdland.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAv7va">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Charpentier Christmas">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/charpentier-christmas-tickets-1992595583028">Charpentier Christmas</a></h3>
+<div class="meta">7:30 PM · Co-Cathedral of St. Joseph, Prospect Heights</div>
+<p>A candlelit Christmas choral program at the Co-Cathedral of St. Joseph — Charpentier, carols, and calm.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/charpentier-christmas-tickets-1992595583028">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-4" data-name="Christmas Spectacular Starring The Radio City Rockettes">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-10-2026/event/3C006457D0622026">Christmas Spectacular Starring The Radio City Rockettes</a></h3>
+<div class="meta">11:00 AM · Radio City Music Hall, Midtown-Times Square</div>
+<p>The Rockettes&#x27; Christmas Spectacular — high kicks and pure New York holiday.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-10-2026/event/3C006457D0622026">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/10/a-christmas-carol-at-the-merchants-house">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">7:00 PM · Merchant&#x27;s House Museum, Greenwich Village</div>
+<p>Dickens read aloud in a candlelit 1832 parlor — free, and the coziest hour in the city.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/10/a-christmas-carol-at-the-merchants-house">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="Our Lady of the Clouds">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/our-lady-of-the-clouds-tickets-2002762033154">Our Lady of the Clouds</a></h3>
+<div class="meta">7:00 PM · Brooklyn Art Haus, Williamsburg</div>
+<p>A new play at Brooklyn Art Haus — an evening of theater off the Broadway grid.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/our-lady-of-the-clouds-tickets-2002762033154">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="Broadway Under The Stars">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/broadway-under-the-stars-tickets-2004623189924">Broadway Under The Stars</a></h3>
+<div class="meta">5:00 PM · The Shops at Columbus Circle, Upper West Side-Lincoln Square</div>
+<p>Broadway performers take the stage at Columbus Circle for an outdoor holiday set.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/broadway-under-the-stars-tickets-2004623189924">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-28" data-name="Sole Blue: Michela Marino Lerman">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.lincolncenter.org/series/lincoln-center-presents/sole-blue-michela-marino-lerman-395">Sole Blue: Michela Marino Lerman</a></h3>
+<div class="meta">7:30 PM · David Rubenstein Atrium, Lincoln Center, Upper West Side-Lincoln Square</div>
+<p>Tap as a living extension of the blues — Michela Marino Lerman&#x27;s new work, free at the Lincoln Center Atrium. Just show up.</p>
+<a class="tickets" href="https://www.lincolncenter.org/series/lincoln-center-presents/sole-blue-michela-marino-lerman-395">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-6" data-name="Billy Crystal">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-10-2026/event/Z1r9uZruZqGZ1AvZa_O">Billy Crystal</a></h3>
+<div class="meta">7:00 PM · Imperial Theatre - NY, Hell&#x27;s Kitchen · $226.56</div>
+<p>Billy Crystal live on Broadway — an evening of stories from a New York original.</p>
+<a class="tickets" href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-10-2026/event/Z1r9uZruZqGZ1AvZa_O">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Elon Gold&#x27;s Hanukkah Tour 2026">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-10-2026/event/3B00645CCD565552">Elon Gold&#x27;s Hanukkah Tour 2026</a></h3>
+<div class="meta">7:30 PM · Beacon Theatre, Upper West Side (Central) · $52.95</div>
+<p>Elon Gold&#x27;s Hanukkah tour lands at the Beacon — holiday stand-up with a Jewish twist.</p>
+<a class="tickets" href="https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-10-2026/event/3B00645CCD565552">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Judah Friedlander, Katie Boyle, Daniel Geneen, Caroline Hanes, Terry Thomas Jr.">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/judah-friedlander-katie-boyle-daniel-geneen-caroline-hanes-terry-thomas-jr">Judah Friedlander, Katie Boyle, Daniel Geneen, Caroline Hanes, Terry Thomas Jr.</a></h3>
+<div class="meta">7:30 PM · New York Comedy Club Upper West Side</div>
+<p>Judah Friedlander headlines a free early show at the Comedy Club&#x27;s Upper West Side room.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/judah-friedlander-katie-boyle-daniel-geneen-caroline-hanes-terry-thomas-jr">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-9" data-name="It&#x27;s a Wonderful Life">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/its-a-wonderful-life/">It&#x27;s a Wonderful Life</a></h3>
+<div class="meta">7:00 PM · IFC Center, Greenwich Village</div>
+<p>The Christmas classic on the big screen, the way Capra intended.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/its-a-wonderful-life/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="5Point Adventure Film Festival 2026">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/5point-adventure-film-festival-2026-tickets-1998671801160">5Point Adventure Film Festival 2026</a></h3>
+<div class="meta">6:00 PM · SVA Theatre, Chelsea-Hudson Yards</div>
+<p>Big-mountain films and wild adventure docs at SVA Theatre.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/5point-adventure-film-festival-2026-tickets-1998671801160">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Rashomon">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000358-rashomon/">Rashomon</a></h3>
+<div class="meta">5:20 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Kurosawa&#x27;s Rashomon on the big screen — the film that rewired cinema.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000358-rashomon/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-12" data-name="BookTalk: Michael Lewis &amp; Lena Dunham">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAMZO">BookTalk: Michael Lewis &amp; Lena Dunham</a></h3>
+<div class="meta">7:00 PM · Cherry Lane Theatre, West Village</div>
+<p>Michael Lewis and Lena Dunham in conversation — two very different New York storytellers, one stage.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAMZO">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="CBH Talk | The N-Word: Elizabeth Pryor on Her Famous Father and the Word That Defines Them Both">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.bklynlibrary.org/calendar/cbh-talk-n-word-elizabeth-center-for-brooklyn-20261210-0630pm">CBH Talk | The N-Word: Elizabeth Pryor on Her Famous Father and the Word That Defines Them Both</a></h3>
+<div class="meta">6:30 PM · Brooklyn Public Library, Crown Heights (North)</div>
+<p>Historian Elizabeth Pryor on her father Richard Pryor and the word that defined them both, at Brooklyn Public Library.</p>
+<a class="tickets" href="https://www.bklynlibrary.org/calendar/cbh-talk-n-word-elizabeth-center-for-brooklyn-20261210-0630pm">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Susan Meiselas presents No Kings, with Eduardo Cadava &amp; Laura Wexler">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/susan-meiselas-presents-no-kings-with-eduardo-cadava-laura-wexler-tickets-2005090673179">Susan Meiselas presents No Kings, with Eduardo Cadava &amp; Laura Wexler</a></h3>
+<div class="meta">6:30 PM · P&amp;T Knitwear, Lower East Side · $10</div>
+<p>Legendary photographer Susan Meiselas presents No Kings with Eduardo Cadava and Laura Wexler.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/susan-meiselas-presents-no-kings-with-eduardo-cadava-laura-wexler-tickets-2005090673179">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="New York reads Man in the Mirror: Part III">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/giridharadas-mcnally-jackson-seaport-dec-10-2026">New York reads Man in the Mirror: Part III</a></h3>
+<div class="meta">7:00 PM · McNally Jackson Seaport, Financial District-Battery Park City</div>
+<p>Anand Giridharadas reads from Man in the Mirror at McNally Jackson Seaport — free.</p>
+<a class="tickets" href="https://bookevents.nyc/events/giridharadas-mcnally-jackson-seaport-dec-10-2026">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-16" data-name="Free Wine Tasting – One House, Four Champagnes">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/free-wine-tasting-one-house-four-champagnes-tickets-2004824042680">Free Wine Tasting – One House, Four Champagnes</a></h3>
+<div class="meta">5:00 PM · Millesima USA LLC, Upper East Side-Lenox Hill-Roosevelt Island</div>
+<p>Four champagnes, one house, zero dollars — a free tasting on the Upper East Side.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/free-wine-tasting-one-house-four-champagnes-tickets-2004824042680">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Cheese Fundamentals">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/cheese-fundamentals-tickets-1999307140477">Cheese Fundamentals</a></h3>
+<div class="meta">8:00 PM · Spitfire Cheese &amp; Sundry, Hell&#x27;s Kitchen</div>
+<p>Learn your cheddars from your chèvres at a proper cheese class in Hell&#x27;s Kitchen.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/cheese-fundamentals-tickets-1999307140477">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Cocktails + Convo: Brooklyn | A Night Out with New Friends">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/cocktails-convo-manhattan-a-night-out-with-new-friends-tickets-1990291137369">Cocktails + Convo: Brooklyn | A Night Out with New Friends</a></h3>
+<div class="meta">7:00 PM · Bar of the Week, East Williamsburg</div>
+<p>New friends, good drinks — a low-key Thursday social in East Williamsburg.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/cocktails-convo-manhattan-a-night-out-with-new-friends-tickets-1990291137369">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-18" data-name="House of Yes XMAS SPECTACULAR!">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/house-of-yes-xmas-spectacular-tickets-2005987941934">House of Yes XMAS SPECTACULAR!</a></h3>
+<div class="meta">6:30 PM · House of Yes, Bushwick (West)</div>
+<p>House of Yes goes full holiday spectacular — glitter, aerialists, and chaos in the best way.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/house-of-yes-xmas-spectacular-tickets-2005987941934">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/10/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor</div>
+<p>Snug Harbor glows with hundreds of lanterns — a free walk-through light show on Staten Island.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/10/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-20" data-name="Free Paint &amp; Sip Night (with Free Clay Night after!)">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/free-paint-sip-night-with-free-clay-night-after-tickets-2003509566045">Free Paint &amp; Sip Night (with Free Clay Night after!)</a></h3>
+<div class="meta">6:00 PM · The Tiny Cupboard, Bushwick (East)</div>
+<p>Free paint, free clay, BYO creativity — an open studio night in Bushwick.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/free-paint-sip-night-with-free-clay-night-after-tickets-2003509566045">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Holiday Ceramic Ornament Painting Workshop at Brush &amp; Bow">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/holiday-ceramic-ornament-painting-workshop-at-brush-bow-tickets-2005993056231">Holiday Ceramic Ornament Painting Workshop at Brush &amp; Bow</a></h3>
+<div class="meta">11:00 AM · Brush and Bow Gallery, East Village</div>
+<p>Paint a ceramic ornament for the tree — a slow, crafty morning in the East Village.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/holiday-ceramic-ornament-painting-workshop-at-brush-bow-tickets-2005993056231">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-21" data-name="Trivia Night at The Grey Dog (Chelsea)">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/trivia-night-at-the-grey-dog-chelsea-tickets-2002852086506">Trivia Night at The Grey Dog (Chelsea)</a></h3>
+<div class="meta">8:00 PM · The Grey Dog - Chelsea, Chelsea-Hudson Yards</div>
+<p>Thursday trivia at the Grey Dog in Chelsea — bring a team, order the pancakes for dinner.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/trivia-night-at-the-grey-dog-chelsea-tickets-2002852086506">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-25" data-name="NYC Holiday Lights Social Walk">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-holiday-lights-social-walk-tickets-2006067834896">NYC Holiday Lights Social Walk</a></h3>
+<div class="meta">6:30 PM · 138 W 34th St., Midtown South-Flatiron-Union Square</div>
+<p>A social stroll past the city&#x27;s best holiday windows and lights — meet at Herald Square.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-holiday-lights-social-walk-tickets-2006067834896">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-29" data-name="Brooklyn Nets v. New Orleans Pelicans">
+<button class="toggle" data-idx="29" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/brooklyn-nets-v-new-orleans-pelicans-brooklyn-new-york-12-10-2026/event/300064FBC58C4B96">Brooklyn Nets v. New Orleans Pelicans</a></h3>
+<div class="meta">7:30 PM · Barclays Center, Park Slope · $27</div>
+<p>The Nets host the Pelicans at Barclays — resale seats from $27 if you want a night at the arena.</p>
+<a class="tickets" href="https://www.ticketmaster.com/brooklyn-nets-v-new-orleans-pelicans-brooklyn-new-york-12-10-2026/event/300064FBC58C4B96">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-10";
+const NAMES = ["The 8 Nights of Hanukkah with Yo La Tengo", "GWAR", "Rhye (16 and Over)", "Emmet Cohen", "Christmas Spectacular Starring The Radio City Rockettes", "A Christmas Carol at the Merchant's House", "Billy Crystal", "Elon Gold's Hanukkah Tour 2026", "Judah Friedlander, Katie Boyle, Daniel Geneen, Caroline Hanes, Terry Thomas Jr.", "It's a Wonderful Life", "5Point Adventure Film Festival 2026", "Rashomon", "BookTalk: Michael Lewis & Lena Dunham", "CBH Talk | The N-Word: Elizabeth Pryor on Her Famous Father and the Word That Defines Them Both", "Susan Meiselas presents No Kings, with Eduardo Cadava & Laura Wexler", "New York reads Man in the Mirror: Part III", "Free Wine Tasting \u2013 One House, Four Champagnes", "Cheese Fundamentals", "House of Yes XMAS SPECTACULAR!", "Winter Lantern Festival", "Free Paint & Sip Night (with Free Clay Night after!)", "Trivia Night at The Grey Dog (Chelsea)", "Charpentier Christmas", "Cocktails + Convo: Brooklyn | A Night Out with New Friends", "Holiday Ceramic Ornament Painting Workshop at Brush & Bow", "NYC Holiday Lights Social Walk", "Our Lady of the Clouds", "Broadway Under The Stars", "Sole Blue: Michela Marino Lerman", "Brooklyn Nets v. New Orleans Pelicans"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
