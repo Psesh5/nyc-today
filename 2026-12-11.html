@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Friday, December 11</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Friday, December 11</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-11.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Bria Skonberg: Jingle Bell Swing!">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdland-theater-tickets/14317484">Bria Skonberg: Jingle Bell Swing!</a></h3>
+<div class="meta">7:00 PM · Birdland Theater, Hell&#x27;s Kitchen · $35.46</div>
+<p>Holiday jazz with trumpet and vocals in Birdland&#x27;s intimate downstairs theater — swing standards, done bright.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdland-theater-tickets/14317484">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Grieving &amp; Weaving">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/grieving-weaving-tickets-2004822167070">Grieving &amp; Weaving</a></h3>
+<div class="meta">6:30 PM · Green-Wood Cemetery, Green-Wood Cemetery · Free</div>
+<p>Gelsey Bell sings about loss while you knit, inside Green-Wood Cemetery after dark. Strange, tender, very Brooklyn.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/grieving-weaving-tickets-2004822167070">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Jesse Malin">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/jesse-malin-new-york-new-york-12-11-2026/event/000064F1BB75940A">Jesse Malin</a></h3>
+<div class="meta">7:00 PM · Irving Plaza Powered By Verizon 5G, Gramercy</div>
+<p>The New York rock lifer brings his streetwise punk-storytelling home to Irving Plaza.</p>
+<a class="tickets" href="https://www.ticketmaster.com/jesse-malin-new-york-new-york-12-11-2026/event/000064F1BB75940A">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Tall Heights">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/tall-heights-new-york-new-york-12-11-2026/event/0000652BE0525B4E">Tall Heights</a></h3>
+<div class="meta">6:00 PM · Mercury Lounge, Lower East Side · 35</div>
+<p>Indie-folk harmonies in the 250-cap Mercury Lounge — get there early, it&#x27;s a small room.</p>
+<a class="tickets" href="https://www.ticketmaster.com/tall-heights-new-york-new-york-12-11-2026/event/0000652BE0525B4E">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Live Music by James Brandon Lewis Trio">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://whitney.org/events/live-music-james-brandon-lewis">Live Music by James Brandon Lewis Trio</a></h3>
+<div class="meta">6:30 PM · Whitney Museum of American Art, Meatpacking District · Free</div>
+<p>Free Friday night at the Whitney: tenor saxophonist James Brandon Lewis plays two sets, galleries open till 10. Reserve a free ticket.</p>
+<a class="tickets" href="https://whitney.org/events/live-music-james-brandon-lewis">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-5" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-11-2026/event/Z1r9uZruZqGZ1AvZo-x">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">7:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side-Lincoln Square</div>
+<p>Wilson&#x27;s 1948 Pittsburgh play in Lincoln Center&#x27;s tiny 299-seat Newhouse — the intimate way to see a giant.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-11-2026/event/Z1r9uZruZqGZ1AvZo-x">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvx-V">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">7:30 PM · New York City Center, Hell&#x27;s Kitchen · 45</div>
+<p>Premiere night: Forsythe&#x27;s In the Middle, Somewhat Elevated, plus Grace and Revelations to close.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvx-V">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Balkan Erotic Epic">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/">Balkan Erotic Epic</a></h3>
+<div class="meta">7:00 PM · Park Avenue Armory, Upper East Side-Lenox Hill-Roosevelt Island · 85</div>
+<p>Marina Abramović&#x27;s largest performance work — 50 performers, Balkan folklore, ritual and nudity at the Armory. 18+.</p>
+<a class="tickets" href="https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-8" data-name="Jerry Seinfeld">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/jerry-seinfeld-new-york-new-york-12-11-2026/event/3B0064A5D6D75C37">Jerry Seinfeld</a></h3>
+<div class="meta">7:00 PM · Beacon Theatre, Upper West Side (Central)</div>
+<p>Jerry, at the Beacon, on a Friday. You know exactly what you&#x27;re getting — and it still works.</p>
+<a class="tickets" href="https://www.ticketmaster.com/jerry-seinfeld-new-york-new-york-12-11-2026/event/3B0064A5D6D75C37">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Judah Friedlander, Sarah Cooper, Josh Gondelman, Will Purpura">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/judah-friedlander-sarah-cooper-josh-gondelman-will-purpura">Judah Friedlander, Sarah Cooper, Josh Gondelman, Will Purpura</a></h3>
+<div class="meta">6:15 PM · New York Comedy Club Upper West Side, Upper West Side · $20</div>
+<p>A stacked early bill: Judah, Sarah Cooper and Josh Gondelman in one small Upper West Side room.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/judah-friedlander-sarah-cooper-josh-gondelman-will-purpura">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="A Drinking Game NYC: The Muppet Christmas Carol">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/a-drinking-game-nyc-the-muppet-brooklyn-new-york-12-11-2026/event/3000655EE6AAB899">A Drinking Game NYC: The Muppet Christmas Carol</a></h3>
+<div class="meta">8:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>A live, increasingly drunk reenactment of the Muppet Christmas Carol, with drinking rules for the audience.</p>
+<a class="tickets" href="https://www.ticketmaster.com/a-drinking-game-nyc-the-muppet-brooklyn-new-york-12-11-2026/event/3000655EE6AAB899">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Econ LOL">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/econ-lol-tickets-1999325128279">Econ LOL</a></h3>
+<div class="meta">9:30 PM · Caveat, Lower East Side · $24.41</div>
+<p>Comics and actual economists roast the economy at Caveat — you&#x27;ll learn nothing and laugh a lot.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/econ-lol-tickets-1999325128279">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-12" data-name="L&#x27;Innocente">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/linnocente">L&#x27;Innocente</a></h3>
+<div class="meta">5:40 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Visconti&#x27;s final film, a lush D&#x27;Annunzio adaptation, opens Film Forum&#x27;s run tonight.</p>
+<a class="tickets" href="https://filmforum.org/film/linnocente">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Nocturama">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000995-nocturama/">Nocturama</a></h3>
+<div class="meta">7:45 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Bonello&#x27;s provocative thriller about young radicals hiding in a Paris department store.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000995-nocturama/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Scarface [35mm]">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000203-scarface-35mm/">Scarface [35mm]</a></h3>
+<div class="meta">10:15 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>De Palma&#x27;s Scarface on 35mm, late at Metrograph. Say hello to the big screen.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000203-scarface-35mm/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-15" data-name="An Evening With Fran Lebowitz">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/an-evening-with-fran-lebowitz-new-york-new-york-12-11-2026/event/03006481D4F81AEC">An Evening With Fran Lebowitz</a></h3>
+<div class="meta">7:00 PM · Town Hall, Midtown-Times Square</div>
+<p>Fran holds court at Town Hall — opinions, grievances, and perfect timing.</p>
+<a class="tickets" href="https://www.ticketmaster.com/an-evening-with-fran-lebowitz-new-york-new-york-12-11-2026/event/03006481D4F81AEC">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="In Her Own Words: Joy Bivins and Nell I. Painter">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/in-her-own-words-joy-bivins-and-nell-i-painter-tickets-2005308657175">In Her Own Words: Joy Bivins and Nell I. Painter</a></h3>
+<div class="meta">6:30 PM · Schomburg Center for Research in Black Culture, Harlem (North) · Free</div>
+<p>Historian Nell Irvin Painter in conversation at the Schomburg, honoring Joy Bivins&#x27;s tenure.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/in-her-own-words-joy-bivins-and-nell-i-painter-tickets-2005308657175">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Feeling in the Dark — Iram Noor Asghar">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/author-event-feeling-in-the-dark-tickets-2005907702937">Feeling in the Dark — Iram Noor Asghar</a></h3>
+<div class="meta">7:00 PM · Hive Mind Books, Bushwick (West) · Free</div>
+<p>Iram Noor Asghar launches a debut poetry-and-photography collection at Bushwick&#x27;s Hive Mind Books.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/author-event-feeling-in-the-dark-tickets-2005907702937">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-18" data-name="French Cheese &amp; Wine Tasting">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/french-cheese-wine-tasting-tickets-2003305044315">French Cheese &amp; Wine Tasting</a></h3>
+<div class="meta">6:30 PM · Murray&#x27;s Cheese Shop, West Village · $98.04</div>
+<p>Murray&#x27;s guides you through French wines and the cheeses that love them.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/french-cheese-wine-tasting-tickets-2003305044315">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Just Indo-Spanish Dinner by Jason Soekarno">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/dinnerdec11">Just Indo-Spanish Dinner by Jason Soekarno</a></h3>
+<div class="meta">7:00 PM · 304 Bond St, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $103.43</div>
+<p>A one-night Indo-Spanish dinner from chef Jason Soekarno in Carroll Gardens — small, specific, bookable.</p>
+<a class="tickets" href="https://luma.com/dinnerdec11">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-20" data-name="Small Hours Group Exhibition Opening Reception">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/uivksf21">Small Hours Group Exhibition Opening Reception</a></h3>
+<div class="meta">5:30 PM · Collective Z Gallery, Lower East Side · Free</div>
+<p>Free opening night for a new group show at Collective Z on the Lower East Side.</p>
+<a class="tickets" href="https://luma.com/uivksf21">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="Floating Reading Room: Little Tea Book #4">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/zh9sng6c">Floating Reading Room: Little Tea Book #4</a></h3>
+<div class="meta">6:00 PM · 56 Bogart St, East Williamsburg · Free</div>
+<p>An art-and-science reading room around a little book of tea, in East Williamsburg. Quiet and curious.</p>
+<a class="tickets" href="https://luma.com/zh9sng6c">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="The Sugar Plum Ball: Fabulous Winter Waacking Battle">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.mcny.org/event/sugar-plum-ball-fabulous-winter-waacking-battle">The Sugar Plum Ball: Fabulous Winter Waacking Battle</a></h3>
+<div class="meta">6:00 PM · Museum of the City of New York, East Harlem · 30</div>
+<p>Waackers battle one-on-one to Tchaikovsky at the Museum of the City of New York, hosted by Princess Lockerooo. Fabulous is the brief.</p>
+<a class="tickets" href="https://www.mcny.org/event/sugar-plum-ball-fabulous-winter-waacking-battle">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-23" data-name="Holiday Cheese Wreath-Making">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/holiday-cheese-wreath-making-registration-2002467269508">Holiday Cheese Wreath-Making</a></h3>
+<div class="meta">6:30 PM · Murray&#x27;s Cheese Shop, West Village · $98.04</div>
+<p>Build an edible cheese wreath at Murray&#x27;s — the holiday centerpiece that disappears by design.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/holiday-cheese-wreath-making-registration-2002467269508">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Holiday Sparkle Beads: Metals, Foils, Leaf &amp; Aventurine with Ayana Benjamin">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/holiday-sparkle-beads-metals-foils-leaf-aventurine-with-ayana-benjamin-tickets-1990509022068">Holiday Sparkle Beads: Metals, Foils, Leaf &amp; Aventurine with Ayana Benjamin</a></h3>
+<div class="meta">6:00 PM · UrbanGlass, Fort Greene · 165</div>
+<p>Make glass beads with metals, foils and aventurine at UrbanGlass in Fort Greene.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/holiday-sparkle-beads-metals-foils-leaf-aventurine-with-ayana-benjamin-tickets-1990509022068">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-25" data-name="Brooklyn Book Club (BYO Book)">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-tickets-1996345146072">Brooklyn Book Club (BYO Book)</a></h3>
+<div class="meta">6:00 PM · The Tiny Cupboard, Bushwick (East) · Free</div>
+<p>Bring whatever you&#x27;re reading to the Tiny Cupboard, read a bit, then talk books with strangers.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-tickets-1996345146072">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="Black Tie Book Swap">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/black-tie-book-swap-night-club-101-tickets/15068693">Black Tie Book Swap</a></h3>
+<div class="meta">6:00 PM · Night Club 101, East Village</div>
+<p>Dress up, swap books, meet readers — a black-tie book exchange at Night Club 101. 21+.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/black-tie-book-swap-night-club-101-tickets/15068693">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="Celebrando el Solsticio Community Event">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.oneworldproject.org/upcoming/2026/12/11/celebrando-el-solsticio-community-event">Celebrando el Solsticio Community Event</a></h3>
+<div class="meta">5:30 PM · Vanderbilt Playground, Prospect Park · Free</div>
+<p>A free lantern walk and hot chocolate gathering in Prospect Park to welcome the winter solstice season.</p>
+<a class="tickets" href="https://www.oneworldproject.org/upcoming/2026/12/11/celebrando-el-solsticio-community-event">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-28" data-name="Dyker Heights Holiday Lights Tour &amp; Hot Cocoa">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507145212">Dyker Heights Holiday Lights Tour &amp; Hot Cocoa</a></h3>
+<div class="meta">4:30 PM · 211 W 43rd St, Midtown-Times Square</div>
+<p>Bus out to Dyker Heights&#x27; famously excessive holiday lights, cocoa in hand.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507145212">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-29" data-name="Church Street Boxing: Snow Blows">
+<button class="toggle" data-idx="29" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/church-street-boxing-presents-snow-blows-tickets-2004787116232">Church Street Boxing: Snow Blows</a></h3>
+<div class="meta">6:30 PM · Church Street Boxing Gym, Tribeca-Civic Center · $28.52</div>
+<p>Amateur fight card at the historic Church Street Boxing Gym — raw, loud, close-up.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/church-street-boxing-presents-snow-blows-tickets-2004787116232">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-11";
+const NAMES = ["Bria Skonberg: Jingle Bell Swing!", "Grieving & Weaving", "Jesse Malin", "Tall Heights", "Live Music by James Brandon Lewis Trio", "August Wilson's Seven Guitars", "Alvin Ailey Dance Theater", "Balkan Erotic Epic", "Jerry Seinfeld", "Judah Friedlander, Sarah Cooper, Josh Gondelman, Will Purpura", "A Drinking Game NYC: The Muppet Christmas Carol", "Econ LOL", "L'Innocente", "Nocturama", "Scarface [35mm]", "An Evening With Fran Lebowitz", "In Her Own Words: Joy Bivins and Nell I. Painter", "Feeling in the Dark \u2014 Iram Noor Asghar", "French Cheese & Wine Tasting", "Just Indo-Spanish Dinner by Jason Soekarno", "Small Hours Group Exhibition Opening Reception", "Floating Reading Room: Little Tea Book #4", "The Sugar Plum Ball: Fabulous Winter Waacking Battle", "Holiday Cheese Wreath-Making", "Holiday Sparkle Beads: Metals, Foils, Leaf & Aventurine with Ayana Benjamin", "Brooklyn Book Club (BYO Book)", "Black Tie Book Swap", "Celebrando el Solsticio Community Event", "Dyker Heights Holiday Lights Tour & Hot Cocoa", "Church Street Boxing: Snow Blows"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

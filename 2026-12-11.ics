@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261211-0@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Bria Skonberg: Jingle Bell Swing!
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:Holiday jazz with trumpet and vocals in Birdland's intimate dow
+ 
+nstairs theater — swing standards\, done bright. Tickets & info: https://
+ 
+www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdland-theater-ti
+ 
+ckets/14317484
+URL:https://www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdlan
+ 
+d-theater-tickets/14317484
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-1@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Grieving & Weaving
+LOCATION:Green-Wood Cemetery\, Green-Wood Cemetery
+DESCRIPTION:Gelsey Bell sings about loss while you knit\, inside Green-Wood
+ 
+ Cemetery after dark. Strange\, tender\, very Brooklyn. Tickets & info: htt
+ 
+ps://www.eventbrite.com/e/grieving-weaving-tickets-2004822167070
+URL:https://www.eventbrite.com/e/grieving-weaving-tickets-2004822167070
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-2@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Jesse Malin
+LOCATION:Irving Plaza Powered By Verizon 5G\, Gramercy
+DESCRIPTION:The New York rock lifer brings his streetwise punk-storytelling
+ 
+ home to Irving Plaza. Tickets & info: https://www.ticketmaster.com/jesse-m
+ 
+alin-new-york-new-york-12-11-2026/event/000064F1BB75940A
+URL:https://www.ticketmaster.com/jesse-malin-new-york-new-york-12-11-2026/e
+ 
+vent/000064F1BB75940A
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-3@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Tall Heights
+LOCATION:Mercury Lounge\, Lower East Side
+DESCRIPTION:Indie-folk harmonies in the 250-cap Mercury Lounge — get ther
+ 
+e early\, it's a small room. Tickets & info: https://www.ticketmaster.com/t
+ 
+all-heights-new-york-new-york-12-11-2026/event/0000652BE0525B4E
+URL:https://www.ticketmaster.com/tall-heights-new-york-new-york-12-11-2026/
+ 
+event/0000652BE0525B4E
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-4@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Live Music by James Brandon Lewis Trio
+LOCATION:Whitney Museum of American Art\, Meatpacking District
+DESCRIPTION:Free Friday night at the Whitney: tenor saxophonist James Brand
+ 
+on Lewis plays two sets\, galleries open till 10. Reserve a free ticket. Ti
+ 
+ckets & info: https://whitney.org/events/live-music-james-brandon-lewis
+URL:https://whitney.org/events/live-music-james-brandon-lewis
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-5@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side-Linco
+ 
+ln Square
+DESCRIPTION:Wilson's 1948 Pittsburgh play in Lincoln Center's tiny 299-seat
+ 
+ Newhouse — the intimate way to see a giant. Tickets & info: https://www.
+ 
+ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-11-2026/
+ 
+event/Z1r9uZruZqGZ1AvZo-x
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-11-2026/event/Z1r9uZruZqGZ1AvZo-x
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-6@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T193000
+DTEND;TZID=America/New_York:20261211T213000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Premiere night: Forsythe's In the Middle\, Somewhat Elevated\, 
+ 
+plus Grace and Revelations to close. Tickets & info: https://www.ticketmast
+ 
+er.com/event/Z7r9jZ1AAvx-V
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvx-V
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-7@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Balkan Erotic Epic
+LOCATION:Park Avenue Armory\, Upper East Side-Lenox Hill-Roosevelt Island
+DESCRIPTION:Marina Abramović's largest performance work — 50 performers\
+ 
+, Balkan folklore\, ritual and nudity at the Armory. 18+. Tickets & info: h
+ 
+ttps://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
+URL:https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-ep
+ 
+ic/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-8@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Jerry Seinfeld
+LOCATION:Beacon Theatre\, Upper West Side (Central)
+DESCRIPTION:Jerry\, at the Beacon\, on a Friday. You know exactly what you'
+ 
+re getting — and it still works. Tickets & info: https://www.ticketmaster
+ 
+.com/jerry-seinfeld-new-york-new-york-12-11-2026/event/3B0064A5D6D75C37
+URL:https://www.ticketmaster.com/jerry-seinfeld-new-york-new-york-12-11-202
+ 
+6/event/3B0064A5D6D75C37
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-9@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T181500
+DTEND;TZID=America/New_York:20261211T201500
+SUMMARY:Judah Friedlander\, Sarah Cooper\, Josh Gondelman\, Will Purpura
+LOCATION:New York Comedy Club Upper West Side\, Upper West Side
+DESCRIPTION:A stacked early bill: Judah\, Sarah Cooper and Josh Gondelman i
+ 
+n one small Upper West Side room. Tickets & info: https://newyorkcomedyclub
+ 
+.com/events/judah-friedlander-sarah-cooper-josh-gondelman-will-purpura
+URL:https://newyorkcomedyclub.com/events/judah-friedlander-sarah-cooper-jos
+ 
+h-gondelman-will-purpura
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-10@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T200000
+DTEND;TZID=America/New_York:20261211T220000
+SUMMARY:A Drinking Game NYC: The Muppet Christmas Carol
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:A live\, increasingly drunk reenactment of the Muppet Christmas
+ 
+ Carol\, with drinking rules for the audience. Tickets & info: https://www.
+ 
+ticketmaster.com/a-drinking-game-nyc-the-muppet-brooklyn-new-york-12-11-202
+ 
+6/event/3000655EE6AAB899
+URL:https://www.ticketmaster.com/a-drinking-game-nyc-the-muppet-brooklyn-ne
+ 
+w-york-12-11-2026/event/3000655EE6AAB899
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-11@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T213000
+DTEND;TZID=America/New_York:20261211T233000
+SUMMARY:Econ LOL
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Comics and actual economists roast the economy at Caveat — yo
+ 
+u'll learn nothing and laugh a lot. Tickets & info: https://www.eventbrite.
+ 
+com/e/econ-lol-tickets-1999325128279
+URL:https://www.eventbrite.com/e/econ-lol-tickets-1999325128279
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-12@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T174000
+DTEND;TZID=America/New_York:20261211T194000
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Visconti's final film\, a lush D'Annunzio adaptation\, opens Fi
+ 
+lm Forum's run tonight. Tickets & info: https://filmforum.org/film/linnocen
+ 
+te
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-13@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T194500
+DTEND;TZID=America/New_York:20261211T214500
+SUMMARY:Nocturama
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Bonello's provocative thriller about young radicals hiding in a
+ 
+ Paris department store. Tickets & info: https://metrograph.com/film/999900
+ 
+0995-nocturama/
+URL:https://metrograph.com/film/9999000995-nocturama/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-14@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T221500
+DTEND;TZID=America/New_York:20261212T001500
+SUMMARY:Scarface [35mm]
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:De Palma's Scarface on 35mm\, late at Metrograph. Say hello to 
+ 
+the big screen. Tickets & info: https://metrograph.com/film/9999000203-scar
+ 
+face-35mm/
+URL:https://metrograph.com/film/9999000203-scarface-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-15@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:An Evening With Fran Lebowitz
+LOCATION:Town Hall\, Midtown-Times Square
+DESCRIPTION:Fran holds court at Town Hall — opinions\, grievances\, and p
+ 
+erfect timing. Tickets & info: https://www.ticketmaster.com/an-evening-with
+ 
+-fran-lebowitz-new-york-new-york-12-11-2026/event/03006481D4F81AEC
+URL:https://www.ticketmaster.com/an-evening-with-fran-lebowitz-new-york-new
+ 
+-york-12-11-2026/event/03006481D4F81AEC
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-16@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:In Her Own Words: Joy Bivins and Nell I. Painter
+LOCATION:Schomburg Center for Research in Black Culture\, Harlem (North)
+DESCRIPTION:Historian Nell Irvin Painter in conversation at the Schomburg\,
+ 
+ honoring Joy Bivins's tenure. Tickets & info: https://www.eventbrite.com/e
+ 
+/in-her-own-words-joy-bivins-and-nell-i-painter-tickets-2005308657175
+URL:https://www.eventbrite.com/e/in-her-own-words-joy-bivins-and-nell-i-pai
+ 
+nter-tickets-2005308657175
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-17@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Feeling in the Dark — Iram Noor Asghar
+LOCATION:Hive Mind Books\, Bushwick (West)
+DESCRIPTION:Iram Noor Asghar launches a debut poetry-and-photography collec
+ 
+tion at Bushwick's Hive Mind Books. Tickets & info: https://www.eventbrite.
+ 
+com/e/author-event-feeling-in-the-dark-tickets-2005907702937
+URL:https://www.eventbrite.com/e/author-event-feeling-in-the-dark-tickets-2
+ 
+005907702937
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-18@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:French Cheese & Wine Tasting
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Murray's guides you through French wines and the cheeses that l
+ 
+ove them. Tickets & info: https://www.eventbrite.com/e/french-cheese-wine-t
+ 
+asting-tickets-2003305044315
+URL:https://www.eventbrite.com/e/french-cheese-wine-tasting-tickets-2003305
+ 
+044315
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-19@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Just Indo-Spanish Dinner by Jason Soekarno
+LOCATION:304 Bond St\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:A one-night Indo-Spanish dinner from chef Jason Soekarno in Car
+ 
+roll Gardens — small\, specific\, bookable. Tickets & info: https://luma.
+ 
+com/dinnerdec11
+URL:https://luma.com/dinnerdec11
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-20@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T173000
+DTEND;TZID=America/New_York:20261211T193000
+SUMMARY:Small Hours Group Exhibition Opening Reception
+LOCATION:Collective Z Gallery\, Lower East Side
+DESCRIPTION:Free opening night for a new group show at Collective Z on the 
+ 
+Lower East Side. Tickets & info: https://luma.com/uivksf21
+URL:https://luma.com/uivksf21
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-21@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Floating Reading Room: Little Tea Book #4
+LOCATION:56 Bogart St\, East Williamsburg
+DESCRIPTION:An art-and-science reading room around a little book of tea\, i
+ 
+n East Williamsburg. Quiet and curious. Tickets & info: https://luma.com/zh
+ 
+9sng6c
+URL:https://luma.com/zh9sng6c
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-22@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:The Sugar Plum Ball: Fabulous Winter Waacking Battle
+LOCATION:Museum of the City of New York\, East Harlem
+DESCRIPTION:Waackers battle one-on-one to Tchaikovsky at the Museum of the 
+ 
+City of New York\, hosted by Princess Lockerooo. Fabulous is the brief. Tic
+ 
+kets & info: https://www.mcny.org/event/sugar-plum-ball-fabulous-winter-waa
+ 
+cking-battle
+URL:https://www.mcny.org/event/sugar-plum-ball-fabulous-winter-waacking-bat
+ 
+tle
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-23@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Holiday Cheese Wreath-Making
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Build an edible cheese wreath at Murray's — the holiday cente
+ 
+rpiece that disappears by design. Tickets & info: https://www.eventbrite.co
+ 
+m/e/holiday-cheese-wreath-making-registration-2002467269508
+URL:https://www.eventbrite.com/e/holiday-cheese-wreath-making-registration-
+ 
+2002467269508
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-24@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Holiday Sparkle Beads: Metals\, Foils\, Leaf & Aventurine with Ayan
+ 
+a Benjamin
+LOCATION:UrbanGlass\, Fort Greene
+DESCRIPTION:Make glass beads with metals\, foils and aventurine at UrbanGla
+ 
+ss in Fort Greene. Tickets & info: https://www.eventbrite.com/e/holiday-spa
+ 
+rkle-beads-metals-foils-leaf-aventurine-with-ayana-benjamin-tickets-1990509
+ 
+022068
+URL:https://www.eventbrite.com/e/holiday-sparkle-beads-metals-foils-leaf-av
+ 
+enturine-with-ayana-benjamin-tickets-1990509022068
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-25@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Brooklyn Book Club (BYO Book)
+LOCATION:The Tiny Cupboard\, Bushwick (East)
+DESCRIPTION:Bring whatever you're reading to the Tiny Cupboard\, read a bit
+ 
+\, then talk books with strangers. Tickets & info: https://www.eventbrite.c
+ 
+om/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-t
+ 
+ickets-1996345146072
+URL:https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then
+ 
+-meet-some-people-byo-book-tickets-1996345146072
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-26@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Black Tie Book Swap
+LOCATION:Night Club 101\, East Village
+DESCRIPTION:Dress up\, swap books\, meet readers — a black-tie book excha
+ 
+nge at Night Club 101. 21+. Tickets & info: https://www.ticketweb.com/event
+ 
+/black-tie-book-swap-night-club-101-tickets/15068693
+URL:https://www.ticketweb.com/event/black-tie-book-swap-night-club-101-tick
+ 
+ets/15068693
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-27@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T173000
+DTEND;TZID=America/New_York:20261211T193000
+SUMMARY:Celebrando el Solsticio Community Event
+LOCATION:Vanderbilt Playground\, Prospect Park
+DESCRIPTION:A free lantern walk and hot chocolate gathering in Prospect Par
+ 
+k to welcome the winter solstice season. Tickets & info: https://www.onewor
+ 
+ldproject.org/upcoming/2026/12/11/celebrando-el-solsticio-community-event
+URL:https://www.oneworldproject.org/upcoming/2026/12/11/celebrando-el-solst
+ 
+icio-community-event
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-28@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T163000
+DTEND;TZID=America/New_York:20261211T183000
+SUMMARY:Dyker Heights Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Bus out to Dyker Heights' famously excessive holiday lights\, c
+ 
+ocoa in hand. Tickets & info: https://www.eventbrite.com/e/nyc-dyker-height
+ 
+s-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507145212
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507145212
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261211-29@concierge
+DTSTAMP:20261211T130217Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Church Street Boxing: Snow Blows
+LOCATION:Church Street Boxing Gym\, Tribeca-Civic Center
+DESCRIPTION:Amateur fight card at the historic Church Street Boxing Gym —
+ 
+ raw\, loud\, close-up. Tickets & info: https://www.eventbrite.com/e/church
+ 
+-street-boxing-presents-snow-blows-tickets-2004787116232
+URL:https://www.eventbrite.com/e/church-street-boxing-presents-snow-blows-t
+ 
+ickets-2004787116232
+END:VEVENT
+END:VCALENDAR
