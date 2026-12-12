@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Saturday, December 12</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Saturday, December 12</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-12.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="LCD Soundsystem (21+ Event)">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AA7vfy">LCD Soundsystem (21+ Event)</a></h3>
+<div class="meta">8:00 PM · Knockdown Center, Maspeth · $418.57</div>
+<p>James Murphy&#x27;s dance-punk institution at Knockdown Center — resale only now, and priced like it.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AA7vfy">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Chris Botti">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237554">Chris Botti</a></h3>
+<div class="meta">7:00 PM · Blue Note Jazz Club, Greenwich Village · $142.99</div>
+<p>Trumpet-led holiday smooth jazz in Blue Note&#x27;s basement room; pricey, polished, very December.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237554">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Matisyahu - Festival of Lights">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-12-2026/event/00006523D602DF12">Matisyahu - Festival of Lights</a></h3>
+<div class="meta">8:00 PM · Brooklyn Bowl, Williamsburg · $59.03</div>
+<p>Hanukkah-season reggae and beatboxing at Brooklyn Bowl, bowling lanes and all.</p>
+<a class="tickets" href="https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-12-2026/event/00006523D602DF12">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Realm of Sound">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/wonjrh6y">Realm of Sound</a></h3>
+<div class="meta">3:00 PM · Reforesters Laboratory, Williamsburg · 30</div>
+<p>Spatial sub-bass listening room plus a chef-made cafe menu in Williamsburg.</p>
+<a class="tickets" href="https://luma.com/wonjrh6y">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-4" data-name="Emily Wilson &amp; Friends">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/emily-wilson-friends-brooklyn-new-york-12-12-2026/event/300065591374DA44">Emily Wilson &amp; Friends</a></h3>
+<div class="meta">7:30 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $32.05</div>
+<p>Emily Wilson headlines the Bell House with friends and a live band; expect a little Christmas chaos.</p>
+<a class="tickets" href="https://www.ticketmaster.com/emily-wilson-friends-brooklyn-new-york-12-12-2026/event/300065591374DA44">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Judah Friedlander, Marina Franklin, Nathan Macintosh, Tom Cassidy">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/judah-friedlander-marina-franklin-nathan-macintosh-tom-cassidy">Judah Friedlander, Marina Franklin, Nathan Macintosh, Tom Cassidy</a></h3>
+<div class="meta">7:00 PM · New York Comedy Club · $45</div>
+<p>30 Rock&#x27;s Judah Friedlander tops a strong Midtown showcase with Marina Franklin.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/judah-friedlander-marina-franklin-nathan-macintosh-tom-cassidy">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Casey Balsham, Tom Papa, Melissa Rauch &amp; more">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.comedycellar.com/reservations-newyork/?showid=1797108300">Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Casey Balsham, Tom Papa, Melissa Rauch &amp; more</a></h3>
+<div class="meta">8:45 PM · Comedy Cellar (MacDougal Street), Greenwich Village</div>
+<p>Tom Papa and Melissa Rauch on the Cellar&#x27;s prime 8:45 lineup — reserve, don&#x27;t walk in hopeful.</p>
+<a class="tickets" href="https://www.comedycellar.com/reservations-newyork/?showid=1797108300">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-7" data-name="Much Ado About Nothing">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-12-2026/event/Z1r9uZruZqGZ17Jbq7">Much Ado About Nothing</a></h3>
+<div class="meta">2:00 PM · Winter Garden Theatre, Midtown-Times Square · $318.55</div>
+<p>A new Shakespeare staging in first preview, pink dress code encouraged — be an early witness.</p>
+<a class="tickets" href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-12-2026/event/Z1r9uZruZqGZ17Jbq7">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/12/a-christmas-carol-at-the-merchants-house1">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">6:00 PM · Merchant&#x27;s House Museum, Greenwich Village · 50</div>
+<p>Dickens performed A Christmas Carol in New York in 1867; hear it again in a preserved 19th-century house.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/12/a-christmas-carol-at-the-merchants-house1">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-9" data-name="Suspiria [4K DCP]">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999004419-suspiria-4k-dcp/">Suspiria [4K DCP]</a></h3>
+<div class="meta">8:35 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Argento&#x27;s candy-colored giallo nightmare in 4K at Metrograph — Goblin score loud, as intended.</p>
+<a class="tickets" href="https://metrograph.com/film/9999004419-suspiria-4k-dcp/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Chronicle of Anna Magdalena Bach">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999003336-chronicle-of-anna-magdalena-bach/">Chronicle of Anna Magdalena Bach</a></h3>
+<div class="meta">2:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Straub-Huillet&#x27;s austere, rarely screened portrait of Bach&#x27;s household, for the cinephiles.</p>
+<a class="tickets" href="https://metrograph.com/film/9999003336-chronicle-of-anna-magdalena-bach/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="The Holy Mountain">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/the-holy-mountain/">The Holy Mountain</a></h3>
+<div class="meta">11:05 PM · IFC Center, Greenwich Village</div>
+<p>Jodorowsky&#x27;s psychedelic cult epic in IFC&#x27;s late-night slot. You will not be bored.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/the-holy-mountain/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="The Stranger">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999005133-the-stranger/">The Stranger</a></h3>
+<div class="meta">3:50 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Satyajit Ray&#x27;s final feature on 35mm at Metrograph — a rare big-screen chance.</p>
+<a class="tickets" href="https://metrograph.com/film/9999005133-the-stranger/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-13" data-name="An Evening With Fran Lebowitz">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/an-evening-with-fran-lebowitz-new-york-new-york-12-12-2026/event/03006481D4D51AC5">An Evening With Fran Lebowitz</a></h3>
+<div class="meta">7:00 PM · Town Hall, Midtown-Times Square · 78</div>
+<p>Fran Lebowitz, live and withering, at Town Hall — New York talking about itself.</p>
+<a class="tickets" href="https://www.ticketmaster.com/an-evening-with-fran-lebowitz-new-york-new-york-12-12-2026/event/03006481D4D51AC5">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="American Hagwon: A Conversation with Min Jin Lee">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/american-hagwon-a-conversation-with-min-queens-new-york-12-12-2026/event/1D0064DAE5DAD6F2">American Hagwon: A Conversation with Min Jin Lee</a></h3>
+<div class="meta">7:00 PM · Colden Auditorium at Kupferberg Center for the Arts, Queensboro Hill · $21.75</div>
+<p>Min Jin Lee discusses her new novel American Hagwon out in Queens.</p>
+<a class="tickets" href="https://www.ticketmaster.com/american-hagwon-a-conversation-with-min-queens-new-york-12-12-2026/event/1D0064DAE5DAD6F2">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="CFGNY, Kim Gordon, and Bill Nace: Book Launch and Signing">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/cfgny-kim-gordon-and-bill-nace-book-launch-and-signing-tickets-2004038651554">CFGNY, Kim Gordon, and Bill Nace: Book Launch and Signing</a></h3>
+<div class="meta">4:00 PM · Amant, East Williamsburg · Free</div>
+<p>Kim Gordon and Bill Nace launch their CFGNY book at Amant in East Williamsburg. Free.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/cfgny-kim-gordon-and-bill-nace-book-launch-and-signing-tickets-2004038651554">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="2026 Showcase Exhibition Opening: Kazim Ali, Rae Armantrout, Yongyu Chen, and Jorie Graham">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/2026-showcase-exhibition-opening-kazim-ali-rae-dec-12">2026 Showcase Exhibition Opening: Kazim Ali, Rae Armantrout, Yongyu Chen, and Jorie Graham</a></h3>
+<div class="meta">6:00 PM · Elizabeth Kray Hall, Poets House, Financial District-Battery Park City · $10</div>
+<p>Poets House opens its 2026 Showcase with readings from Armantrout, Graham, Ali and Chen.</p>
+<a class="tickets" href="https://bookevents.nyc/events/2026-showcase-exhibition-opening-kazim-ali-rae-dec-12">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-17" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/12/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor · 18</div>
+<p>Giant illuminated lanterns after dark at Snug Harbor on Staten Island — a ferry ride to another world.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/12/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="FLUX VILLAGE - Allied Benefit Fundraiser at Cloudsmith Townhouse">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/flux-village-allied-benefit-fundraiser-at-cloudsmith-townhouse-tickets-2005424186727">FLUX VILLAGE - Allied Benefit Fundraiser at Cloudsmith Townhouse</a></h3>
+<div class="meta">12:00 PM · Greenwich Street Townhoue, SoHo-Little Italy-Hudson Square · $23.18</div>
+<p>Fluxus art and books for sale inside Geoffrey Hendricks&#x27; landmarked Greenwich Street townhouse.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/flux-village-allied-benefit-fundraiser-at-cloudsmith-townhouse-tickets-2005424186727">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-19" data-name="One Bowl, Three Hands: An Intimate Matcha Gathering">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/one-bowl-three-hands-an-intimate-matcha-gathering-tickets-2005784914674">One Bowl, Three Hands: An Intimate Matcha Gathering</a></h3>
+<div class="meta">11:00 AM · Audo House, Tribeca-Civic Center · 50</div>
+<p>Matcha, modern kaiseki and handmade teaware in a small Tribeca gathering.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/one-bowl-three-hands-an-intimate-matcha-gathering-tickets-2005784914674">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Wine in Season">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/t3fdfxmq">Wine in Season</a></h3>
+<div class="meta">2:00 PM · Plus de Vin, East Williamsburg · $45</div>
+<p>A guided seasonal wine tasting at Plus de Vin — $45, two hours, good Saturday pacing.</p>
+<a class="tickets" href="https://luma.com/t3fdfxmq">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="Cheese &amp; Wine Pairing: Holiday Crowd Pleasers">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/cheese-wine-pairing-holiday-crowd-pleasers-tickets-2002228438157">Cheese &amp; Wine Pairing: Holiday Crowd Pleasers</a></h3>
+<div class="meta">5:30 PM · Murray&#x27;s Cheese Shop, West Village · $103.3</div>
+<p>Murray&#x27;s teaches the pairings that make a holiday cheese board sing.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/cheese-wine-pairing-holiday-crowd-pleasers-tickets-2002228438157">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-22" data-name="Burrata Making">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/burrata-making-tickets-2002227143284">Burrata Making</a></h3>
+<div class="meta">2:00 PM · Murray&#x27;s Cheese Shop, West Village · $98.04</div>
+<p>Stretch your own burrata at Murray&#x27;s, then eat the evidence.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/burrata-making-tickets-2002227143284">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Watercolor Workshop: Greenhouse Colors">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/watercolor-workshop-greenhouse-colors-tickets-2005412876899">Watercolor Workshop: Greenhouse Colors</a></h3>
+<div class="meta">1:00 PM · Queens Botanical Garden, Flushing-Willets Point · $32.49</div>
+<p>Paint greenhouse colors at Queens Botanical Garden — a calm, green Saturday reset.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/watercolor-workshop-greenhouse-colors-tickets-2005412876899">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-24" data-name="LOWER EAST SIDE HOLIDAY MARKET">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/gjmk03bz">LOWER EAST SIDE HOLIDAY MARKET</a></h3>
+<div class="meta">12:00 PM · Essex Market, Lower East Side · Free</div>
+<p>Free holiday market inside Essex Market; shop local, snack constantly.</p>
+<a class="tickets" href="https://luma.com/gjmk03bz">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-25" data-name="Meet In The Arts">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/meet-in-the-arts-tickets-1999936567109">Meet In The Arts</a></h3>
+<div class="meta">5:30 PM · The Museum of Modern Art, Midtown-Times Square · Free</div>
+<p>A social meetup at MoMA for people who&#x27;d rather talk art than small talk (museum entry separate).</p>
+<a class="tickets" href="https://www.eventbrite.com/e/meet-in-the-arts-tickets-1999936567109">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-26" data-name="Morris-Jumel Mansion by Candlelight">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/morris-jumel-mansion-by-candlelight-tickets-2004827337535">Morris-Jumel Mansion by Candlelight</a></h3>
+<div class="meta">3:00 PM · Morris-Jumel Mansion, Washington Heights (South) · $17.85</div>
+<p>Manhattan&#x27;s oldest surviving mansion, self-guided by candlelight in Washington Heights.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/morris-jumel-mansion-by-candlelight-tickets-2004827337535">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-27" data-name="Birding: Winter Waterfowl">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/12/birding-winter-waterfowl">Birding: Winter Waterfowl</a></h3>
+<div class="meta">10:00 AM · Entrance - East 88th Street and Seaview Avenue (in Canarsie Park), Canarsie Park &amp; Pier · Free</div>
+<p>Winter ducks and waterfowl with NYC Parks birders in Canarsie Park. Free, bring binoculars.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/12/birding-winter-waterfowl">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-28" data-name="THE BACKGAMMON SOCIAL">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/roayf8xj">THE BACKGAMMON SOCIAL</a></h3>
+<div class="meta">4:00 PM · Bedford-Stuyvesant, Bedford-Stuyvesant (West) · Free</div>
+<p>Boards out in Bed-Stuy — free backgammon social, RSVP required.</p>
+<a class="tickets" href="https://luma.com/roayf8xj">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-12";
+const NAMES = ["LCD Soundsystem (21+ Event)", "Chris Botti", "Matisyahu - Festival of Lights", "Realm of Sound", "Emily Wilson & Friends", "Judah Friedlander, Marina Franklin, Nathan Macintosh, Tom Cassidy", "Stand-up at Comedy Cellar (MacDougal Street): Jon Laster, Casey Balsham, Tom Papa, Melissa Rauch & more", "Much Ado About Nothing", "A Christmas Carol at the Merchant's House", "Suspiria [4K DCP]", "Chronicle of Anna Magdalena Bach", "The Holy Mountain", "The Stranger", "An Evening With Fran Lebowitz", "American Hagwon: A Conversation with Min Jin Lee", "CFGNY, Kim Gordon, and Bill Nace: Book Launch and Signing", "2026 Showcase Exhibition Opening: Kazim Ali, Rae Armantrout, Yongyu Chen, and Jorie Graham", "Winter Lantern Festival", "FLUX VILLAGE - Allied Benefit Fundraiser at Cloudsmith Townhouse", "One Bowl, Three Hands: An Intimate Matcha Gathering", "Wine in Season", "Cheese & Wine Pairing: Holiday Crowd Pleasers", "Burrata Making", "Watercolor Workshop: Greenhouse Colors", "LOWER EAST SIDE HOLIDAY MARKET", "Meet In The Arts", "Morris-Jumel Mansion by Candlelight", "Birding: Winter Waterfowl", "THE BACKGAMMON SOCIAL"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
