@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Sunday, December 13</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Sunday, December 13</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-13.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-0" data-name="John Oliver &amp; Seth Meyers">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/john-oliver-seth-meyers-new-york-new-york-12-13-2026/event/3B006490928C2D6C">John Oliver &amp; Seth Meyers</a></h3>
+<div class="meta">7:30 PM · Beacon Theatre, Upper West Side (Central)</div>
+<p>Two late-night heavyweights sharing one Beacon stage — the easiest yes of the day.</p>
+<a class="tickets" href="https://www.ticketmaster.com/john-oliver-seth-meyers-new-york-new-york-12-13-2026/event/3B006490928C2D6C">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Billy Crystal">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-13-2026/event/Z1r9uZruZqGZ1AvZa_w">Billy Crystal</a></h3>
+<div class="meta">3:00 PM · Imperial Theatre - NY, Hell&#x27;s Kitchen</div>
+<p>Crystal&#x27;s solo Broadway show 860, a limited run built on a lifetime of stories.</p>
+<a class="tickets" href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-13-2026/event/Z1r9uZruZqGZ1AvZa_w">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Comedians Interview Experts: Talking with Dolphins with Brian Furey and Diana Reiss">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/comedians-interview-experts-talking-with-dolphins-with-brian-furey-and-diana-reiss-tickets-2003010405041">Comedians Interview Experts: Talking with Dolphins with Brian Furey and Diana Reiss</a></h3>
+<div class="meta">7:30 PM · Caveat, Lower East Side · $24.41</div>
+<p>A comedian interrogates a dolphin-cognition scientist about talking to dolphins. Yes, really.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/comedians-interview-experts-talking-with-dolphins-with-brian-furey-and-diana-reiss-tickets-2003010405041">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="FREE Tickets Comedy Club! Top NYC Comics!">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.meetup.com/free-tickets-meetup-comedy-club-show/events/kxwwxtyjcqbrb/">FREE Tickets Comedy Club! Top NYC Comics!</a></h3>
+<div class="meta">7:00 PM · Greenwich Village Comedy Club, Greenwich Village</div>
+<p>Free-ticket Meetup night at Greenwich Village Comedy Club — no cover, two-drink minimum.</p>
+<a class="tickets" href="https://www.meetup.com/free-tickets-meetup-comedy-club-show/events/kxwwxtyjcqbrb/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-28" data-name="CrazyLaugh | Lil Dumplings Comedy Show">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/surprise-headlinercrazylaugh-lil-dumplings-comedy-show-tickets-2005575196401">CrazyLaugh | Lil Dumplings Comedy Show</a></h3>
+<div class="meta">5:30 PM · Broadway Comedy Club, Hell&#x27;s Kitchen · 28</div>
+<p>Dumplings, drinks and a surprise headliner at Broadway Comedy Club.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/surprise-headlinercrazylaugh-lil-dumplings-comedy-show-tickets-2005575196401">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-3" data-name="Bria Skonberg: Jingle Bell Swing!">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdland-theater-tickets/14317524">Bria Skonberg: Jingle Bell Swing!</a></h3>
+<div class="meta">7:00 PM · Birdland Theater, Hell&#x27;s Kitchen · $35.46</div>
+<p>Hot-jazz trumpet and vocals doing Mariah, Sia and the holiday canon at Birdland.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdland-theater-tickets/14317524">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Pink Martini All-Stars present A Season of Stars">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/pink-martini-allstars-present-a-season-brooklyn-new-york-12-13-2026/event/000064D2D26E1C3C">Pink Martini All-Stars present A Season of Stars</a></h3>
+<div class="meta">7:00 PM · Brooklyn Paramount, Fort Greene</div>
+<p>Pink Martini&#x27;s All-Stars holiday show in the gorgeously restored Brooklyn Paramount.</p>
+<a class="tickets" href="https://www.ticketmaster.com/pink-martini-allstars-present-a-season-brooklyn-new-york-12-13-2026/event/000064D2D26E1C3C">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Classical Interludes: Fay Victor&#x27;s Black Poems">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.bklynlibrary.org/calendar/classical-interludes-fay-central-library-dweck-20261213-0400pm">Classical Interludes: Fay Victor&#x27;s Black Poems</a></h3>
+<div class="meta">4:00 PM · Brooklyn Public Library</div>
+<p>Fay Victor&#x27;s quintet sets Giovanni, Shange and Hughes to music at the Brooklyn Public Library.</p>
+<a class="tickets" href="https://www.bklynlibrary.org/calendar/classical-interludes-fay-central-library-dweck-20261213-0400pm">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Matisyahu - Festival of Lights">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-13-2026/event/00006523D5F8DEF6">Matisyahu - Festival of Lights</a></h3>
+<div class="meta">8:00 PM · Brooklyn Bowl, Williamsburg</div>
+<p>Matisyahu&#x27;s Festival of Lights Hanukkah show at Brooklyn Bowl.</p>
+<a class="tickets" href="https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-13-2026/event/00006523D5F8DEF6">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-7" data-name="Sundays on Fire: Secret Hong Kong 35mm Feature">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/prospectpark/movies/sunday-on-fire-december-2026/">Sundays on Fire: Secret Hong Kong 35mm Feature</a></h3>
+<div class="meta">12:00 PM · Nitehawk Cinema Prospect Park, Prospect Park · 18</div>
+<p>A secret late-90s Hong Kong caper on 35mm — Nitehawk won&#x27;t tell you the title, trust the series.</p>
+<a class="tickets" href="https://nitehawkcinema.com/prospectpark/movies/sunday-on-fire-december-2026/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Scarface [35mm]">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000203-scarface-35mm/">Scarface [35mm]</a></h3>
+<div class="meta">6:30 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>De Palma&#x27;s maximalist gangster epic on 35mm at Metrograph. Say hello.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000203-scarface-35mm/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="L&#x27;Innocente">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/linnocente">L&#x27;Innocente</a></h3>
+<div class="meta">7:00 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Visconti&#x27;s final film in a new 4K restoration for its 50th anniversary.</p>
+<a class="tickets" href="https://filmforum.org/film/linnocente">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-10" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxA">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">2:00 PM · New York City Center, Hell&#x27;s Kitchen</div>
+<p>Alvin Ailey&#x27;s company in its City Center season — Revelations-era electricity, live.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxA">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-13-2026/event/Z1r9uZruZqGZ1AvZo-P">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">3:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side-Lincoln Square</div>
+<p>August Wilson&#x27;s Seven Guitars at Lincoln Center&#x27;s intimate Newhouse.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-13-2026/event/Z1r9uZruZqGZ1AvZo-P">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-12" data-name="Brooklyn Cookie Takedown">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/brooklyn-cookie-takedown-tickets-2004265577295">Brooklyn Cookie Takedown</a></h3>
+<div class="meta">1:00 PM · Royal Palms Shuffleboard Club, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $33.85</div>
+<p>All-you-can-eat holiday cookies from NYC home cooks, and you vote on the champion.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/brooklyn-cookie-takedown-tickets-2004265577295">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Shochu: Sip &amp; Learn with Honkaku Spirits">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/shochu-sip-learn-with-honkaku-spirits-tickets-2006341941757">Shochu: Sip &amp; Learn with Honkaku Spirits</a></h3>
+<div class="meta">5:00 PM · Rule of Thirds, Greenpoint · $17.85</div>
+<p>A guided tour of Japan&#x27;s other national spirit at Greenpoint&#x27;s Rule of Thirds, snacks included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/shochu-sip-learn-with-honkaku-spirits-tickets-2006341941757">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-14" data-name="Sausage Making in Williamsburg">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/sausage-making-in-williamsburg-tickets-2005934391764">Sausage Making in Williamsburg</a></h3>
+<div class="meta">3:00 PM · The Meat Hook, East Williamsburg · $103.22</div>
+<p>Grind, emulsify, stuff and link your own sausages at The Meat Hook — beer and charcuterie along the way.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/sausage-making-in-williamsburg-tickets-2005934391764">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/make-along-make-a-pinhole-polaroid-camera-from-a-beer-or-soda-can-tickets-2004867969065">Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!</a></h3>
+<div class="meta">3:00 PM · NYCResistor, Downtown Brooklyn-DUMBO-Boerum Hill · $28.52</div>
+<p>Build a working pinhole Polaroid camera out of a beer can at NYC Resistor.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/make-along-make-a-pinhole-polaroid-camera-from-a-beer-or-soda-can-tickets-2004867969065">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="mini gingerbread houses">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/xfh8kdkl">mini gingerbread houses</a></h3>
+<div class="meta">12:00 PM · haricot vert&#x27;s dreamworld, Williamsburg · 28</div>
+<p>Decorate a mini wooden gingerbread house that actually lasts, at a Williamsburg craft studio.</p>
+<a class="tickets" href="https://luma.com/xfh8kdkl">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="build a mini DIY eurorack modular synthesizer system">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/5knfe5kb">build a mini DIY eurorack modular synthesizer system</a></h3>
+<div class="meta">12:00 PM · East Williamsburg, East Williamsburg · 30</div>
+<p>Solder your own mini modular synth system from scratch — no experience needed, instrument goes home with you.</p>
+<a class="tickets" href="https://luma.com/5knfe5kb">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-18" data-name="Astronomy: Geminids Meteor Shower">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/13/astronomy-geminids-meteor-shower1">Astronomy: Geminids Meteor Shower</a></h3>
+<div class="meta">6:00 PM · Pelham Bay Nature Center (in Pelham Bay Park), Pelham Bay Park</div>
+<p>Ranger-led telescopes for the Geminids peak — up to 120 meteors an hour if skies cooperate.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/13/astronomy-geminids-meteor-shower1">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Person Place Thing">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/person-place-thing-tickets-2005104580777">Person Place Thing</a></h3>
+<div class="meta">5:00 PM · Caveat, Lower East Side · $18.76</div>
+<p>Randy Cohen&#x27;s interview show live at Caveat, with guest Dan Toomey.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/person-place-thing-tickets-2005104580777">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-20" data-name="&quot;Navidad&quot; by Calpulli Mexican Dance Company">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/navidad-by-calpulli-mexican-dance-company-tickets-1998444150250">&quot;Navidad&quot; by Calpulli Mexican Dance Company</a></h3>
+<div class="meta">3:00 PM · El Museo del Barrio, East Harlem (South) · $33.85</div>
+<p>Calpulli&#x27;s Mexican dance holiday show at El Museo — mariachi meets Tchaikovsky.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/navidad-by-calpulli-mexican-dance-company-tickets-1998444150250">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/13/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor · 18</div>
+<p>Glowing handcrafted lanterns and acrobatics across Snug Harbor&#x27;s grounds.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/13/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-22" data-name="Grave Beginnings: Green-Wood By Trolley">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.green-wood.com/event/grave-beginnings-green-wood-by-trolley-3/">Grave Beginnings: Green-Wood By Trolley</a></h3>
+<div class="meta">11:00 AM · Green-Wood Cemetery, Green-Wood Cemetery</div>
+<p>A free trolley ride through Green-Wood past its most colorful permanent residents.</p>
+<a class="tickets" href="https://www.green-wood.com/event/grave-beginnings-green-wood-by-trolley-3/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-23" data-name="This Week&#x27;s Issue: Read The New Yorker, The Economist &amp; More Together">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/ale73er0">This Week&#x27;s Issue: Read The New Yorker, The Economist &amp; More Together</a></h3>
+<div class="meta">1:00 PM · The Center for Fiction Café &amp; Bar, Fort Greene</div>
+<p>Bring that magazine you keep meaning to read; read quietly together, then talk about it. Coffee first.</p>
+<a class="tickets" href="https://luma.com/ale73er0">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Pie Swap at The Queensboro">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/pie-swap-at-the-queensboro-tickets-2005596138038">Pie Swap at The Queensboro</a></h3>
+<div class="meta">1:30 PM · The Queensboro, Jackson Heights · $12.51</div>
+<p>Bring one whole pie, leave with a slice of everyone else&#x27;s. Queens dessert people, assemble.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/pie-swap-at-the-queensboro-tickets-2005596138038">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-25" data-name="Outdoor Skills: Winter Wilderness Survival">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/13/outdoor-skills-winter-wilderness-survival">Outdoor Skills: Winter Wilderness Survival</a></h3>
+<div class="meta">1:00 PM · Driggs Avenue and Lorimer Street (in McCarren Park), Williamsburg</div>
+<p>Urban Park Rangers teach winter wilderness survival in McCarren Park — free, no registration.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/13/outdoor-skills-winter-wilderness-survival">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-26" data-name="New York Rangers vs. Columbus Blue Jackets">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-rangers-vs-columbus-blue-new-york-new-york-12-13-2026/event/3B0064F1B1E0446A">New York Rangers vs. Columbus Blue Jackets</a></h3>
+<div class="meta">6:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>Rangers at the Garden on a Sunday evening against Columbus.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-rangers-vs-columbus-blue-new-york-new-york-12-13-2026/event/3B0064F1B1E0446A">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-13";
+const NAMES = ["John Oliver & Seth Meyers", "Billy Crystal", "Comedians Interview Experts: Talking with Dolphins with Brian Furey and Diana Reiss", "Bria Skonberg: Jingle Bell Swing!", "Pink Martini All-Stars present A Season of Stars", "Classical Interludes: Fay Victor's Black Poems", "Matisyahu - Festival of Lights", "Sundays on Fire: Secret Hong Kong 35mm Feature", "Scarface [35mm]", "L'Innocente", "Alvin Ailey Dance Theater", "August Wilson's Seven Guitars", "Brooklyn Cookie Takedown", "Shochu: Sip & Learn with Honkaku Spirits", "Sausage Making in Williamsburg", "Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!", "mini gingerbread houses", "build a mini DIY eurorack modular synthesizer system", "Astronomy: Geminids Meteor Shower", "Person Place Thing", "\"Navidad\" by Calpulli Mexican Dance Company", "Winter Lantern Festival", "Grave Beginnings: Green-Wood By Trolley", "This Week's Issue: Read The New Yorker, The Economist & More Together", "Pie Swap at The Queensboro", "Outdoor Skills: Winter Wilderness Survival", "New York Rangers vs. Columbus Blue Jackets", "FREE Tickets Comedy Club! Top NYC Comics!", "CrazyLaugh | Lil Dumplings Comedy Show"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261213-0@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T193000
+DTEND;TZID=America/New_York:20261213T213000
+SUMMARY:John Oliver & Seth Meyers
+LOCATION:Beacon Theatre\, Upper West Side (Central)
+DESCRIPTION:Two late-night heavyweights sharing one Beacon stage — the ea
+ 
+siest yes of the day. Tickets & info: https://www.ticketmaster.com/john-oli
+ 
+ver-seth-meyers-new-york-new-york-12-13-2026/event/3B006490928C2D6C
+URL:https://www.ticketmaster.com/john-oliver-seth-meyers-new-york-new-york-
+ 
+12-13-2026/event/3B006490928C2D6C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-1@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:Billy Crystal
+LOCATION:Imperial Theatre - NY\, Hell's Kitchen
+DESCRIPTION:Crystal's solo Broadway show 860\, a limited run built on a lif
+ 
+etime of stories. Tickets & info: https://www.ticketmaster.com/billy-crysta
+ 
+l-860-new-york-new-york-12-13-2026/event/Z1r9uZruZqGZ1AvZa_w
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-13-
+ 
+2026/event/Z1r9uZruZqGZ1AvZa_w
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-2@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T193000
+DTEND;TZID=America/New_York:20261213T213000
+SUMMARY:Comedians Interview Experts: Talking with Dolphins with Brian Furey
+ 
+ and Diana Reiss
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:A comedian interrogates a dolphin-cognition scientist about tal
+ 
+king to dolphins. Yes\, really. Tickets & info: https://www.eventbrite.com/
+ 
+e/comedians-interview-experts-talking-with-dolphins-with-brian-furey-and-di
+ 
+ana-reiss-tickets-2003010405041
+URL:https://www.eventbrite.com/e/comedians-interview-experts-talking-with-d
+ 
+olphins-with-brian-furey-and-diana-reiss-tickets-2003010405041
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-3@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T190000
+DTEND;TZID=America/New_York:20261213T210000
+SUMMARY:Bria Skonberg: Jingle Bell Swing!
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:Hot-jazz trumpet and vocals doing Mariah\, Sia and the holiday 
+ 
+canon at Birdland. Tickets & info: https://www.ticketweb.com/event/bria-sko
+ 
+nberg-jingle-bell-swing-birdland-theater-tickets/14317524
+URL:https://www.ticketweb.com/event/bria-skonberg-jingle-bell-swing-birdlan
+ 
+d-theater-tickets/14317524
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-4@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T190000
+DTEND;TZID=America/New_York:20261213T210000
+SUMMARY:Pink Martini All-Stars present A Season of Stars
+LOCATION:Brooklyn Paramount\, Fort Greene
+DESCRIPTION:Pink Martini's All-Stars holiday show in the gorgeously restore
+ 
+d Brooklyn Paramount. Tickets & info: https://www.ticketmaster.com/pink-mar
+ 
+tini-allstars-present-a-season-brooklyn-new-york-12-13-2026/event/000064D2D
+ 
+26E1C3C
+URL:https://www.ticketmaster.com/pink-martini-allstars-present-a-season-bro
+ 
+oklyn-new-york-12-13-2026/event/000064D2D26E1C3C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-5@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T160000
+DTEND;TZID=America/New_York:20261213T180000
+SUMMARY:Classical Interludes: Fay Victor's Black Poems
+LOCATION:Brooklyn Public Library
+DESCRIPTION:Fay Victor's quintet sets Giovanni\, Shange and Hughes to music
+ 
+ at the Brooklyn Public Library. Tickets & info: https://www.bklynlibrary.o
+ 
+rg/calendar/classical-interludes-fay-central-library-dweck-20261213-0400pm
+URL:https://www.bklynlibrary.org/calendar/classical-interludes-fay-central-
+ 
+library-dweck-20261213-0400pm
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-6@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T200000
+DTEND;TZID=America/New_York:20261213T220000
+SUMMARY:Matisyahu - Festival of Lights
+LOCATION:Brooklyn Bowl\, Williamsburg
+DESCRIPTION:Matisyahu's Festival of Lights Hanukkah show at Brooklyn Bowl. 
+ 
+Tickets & info: https://www.ticketmaster.com/matisyahu-festival-of-lights-b
+ 
+rooklyn-new-york-12-13-2026/event/00006523D5F8DEF6
+URL:https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-
+ 
+york-12-13-2026/event/00006523D5F8DEF6
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-7@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T120000
+DTEND;TZID=America/New_York:20261213T140000
+SUMMARY:Sundays on Fire: Secret Hong Kong 35mm Feature
+LOCATION:Nitehawk Cinema Prospect Park\, Prospect Park
+DESCRIPTION:A secret late-90s Hong Kong caper on 35mm — Nitehawk won't te
+ 
+ll you the title\, trust the series. Tickets & info: https://nitehawkcinema
+ 
+.com/prospectpark/movies/sunday-on-fire-december-2026/
+URL:https://nitehawkcinema.com/prospectpark/movies/sunday-on-fire-december-
+ 
+2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-8@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T183000
+DTEND;TZID=America/New_York:20261213T203000
+SUMMARY:Scarface [35mm]
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:De Palma's maximalist gangster epic on 35mm at Metrograph. Say 
+ 
+hello. Tickets & info: https://metrograph.com/film/9999000203-scarface-35mm
+ 
+/
+URL:https://metrograph.com/film/9999000203-scarface-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-9@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T190000
+DTEND;TZID=America/New_York:20261213T210000
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Visconti's final film in a new 4K restoration for its 50th anni
+ 
+versary. Tickets & info: https://filmforum.org/film/linnocente
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-10@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T140000
+DTEND;TZID=America/New_York:20261213T160000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Alvin Ailey's company in its City Center season — Revelations
+ 
+-era electricity\, live. Tickets & info: https://www.ticketmaster.com/event
+ 
+/Z7r9jZ1AAvxxA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxxA
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-11@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side-Linco
+ 
+ln Square
+DESCRIPTION:August Wilson's Seven Guitars at Lincoln Center's intimate Newh
+ 
+ouse. Tickets & info: https://www.ticketmaster.com/august-wilsons-seven-gui
+ 
+tars-new-york-new-york-12-13-2026/event/Z1r9uZruZqGZ1AvZo-P
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-13-2026/event/Z1r9uZruZqGZ1AvZo-P
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-12@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T150000
+SUMMARY:Brooklyn Cookie Takedown
+LOCATION:Royal Palms Shuffleboard Club\, Carroll Gardens-Cobble Hill-Gowanu
+ 
+s-Red Hook
+DESCRIPTION:All-you-can-eat holiday cookies from NYC home cooks\, and you v
+ 
+ote on the champion. Tickets & info: https://www.eventbrite.com/e/brooklyn-
+ 
+cookie-takedown-tickets-2004265577295
+URL:https://www.eventbrite.com/e/brooklyn-cookie-takedown-tickets-200426557
+ 
+7295
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-13@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T170000
+DTEND;TZID=America/New_York:20261213T190000
+SUMMARY:Shochu: Sip & Learn with Honkaku Spirits
+LOCATION:Rule of Thirds\, Greenpoint
+DESCRIPTION:A guided tour of Japan's other national spirit at Greenpoint's 
+ 
+Rule of Thirds\, snacks included. Tickets & info: https://www.eventbrite.co
+ 
+m/e/shochu-sip-learn-with-honkaku-spirits-tickets-2006341941757
+URL:https://www.eventbrite.com/e/shochu-sip-learn-with-honkaku-spirits-tick
+ 
+ets-2006341941757
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-14@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:Sausage Making in Williamsburg
+LOCATION:The Meat Hook\, East Williamsburg
+DESCRIPTION:Grind\, emulsify\, stuff and link your own sausages at The Meat
+ 
+ Hook — beer and charcuterie along the way. Tickets & info: https://www.e
+ 
+ventbrite.com/e/sausage-making-in-williamsburg-tickets-2005934391764
+URL:https://www.eventbrite.com/e/sausage-making-in-williamsburg-tickets-200
+ 
+5934391764
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-15@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!
+LOCATION:NYCResistor\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:Build a working pinhole Polaroid camera out of a beer can at NY
+ 
+C Resistor. Tickets & info: https://www.eventbrite.com/e/make-along-make-a-
+ 
+pinhole-polaroid-camera-from-a-beer-or-soda-can-tickets-2004867969065
+URL:https://www.eventbrite.com/e/make-along-make-a-pinhole-polaroid-camera-
+ 
+from-a-beer-or-soda-can-tickets-2004867969065
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-16@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T120000
+DTEND;TZID=America/New_York:20261213T140000
+SUMMARY:mini gingerbread houses
+LOCATION:haricot vert's dreamworld\, Williamsburg
+DESCRIPTION:Decorate a mini wooden gingerbread house that actually lasts\, 
+ 
+at a Williamsburg craft studio. Tickets & info: https://luma.com/xfh8kdkl
+URL:https://luma.com/xfh8kdkl
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-17@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T120000
+DTEND;TZID=America/New_York:20261213T140000
+SUMMARY:build a mini DIY eurorack modular synthesizer system
+LOCATION:East Williamsburg\, East Williamsburg
+DESCRIPTION:Solder your own mini modular synth system from scratch — no e
+ 
+xperience needed\, instrument goes home with you. Tickets & info: https://l
+ 
+uma.com/5knfe5kb
+URL:https://luma.com/5knfe5kb
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-18@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T180000
+DTEND;TZID=America/New_York:20261213T200000
+SUMMARY:Astronomy: Geminids Meteor Shower
+LOCATION:Pelham Bay Nature Center (in Pelham Bay Park)\, Pelham Bay Park
+DESCRIPTION:Ranger-led telescopes for the Geminids peak — up to 120 meteo
+ 
+rs an hour if skies cooperate. Tickets & info: http://www.nycgovparks.org/e
+ 
+vents/2026/12/13/astronomy-geminids-meteor-shower1
+URL:http://www.nycgovparks.org/events/2026/12/13/astronomy-geminids-meteor-
+ 
+shower1
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-19@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T170000
+DTEND;TZID=America/New_York:20261213T190000
+SUMMARY:Person Place Thing
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Randy Cohen's interview show live at Caveat\, with guest Dan To
+ 
+omey. Tickets & info: https://www.eventbrite.com/e/person-place-thing-ticke
+ 
+ts-2005104580777
+URL:https://www.eventbrite.com/e/person-place-thing-tickets-2005104580777
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-20@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:"Navidad" by Calpulli Mexican Dance Company
+LOCATION:El Museo del Barrio\, East Harlem (South)
+DESCRIPTION:Calpulli's Mexican dance holiday show at El Museo — mariachi 
+ 
+meets Tchaikovsky. Tickets & info: https://www.eventbrite.com/e/navidad-by-
+ 
+calpulli-mexican-dance-company-tickets-1998444150250
+URL:https://www.eventbrite.com/e/navidad-by-calpulli-mexican-dance-company-
+ 
+tickets-1998444150250
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-21@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T170000
+DTEND;TZID=America/New_York:20261213T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Glowing handcrafted lanterns and acrobatics across Snug Harbor'
+ 
+s grounds. Tickets & info: http://www.nycgovparks.org/events/2026/12/13/win
+ 
+ter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/13/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-22@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T110000
+DTEND;TZID=America/New_York:20261213T130000
+SUMMARY:Grave Beginnings: Green-Wood By Trolley
+LOCATION:Green-Wood Cemetery\, Green-Wood Cemetery
+DESCRIPTION:A free trolley ride through Green-Wood past its most colorful p
+ 
+ermanent residents. Tickets & info: https://www.green-wood.com/event/grave-
+ 
+beginnings-green-wood-by-trolley-3/
+URL:https://www.green-wood.com/event/grave-beginnings-green-wood-by-trolley
+ 
+-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-23@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T150000
+SUMMARY:This Week's Issue: Read The New Yorker\, The Economist & More Toget
+ 
+her
+LOCATION:The Center for Fiction Café & Bar\, Fort Greene
+DESCRIPTION:Bring that magazine you keep meaning to read\; read quietly tog
+ 
+ether\, then talk about it. Coffee first. Tickets & info: https://luma.com/
+ 
+ale73er0
+URL:https://luma.com/ale73er0
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-24@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T133000
+DTEND;TZID=America/New_York:20261213T153000
+SUMMARY:Pie Swap at The Queensboro
+LOCATION:The Queensboro\, Jackson Heights
+DESCRIPTION:Bring one whole pie\, leave with a slice of everyone else's. Qu
+ 
+eens dessert people\, assemble. Tickets & info: https://www.eventbrite.com/
+ 
+e/pie-swap-at-the-queensboro-tickets-2005596138038
+URL:https://www.eventbrite.com/e/pie-swap-at-the-queensboro-tickets-2005596
+ 
+138038
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-25@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T150000
+SUMMARY:Outdoor Skills: Winter Wilderness Survival
+LOCATION:Driggs Avenue and Lorimer Street (in McCarren Park)\, Williamsburg
+DESCRIPTION:Urban Park Rangers teach winter wilderness survival in McCarren
+ 
+ Park — free\, no registration. Tickets & info: http://www.nycgovparks.or
+ 
+g/events/2026/12/13/outdoor-skills-winter-wilderness-survival
+URL:http://www.nycgovparks.org/events/2026/12/13/outdoor-skills-winter-wild
+ 
+erness-survival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-26@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T180000
+DTEND;TZID=America/New_York:20261213T200000
+SUMMARY:New York Rangers vs. Columbus Blue Jackets
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Rangers at the Garden on a Sunday evening against Columbus. Tic
+ 
+kets & info: https://www.ticketmaster.com/new-york-rangers-vs-columbus-blue
+ 
+-new-york-new-york-12-13-2026/event/3B0064F1B1E0446A
+URL:https://www.ticketmaster.com/new-york-rangers-vs-columbus-blue-new-york
+ 
+-new-york-12-13-2026/event/3B0064F1B1E0446A
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-27@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T190000
+DTEND;TZID=America/New_York:20261213T210000
+SUMMARY:FREE Tickets Comedy Club! Top NYC Comics!
+LOCATION:Greenwich Village Comedy Club\, Greenwich Village
+DESCRIPTION:Free-ticket Meetup night at Greenwich Village Comedy Club — n
+ 
+o cover\, two-drink minimum. Tickets & info: https://www.meetup.com/free-ti
+ 
+ckets-meetup-comedy-club-show/events/kxwwxtyjcqbrb/
+URL:https://www.meetup.com/free-tickets-meetup-comedy-club-show/events/kxww
+ 
+xtyjcqbrb/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261213-28@concierge
+DTSTAMP:20261213T125954Z
+DTSTART;TZID=America/New_York:20261213T173000
+DTEND;TZID=America/New_York:20261213T193000
+SUMMARY:CrazyLaugh | Lil Dumplings Comedy Show
+LOCATION:Broadway Comedy Club\, Hell's Kitchen
+DESCRIPTION:Dumplings\, drinks and a surprise headliner at Broadway Comedy 
+ 
+Club. Tickets & info: https://www.eventbrite.com/e/surprise-headlinercrazyl
+ 
+augh-lil-dumplings-comedy-show-tickets-2005575196401
+URL:https://www.eventbrite.com/e/surprise-headlinercrazylaugh-lil-dumplings
+ 
+-comedy-show-tickets-2005575196401
+END:VEVENT
+END:VCALENDAR
