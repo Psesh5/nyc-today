@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Tuesday, December 15</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Tuesday, December 15</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-15.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-0" data-name="An Evening of Stand Up with Trevor Noah">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/an-evening-of-stand-up-with-new-york-new-york-12-15-2026/event/3B00654AFAA17375">An Evening of Stand Up with Trevor Noah</a></h3>
+<div class="meta">7:30 PM · Beacon Theatre, Upper West Side (Central)</div>
+<p>Trevor Noah on the Beacon stage — the headline stand-up set of the night.</p>
+<a class="tickets" href="https://www.ticketmaster.com/an-evening-of-stand-up-with-new-york-new-york-12-15-2026/event/3B00654AFAA17375">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Russell Howard">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/russell-howard-new-york-new-york-12-15-2026/event/000065199B06E5B2">Russell Howard</a></h3>
+<div class="meta">7:00 PM · Gramercy Theatre, Gramercy</div>
+<p>British comic Russell Howard brings his stand-up to Gramercy Theatre.</p>
+<a class="tickets" href="https://www.ticketmaster.com/russell-howard-new-york-new-york-12-15-2026/event/000065199B06E5B2">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Tom Papa&#x27;s Come To Papa Christmas Special at Gotham Comedy Club">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://gothamcomedyclub.com/events/tom-papa-s-come-to-papa-christmas-special-test-9xe2dzy">Tom Papa&#x27;s Come To Papa Christmas Special at Gotham Comedy Club</a></h3>
+<div class="meta">7:30 PM · Gotham Comedy Club, Chelsea-Hudson Yards</div>
+<p>Tom Papa&#x27;s one-off holiday special at Gotham — warm, sharp, very December.</p>
+<a class="tickets" href="https://gothamcomedyclub.com/events/tom-papa-s-come-to-papa-christmas-special-test-9xe2dzy">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="How Nick Stole Christmas: A Christmas Comedy Cabaret">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/how-nick-stole-christmas-a-christmas-brooklyn-new-york-12-15-2026/event/30006561EA8489C0">How Nick Stole Christmas: A Christmas Comedy Cabaret</a></h3>
+<div class="meta">7:30 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · 27</div>
+<p>Nick Smith&#x27;s Christmas comedy cabaret at the Bell House, opera chops included.</p>
+<a class="tickets" href="https://www.ticketmaster.com/how-nick-stole-christmas-a-christmas-brooklyn-new-york-12-15-2026/event/30006561EA8489C0">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Cosmic Improv">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.meetup.com/cosmic-improv/events/317588098/">Cosmic Improv</a></h3>
+<div class="meta">8:30 PM · Otto&#x27;s Shrunken Head, East Village · Free</div>
+<p>Free improv at Otto&#x27;s Shrunken Head where anyone in the audience can jump into the set (one-drink minimum).</p>
+<a class="tickets" href="https://www.meetup.com/cosmic-improv/events/317588098/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="LAUGHOHOLICS">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.meetup.com/new-friends-williamsburg/events/317457206/">LAUGHOHOLICS</a></h3>
+<div class="meta">7:00 PM · Flophouse Comedy Club, Williamsburg</div>
+<p>Arden and Julian&#x27;s Flophouse comedy show in Williamsburg with their funniest friends.</p>
+<a class="tickets" href="https://www.meetup.com/new-friends-williamsburg/events/317457206/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-6" data-name="Haley Heynderickx">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/haley-heynderickx-new-york-new-york-12-15-2026/event/0000652FB78FEB75">Haley Heynderickx</a></h3>
+<div class="meta">7:00 PM · Bowery Ballroom, Lower East Side</div>
+<p>Indie singer-songwriter Haley Heynderickx in the intimate Bowery Ballroom.</p>
+<a class="tickets" href="https://www.ticketmaster.com/haley-heynderickx-new-york-new-york-12-15-2026/event/0000652FB78FEB75">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Stacey Kent">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005793">Stacey Kent</a></h3>
+<div class="meta">9:30 PM · Birdland, Hell&#x27;s Kitchen · $45.76</div>
+<p>Grammy-nominated jazz singer Stacey Kent, late set at Birdland.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005793">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-8" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-15-2026/event/Z1r9uZruZqGZ1AvZo-J">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">7:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side-Lincoln Square</div>
+<p>August Wilson&#x27;s Seven Guitars at Lincoln Center&#x27;s Newhouse Theater.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-15-2026/event/Z1r9uZruZqGZ1AvZo-J">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxo">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">7:30 PM · New York City Center, Hell&#x27;s Kitchen</div>
+<p>Alvin Ailey&#x27;s company in its City Center season — Revelations-era electricity.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Once More, With Feeling: Live! 25th Anniversary Show">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/once-more-with-feeling-live-25th-anniversary-show-tickets-2001996160408">Once More, With Feeling: Live! 25th Anniversary Show</a></h3>
+<div class="meta">8:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $11.79</div>
+<p>Buffy&#x27;s musical episode performed live with full cast and band at littlefield.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/once-more-with-feeling-live-25th-anniversary-show-tickets-2001996160408">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Much Ado About Nothing">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-15-2026/event/Z1r9uZruZqGZ17Jbjg">Much Ado About Nothing</a></h3>
+<div class="meta">8:00 PM · Winter Garden Theatre, Midtown-Times Square</div>
+<p>First preview of a new Shakespeare staging at the Winter Garden — pink dress code.</p>
+<a class="tickets" href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-15-2026/event/Z1r9uZruZqGZ17Jbjg">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-12" data-name="The Sacrifice">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999003679-the-sacrifice/">The Sacrifice</a></h3>
+<div class="meta">4:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Tarkovsky&#x27;s final film, The Sacrifice, on 35mm at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999003679-the-sacrifice/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Taxi Driver">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000036-taxi-driver/">Taxi Driver</a></h3>
+<div class="meta">7:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Scorsese&#x27;s 1976 classic in 4K at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000036-taxi-driver/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="L&#x27;Innocente">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/linnocente">L&#x27;Innocente</a></h3>
+<div class="meta">5:40 PM · Film Forum, SoHo-Little Italy-Hudson Square · 9</div>
+<p>Visconti&#x27;s final film in a new 4K restoration at Film Forum.</p>
+<a class="tickets" href="https://filmforum.org/film/linnocente">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Fourth Annual Night Flight Music Video Festival">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/prospectpark/movies/night-flight-music-video-fest-2026/">Fourth Annual Night Flight Music Video Festival</a></h3>
+<div class="meta">7:00 PM · Nitehawk Cinema Prospect Park, Prospect Park · 18</div>
+<p>Fourth annual music video festival on the big screen at Nitehawk Prospect Park.</p>
+<a class="tickets" href="https://nitehawkcinema.com/prospectpark/movies/night-flight-music-video-fest-2026/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-16" data-name="Patti Smith signs BREAD OF ANGELS at B&amp;N Union Square">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/patti-smith-signs-bread-of-angels-at-bn-union-square-tickets-2005656026165">Patti Smith signs BREAD OF ANGELS at B&amp;N Union Square</a></h3>
+<div class="meta">4:00 PM · Barnes &amp; Noble, Midtown South-Flatiron-Union Square · $24.84</div>
+<p>Patti Smith signs her new book Bread of Angels in person at Union Square.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/patti-smith-signs-bread-of-angels-at-bn-union-square-tickets-2005656026165">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Coltrane: The Definitive Visual Celebration of the Legend">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/coltrane-the-definitive-visual-celebration-of-the-legend-tickets-2005152889269">Coltrane: The Definitive Visual Celebration of the Legend</a></h3>
+<div class="meta">6:00 PM · Rizzoli Bookstore, Midtown South-Flatiron-Union Square · Free</div>
+<p>Free Rizzoli night celebrating the definitive visual volume on John Coltrane.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/coltrane-the-definitive-visual-celebration-of-the-legend-tickets-2005152889269">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Yusra Amjad presents Sometimes I Imagine My Country is Mine">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/yusra-amjad-presents-sometimes-i-imagine-my-country-is-mine-tickets-2005051261297">Yusra Amjad presents Sometimes I Imagine My Country is Mine</a></h3>
+<div class="meta">6:30 PM · P&amp;T Knitwear, Lower East Side · 10</div>
+<p>Yusra Amjad&#x27;s cross-genre book launch at P&amp;T Knitwear, in conversation with Sabahat Zakariya.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/yusra-amjad-presents-sometimes-i-imagine-my-country-is-mine-tickets-2005051261297">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Political Gabfest Conundrums: Live in NYC - All Ages (under 16 with adult)">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAEFE">Political Gabfest Conundrums: Live in NYC - All Ages (under 16 with adult)</a></h3>
+<div class="meta">7:30 PM · Racket NYC, Chelsea-Hudson Yards</div>
+<p>Live recording of Slate&#x27;s Political Gabfest at Racket NYC.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAEFE">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Astronomy on Tap NYC: Nancy Grace Roman Holiday Party">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/sacd111r">Astronomy on Tap NYC: Nancy Grace Roman Holiday Party</a></h3>
+<div class="meta">7:00 PM · FourFiveSix, Williamsburg · Free</div>
+<p>Free holiday-party edition: short astronomy talks, games and prizes celebrating the Roman Telescope&#x27;s first images.</p>
+<a class="tickets" href="https://luma.com/sacd111r">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-21" data-name="INTRO TO HOUSE: STEPS AND BEYOND w/ SAMA BAJONERO MORENO">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/intro-to-house-steps-and-beyond-w-sama-bajonero-moreno-tickets-2005042712728">INTRO TO HOUSE: STEPS AND BEYOND w/ SAMA BAJONERO MORENO</a></h3>
+<div class="meta">6:00 PM · The People&#x27;s Forum, Chelsea-Hudson Yards · $33.85</div>
+<p>House footwork and club history in a one-day workshop — no experience needed.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/intro-to-house-steps-and-beyond-w-sama-bajonero-moreno-tickets-2005042712728">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="The Secret Door drawing nights">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-secret-door-drawing-nights-tickets-2004314135534">The Secret Door drawing nights</a></h3>
+<div class="meta">7:00 PM · 13 Grattan St, East Williamsburg · 15</div>
+<p>Weekly live-model figure drawing in a speakeasy-style Bushwick space, 21+.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-secret-door-drawing-nights-tickets-2004314135534">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-23" data-name="10th Annual Frank Sinatra&#x27;s Smokin&#x27; Birthday Bash">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/10th-annual-frank-sinatras-smokin-birthday-bash-tickets-2006006324918">10th Annual Frank Sinatra&#x27;s Smokin&#x27; Birthday Bash</a></h3>
+<div class="meta">8:00 PM · The Carnegie Club, Midtown-Times Square · $71.72</div>
+<p>Tenth annual Sinatra birthday cigar-and-whisky pairing night at the Carnegie Club.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/10th-annual-frank-sinatras-smokin-birthday-bash-tickets-2006006324918">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-24" data-name="Jewish Dating Game">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/jewish-dating-game-tickets-2003437450345">Jewish Dating Game</a></h3>
+<div class="meta">7:00 PM · Caveat, Lower East Side · $24.41</div>
+<p>Live blind-date game show at Caveat, with dinner-date prizes.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/jewish-dating-game-tickets-2003437450345">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-25" data-name="44th Annual Wreath Interpretations at the Arsenal Gallery">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/15/44th-annual-wreath-interpretations-at-the-arsenal-gallery">44th Annual Wreath Interpretations at the Arsenal Gallery</a></h3>
+<div class="meta">9:00 AM · Arsenal (in Central Park), Central Park · Free</div>
+<p>31 handcrafted, unconventional wreaths in Central Park&#x27;s Arsenal Gallery — free.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/15/44th-annual-wreath-interpretations-at-the-arsenal-gallery">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-26" data-name="NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507149224">NYC: Dyker Heights Luxury Holiday Lights Tour &amp; Hot Cocoa</a></h3>
+<div class="meta">4:30 PM · 211 W 43rd St, Midtown-Times Square</div>
+<p>Bus out to Dyker Heights&#x27; famous holiday light displays, hot cocoa in hand.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507149224">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-27" data-name="NYRR Open Run: Brooklyn Bridge Park">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/15/nyrr-open-run-brooklyn-bridge-park">NYRR Open Run: Brooklyn Bridge Park</a></h3>
+<div class="meta">6:45 PM · Pier 6 (in Brooklyn Bridge Park), The Battery-Governors Island-Ellis Island-Liberty Island · Free</div>
+<p>Free weekly group run with Brooklyn Bridge views, all paces welcome.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/15/nyrr-open-run-brooklyn-bridge-park">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-28" data-name="Quiet Reading Night">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/quiet-reading-night-tickets-2004660310954">Quiet Reading Night</a></h3>
+<div class="meta">7:00 PM · 667 Washington Ave, Prospect Heights · $12.51</div>
+<p>Monthly bookshop night of quiet side-by-side reading and socializing in Prospect Heights.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/quiet-reading-night-tickets-2004660310954">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-29" data-name="Pathological Liar&#x27;s Trivia">
+<button class="toggle" data-idx="29" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com.au/e/pathological-liars-trivia-tickets-1988193592556">Pathological Liar&#x27;s Trivia</a></h3>
+<div class="meta">8:30 PM · Diane&#x27;s, East Williamsburg · Free</div>
+<p>Free trivia with a lying twist at Diane&#x27;s in East Williamsburg.</p>
+<a class="tickets" href="https://www.eventbrite.com.au/e/pathological-liars-trivia-tickets-1988193592556">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-15";
+const NAMES = ["An Evening of Stand Up with Trevor Noah", "Russell Howard", "Tom Papa's Come To Papa Christmas Special at Gotham Comedy Club", "How Nick Stole Christmas: A Christmas Comedy Cabaret", "Cosmic Improv", "LAUGHOHOLICS", "Haley Heynderickx", "Stacey Kent", "August Wilson's Seven Guitars", "Alvin Ailey Dance Theater", "Once More, With Feeling: Live! 25th Anniversary Show", "Much Ado About Nothing", "The Sacrifice", "Taxi Driver", "L'Innocente", "Fourth Annual Night Flight Music Video Festival", "Patti Smith signs BREAD OF ANGELS at B&N Union Square", "Coltrane: The Definitive Visual Celebration of the Legend", "Yusra Amjad presents Sometimes I Imagine My Country is Mine", "Political Gabfest Conundrums: Live in NYC - All Ages (under 16 with adult)", "Astronomy on Tap NYC: Nancy Grace Roman Holiday Party", "INTRO TO HOUSE: STEPS AND BEYOND w/ SAMA BAJONERO MORENO", "The Secret Door drawing nights", "10th Annual Frank Sinatra's Smokin' Birthday Bash", "Jewish Dating Game", "44th Annual Wreath Interpretations at the Arsenal Gallery", "NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa", "NYRR Open Run: Brooklyn Bridge Park", "Quiet Reading Night", "Pathological Liar's Trivia"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

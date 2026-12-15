@@ -1,0 +1,465 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261215-0@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T193000
+DTEND;TZID=America/New_York:20261215T213000
+SUMMARY:An Evening of Stand Up with Trevor Noah
+LOCATION:Beacon Theatre\, Upper West Side (Central)
+DESCRIPTION:Trevor Noah on the Beacon stage — the headline stand-up set o
+ 
+f the night. Tickets & info: https://www.ticketmaster.com/an-evening-of-sta
+ 
+nd-up-with-new-york-new-york-12-15-2026/event/3B00654AFAA17375
+URL:https://www.ticketmaster.com/an-evening-of-stand-up-with-new-york-new-y
+ 
+ork-12-15-2026/event/3B00654AFAA17375
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-1@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Russell Howard
+LOCATION:Gramercy Theatre\, Gramercy
+DESCRIPTION:British comic Russell Howard brings his stand-up to Gramercy Th
+ 
+eatre. Tickets & info: https://www.ticketmaster.com/russell-howard-new-york
+ 
+-new-york-12-15-2026/event/000065199B06E5B2
+URL:https://www.ticketmaster.com/russell-howard-new-york-new-york-12-15-202
+ 
+6/event/000065199B06E5B2
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-2@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T193000
+DTEND;TZID=America/New_York:20261215T213000
+SUMMARY:Tom Papa's Come To Papa Christmas Special at Gotham Comedy Club
+LOCATION:Gotham Comedy Club\, Chelsea-Hudson Yards
+DESCRIPTION:Tom Papa's one-off holiday special at Gotham — warm\, sharp\,
+ 
+ very December. Tickets & info: https://gothamcomedyclub.com/events/tom-pap
+ 
+a-s-come-to-papa-christmas-special-test-9xe2dzy
+URL:https://gothamcomedyclub.com/events/tom-papa-s-come-to-papa-christmas-s
+ 
+pecial-test-9xe2dzy
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-3@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T193000
+DTEND;TZID=America/New_York:20261215T213000
+SUMMARY:How Nick Stole Christmas: A Christmas Comedy Cabaret
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Nick Smith's Christmas comedy cabaret at the Bell House\, opera
+ 
+ chops included. Tickets & info: https://www.ticketmaster.com/how-nick-stol
+ 
+e-christmas-a-christmas-brooklyn-new-york-12-15-2026/event/30006561EA8489C0
+URL:https://www.ticketmaster.com/how-nick-stole-christmas-a-christmas-brook
+ 
+lyn-new-york-12-15-2026/event/30006561EA8489C0
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-4@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T203000
+DTEND;TZID=America/New_York:20261215T223000
+SUMMARY:Cosmic Improv
+LOCATION:Otto's Shrunken Head\, East Village
+DESCRIPTION:Free improv at Otto's Shrunken Head where anyone in the audienc
+ 
+e can jump into the set (one-drink minimum). Tickets & info: https://www.me
+ 
+etup.com/cosmic-improv/events/317588098/
+URL:https://www.meetup.com/cosmic-improv/events/317588098/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-5@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:LAUGHOHOLICS
+LOCATION:Flophouse Comedy Club\, Williamsburg
+DESCRIPTION:Arden and Julian's Flophouse comedy show in Williamsburg with t
+ 
+heir funniest friends. Tickets & info: https://www.meetup.com/new-friends-w
+ 
+illiamsburg/events/317457206/
+URL:https://www.meetup.com/new-friends-williamsburg/events/317457206/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-6@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Haley Heynderickx
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:Indie singer-songwriter Haley Heynderickx in the intimate Bower
+ 
+y Ballroom. Tickets & info: https://www.ticketmaster.com/haley-heynderickx-
+ 
+new-york-new-york-12-15-2026/event/0000652FB78FEB75
+URL:https://www.ticketmaster.com/haley-heynderickx-new-york-new-york-12-15-
+ 
+2026/event/0000652FB78FEB75
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-7@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T213000
+DTEND;TZID=America/New_York:20261215T233000
+SUMMARY:Stacey Kent
+LOCATION:Birdland\, Hell's Kitchen
+DESCRIPTION:Grammy-nominated jazz singer Stacey Kent\, late set at Birdland
+ 
+. Tickets & info: https://www.ticketweb.com/event/stacey-kent-birdland-jazz
+ 
+-club-tickets/15005793
+URL:https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/
+ 
+15005793
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-8@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side-Linco
+ 
+ln Square
+DESCRIPTION:August Wilson's Seven Guitars at Lincoln Center's Newhouse Thea
+ 
+ter. Tickets & info: https://www.ticketmaster.com/august-wilsons-seven-guit
+ 
+ars-new-york-new-york-12-15-2026/event/Z1r9uZruZqGZ1AvZo-J
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-15-2026/event/Z1r9uZruZqGZ1AvZo-J
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-9@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T193000
+DTEND;TZID=America/New_York:20261215T213000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Alvin Ailey's company in its City Center season — Revelations
+ 
+-era electricity. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ
+ 
+1AAvxxo
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxxo
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-10@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T200000
+DTEND;TZID=America/New_York:20261215T220000
+SUMMARY:Once More\, With Feeling: Live! 25th Anniversary Show
+LOCATION:littlefield\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Buffy's musical episode performed live with full cast and band 
+ 
+at littlefield. Tickets & info: https://www.eventbrite.com/e/once-more-with
+ 
+-feeling-live-25th-anniversary-show-tickets-2001996160408
+URL:https://www.eventbrite.com/e/once-more-with-feeling-live-25th-anniversa
+ 
+ry-show-tickets-2001996160408
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-11@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T200000
+DTEND;TZID=America/New_York:20261215T220000
+SUMMARY:Much Ado About Nothing
+LOCATION:Winter Garden Theatre\, Midtown-Times Square
+DESCRIPTION:First preview of a new Shakespeare staging at the Winter Garden
+ 
+ — pink dress code. Tickets & info: https://www.ticketmaster.com/much-ado
+ 
+-about-nothing-new-york-new-york-12-15-2026/event/Z1r9uZruZqGZ17Jbjg
+URL:https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-1
+ 
+2-15-2026/event/Z1r9uZruZqGZ17Jbjg
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-12@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:The Sacrifice
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Tarkovsky's final film\, The Sacrifice\, on 35mm at Metrograph.
+ 
+ Tickets & info: https://metrograph.com/film/9999003679-the-sacrifice/
+URL:https://metrograph.com/film/9999003679-the-sacrifice/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-13@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Taxi Driver
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Scorsese's 1976 classic in 4K at Metrograph. Tickets & info: ht
+ 
+tps://metrograph.com/film/9999000036-taxi-driver/
+URL:https://metrograph.com/film/9999000036-taxi-driver/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-14@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T174000
+DTEND;TZID=America/New_York:20261215T194000
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Visconti's final film in a new 4K restoration at Film Forum. Ti
+ 
+ckets & info: https://filmforum.org/film/linnocente
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-15@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Fourth Annual Night Flight Music Video Festival
+LOCATION:Nitehawk Cinema Prospect Park\, Prospect Park
+DESCRIPTION:Fourth annual music video festival on the big screen at Nitehaw
+ 
+k Prospect Park. Tickets & info: https://nitehawkcinema.com/prospectpark/mo
+ 
+vies/night-flight-music-video-fest-2026/
+URL:https://nitehawkcinema.com/prospectpark/movies/night-flight-music-video
+ 
+-fest-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-16@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:Patti Smith signs BREAD OF ANGELS at B&N Union Square
+LOCATION:Barnes & Noble\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Patti Smith signs her new book Bread of Angels in person at Uni
+ 
+on Square. Tickets & info: https://www.eventbrite.com/e/patti-smith-signs-b
+ 
+read-of-angels-at-bn-union-square-tickets-2005656026165
+URL:https://www.eventbrite.com/e/patti-smith-signs-bread-of-angels-at-bn-un
+ 
+ion-square-tickets-2005656026165
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-17@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T180000
+DTEND;TZID=America/New_York:20261215T200000
+SUMMARY:Coltrane: The Definitive Visual Celebration of the Legend
+LOCATION:Rizzoli Bookstore\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Free Rizzoli night celebrating the definitive visual volume on 
+ 
+John Coltrane. Tickets & info: https://www.eventbrite.com/e/coltrane-the-de
+ 
+finitive-visual-celebration-of-the-legend-tickets-2005152889269
+URL:https://www.eventbrite.com/e/coltrane-the-definitive-visual-celebration
+ 
+-of-the-legend-tickets-2005152889269
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-18@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T183000
+DTEND;TZID=America/New_York:20261215T203000
+SUMMARY:Yusra Amjad presents Sometimes I Imagine My Country is Mine
+LOCATION:P&T Knitwear\, Lower East Side
+DESCRIPTION:Yusra Amjad's cross-genre book launch at P&T Knitwear\, in conv
+ 
+ersation with Sabahat Zakariya. Tickets & info: https://www.eventbrite.com/
+ 
+e/yusra-amjad-presents-sometimes-i-imagine-my-country-is-mine-tickets-20050
+ 
+51261297
+URL:https://www.eventbrite.com/e/yusra-amjad-presents-sometimes-i-imagine-m
+ 
+y-country-is-mine-tickets-2005051261297
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-19@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T193000
+DTEND;TZID=America/New_York:20261215T213000
+SUMMARY:Political Gabfest Conundrums: Live in NYC - All Ages (under 16 with
+ 
+ adult)
+LOCATION:Racket NYC\, Chelsea-Hudson Yards
+DESCRIPTION:Live recording of Slate's Political Gabfest at Racket NYC. Tick
+ 
+ets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAAEFE
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEFE
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-20@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Astronomy on Tap NYC: Nancy Grace Roman Holiday Party
+LOCATION:FourFiveSix\, Williamsburg
+DESCRIPTION:Free holiday-party edition: short astronomy talks\, games and p
+ 
+rizes celebrating the Roman Telescope's first images. Tickets & info: https
+ 
+://luma.com/sacd111r
+URL:https://luma.com/sacd111r
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-21@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T180000
+DTEND;TZID=America/New_York:20261215T200000
+SUMMARY:INTRO TO HOUSE: STEPS AND BEYOND w/ SAMA BAJONERO MORENO
+LOCATION:The People's Forum\, Chelsea-Hudson Yards
+DESCRIPTION:House footwork and club history in a one-day workshop — no ex
+ 
+perience needed. Tickets & info: https://www.eventbrite.com/e/intro-to-hous
+ 
+e-steps-and-beyond-w-sama-bajonero-moreno-tickets-2005042712728
+URL:https://www.eventbrite.com/e/intro-to-house-steps-and-beyond-w-sama-baj
+ 
+onero-moreno-tickets-2005042712728
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-22@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:The Secret Door drawing nights
+LOCATION:13 Grattan St\, East Williamsburg
+DESCRIPTION:Weekly live-model figure drawing in a speakeasy-style Bushwick 
+ 
+space\, 21+. Tickets & info: https://www.eventbrite.com/e/the-secret-door-d
+ 
+rawing-nights-tickets-2004314135534
+URL:https://www.eventbrite.com/e/the-secret-door-drawing-nights-tickets-200
+ 
+4314135534
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-23@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T200000
+DTEND;TZID=America/New_York:20261215T220000
+SUMMARY:10th Annual Frank Sinatra's Smokin' Birthday Bash
+LOCATION:The Carnegie Club\, Midtown-Times Square
+DESCRIPTION:Tenth annual Sinatra birthday cigar-and-whisky pairing night at
+ 
+ the Carnegie Club. Tickets & info: https://www.eventbrite.com/e/10th-annua
+ 
+l-frank-sinatras-smokin-birthday-bash-tickets-2006006324918
+URL:https://www.eventbrite.com/e/10th-annual-frank-sinatras-smokin-birthday
+ 
+-bash-tickets-2006006324918
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-24@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Jewish Dating Game
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Live blind-date game show at Caveat\, with dinner-date prizes. 
+ 
+Tickets & info: https://www.eventbrite.com/e/jewish-dating-game-tickets-200
+ 
+3437450345
+URL:https://www.eventbrite.com/e/jewish-dating-game-tickets-2003437450345
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-25@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T110000
+SUMMARY:44th Annual Wreath Interpretations at the Arsenal Gallery
+LOCATION:Arsenal (in Central Park)\, Central Park
+DESCRIPTION:31 handcrafted\, unconventional wreaths in Central Park's Arsen
+ 
+al Gallery — free. Tickets & info: http://www.nycgovparks.org/events/2026
+ 
+/12/15/44th-annual-wreath-interpretations-at-the-arsenal-gallery
+URL:http://www.nycgovparks.org/events/2026/12/15/44th-annual-wreath-interpr
+ 
+etations-at-the-arsenal-gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-26@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T163000
+DTEND;TZID=America/New_York:20261215T183000
+SUMMARY:NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Bus out to Dyker Heights' famous holiday light displays\, hot c
+ 
+ocoa in hand. Tickets & info: https://www.eventbrite.com/e/nyc-dyker-height
+ 
+s-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507149224
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507149224
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-27@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T184500
+DTEND;TZID=America/New_York:20261215T204500
+SUMMARY:NYRR Open Run: Brooklyn Bridge Park
+LOCATION:Pier 6 (in Brooklyn Bridge Park)\, The Battery-Governors Island-El
+ 
+lis Island-Liberty Island
+DESCRIPTION:Free weekly group run with Brooklyn Bridge views\, all paces we
+ 
+lcome. Tickets & info: http://www.nycgovparks.org/events/2026/12/15/nyrr-op
+ 
+en-run-brooklyn-bridge-park
+URL:http://www.nycgovparks.org/events/2026/12/15/nyrr-open-run-brooklyn-bri
+ 
+dge-park
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-28@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T210000
+SUMMARY:Quiet Reading Night
+LOCATION:667 Washington Ave\, Prospect Heights
+DESCRIPTION:Monthly bookshop night of quiet side-by-side reading and social
+ 
+izing in Prospect Heights. Tickets & info: https://www.eventbrite.com/e/qui
+ 
+et-reading-night-tickets-2004660310954
+URL:https://www.eventbrite.com/e/quiet-reading-night-tickets-2004660310954
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261215-29@concierge
+DTSTAMP:20261215T130207Z
+DTSTART;TZID=America/New_York:20261215T203000
+DTEND;TZID=America/New_York:20261215T223000
+SUMMARY:Pathological Liar's Trivia
+LOCATION:Diane's\, East Williamsburg
+DESCRIPTION:Free trivia with a lying twist at Diane's in East Williamsburg.
+ 
+ Tickets & info: https://www.eventbrite.com.au/e/pathological-liars-trivia-
+ 
+tickets-1988193592556
+URL:https://www.eventbrite.com.au/e/pathological-liars-trivia-tickets-19881
+ 
+93592556
+END:VEVENT
+END:VCALENDAR
