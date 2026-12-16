@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Wednesday, December 16</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Wednesday, December 16</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-16.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Goin&#x27; Local 80: Lenny Kaye, Friends and Family">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/goin-local-80-lenny-kaye-friends-new-york-new-york-12-16-2026/event/00006570D78AC275">Goin&#x27; Local 80: Lenny Kaye, Friends and Family</a></h3>
+<div class="meta">7:00 PM · Bowery Ballroom, Lower East Side · 50</div>
+<p>Lenny Kaye turns 80 with friends and family at Bowery Ballroom — a Patti Smith Group homecoming.</p>
+<a class="tickets" href="https://www.ticketmaster.com/goin-local-80-lenny-kaye-friends-new-york-new-york-12-16-2026/event/00006570D78AC275">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="A New York Evening with Sara Bareilles">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.universe.com/events/a-new-york-evening-with-sara-bareilles-tickets-G2Y814?ref=ticketmaster">A New York Evening with Sara Bareilles</a></h3>
+<div class="meta">7:30 PM · Florence Gould Theater at L&#x27;Alliance New York, Upper East Side-Carnegie Hill</div>
+<p>Sara Bareilles in conversation about Good Grief, plus a live performance, for the Grammy Museum series.</p>
+<a class="tickets" href="https://www.universe.com/events/a-new-york-evening-with-sara-bareilles-tickets-G2Y814?ref=ticketmaster">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="ANDREA BOCELLI &quot;Romanza - 30th Anniversary World Tour&quot;">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-new-york-new-york-12-16-2026/event/3B00643BDECD9556">ANDREA BOCELLI &quot;Romanza - 30th Anniversary World Tour&quot;</a></h3>
+<div class="meta">8:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>Andrea Bocelli brings the Romanza 30th-anniversary tour to the Garden for a big holiday-season night.</p>
+<a class="tickets" href="https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-new-york-new-york-12-16-2026/event/3B00643BDECD9556">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Chris Botti">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237984">Chris Botti</a></h3>
+<div class="meta">7:00 PM · Blue Note Jazz Club, Greenwich Village · $89.12</div>
+<p>Chris Botti&#x27;s 22nd annual Blue Note holiday residency — the December institution, up close.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237984">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Otracami, Mina Walker, h pruz">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/-otracami-mina-walker-h-night-club-101-tickets/15063903">Otracami, Mina Walker, h pruz</a></h3>
+<div class="meta">7:00 PM · Night Club 101, East Village · $32.87</div>
+<p>Otracami, Mina Walker and h pruz: a sharp triple bill of Brooklyn indie at Night Club 101.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/-otracami-mina-walker-h-night-club-101-tickets/15063903">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="S.E.M. Ensemble Winter Concert @ Paula Cooper Gallery">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/sem-ensemble-winter-concert-paula-cooper-gallery-tickets-2003965356326">S.E.M. Ensemble Winter Concert @ Paula Cooper Gallery</a></h3>
+<div class="meta">7:30 PM · 521 W 21st St, Chelsea-Hudson Yards · $17.85</div>
+<p>S.E.M. Ensemble plays Feldman, Niblock and Kotik inside Paula Cooper Gallery — deep listening, not background music.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/sem-ensemble-winter-concert-paula-cooper-gallery-tickets-2003965356326">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-6" data-name="Good Eggs ft: Mark Normand, Ian Lara, Gary Vider, Jilberto Soto, Matt Ruby, Laura Peek">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/good-eggs-ft-mark-normand-ian-lara-gary-vider-jilberto-soto-matt-ruby-laura-peek">Good Eggs ft: Mark Normand, Ian Lara, Gary Vider, Jilberto Soto, Matt Ruby, Laura Peek</a></h3>
+<div class="meta">8:00 PM · New York Comedy Club on 4th Street · 25</div>
+<p>Good Eggs with Mark Normand, Ian Lara, Gary Vider and Matt Ruby — Time Out&#x27;s pick for best weekly show in the city.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/good-eggs-ft-mark-normand-ian-lara-gary-vider-jilberto-soto-matt-ruby-laura-peek">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="The Christmas Song Parody Competition">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-christmas-song-parody-competition-tickets-2004902868450">The Christmas Song Parody Competition</a></h3>
+<div class="meta">8:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $11.79</div>
+<p>Comics compete to write the greatest Christmas parody of a non-Christmas song at littlefield.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-christmas-song-parody-competition-tickets-2004902868450">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Invisible Architecture: An Evening of Comedy with Charlie Flynn">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/invisible-architecture-an-evening-of-comedy-with-charlie-flynn-tickets-2005803961644">Invisible Architecture: An Evening of Comedy with Charlie Flynn</a></h3>
+<div class="meta">7:30 PM · Union Hall, Park Slope · $15.92</div>
+<p>Charlie Flynn explores the unseen truths of the universe with stand-ups and new comedy videos at Union Hall.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/invisible-architecture-an-evening-of-comedy-with-charlie-flynn-tickets-2005803961644">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Pitch Roast Live Dune">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/pitchroastdec">Pitch Roast Live Dune</a></h3>
+<div class="meta">6:00 PM · Caveat, Lower East Side · 20</div>
+<p>Shark Tank meets a comedy roast, Dune edition: founders pitch, comedians and a VC tear in, at Caveat.</p>
+<a class="tickets" href="https://luma.com/pitchroastdec">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="BILT SHOW">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://westsidecomedyclub.com/shows/bilt-show-14376">BILT SHOW</a></h3>
+<div class="meta">7:00 PM · West Side Comedy Club, Upper West Side</div>
+<p>Jason Salmon, Alex Quow and Philipp Kostelecky in the intimate room under Playa Betty&#x27;s on the Upper West Side.</p>
+<a class="tickets" href="https://westsidecomedyclub.com/shows/bilt-show-14376">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-11" data-name="Oh, Mary!">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/oh-mary-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17J9-U">Oh, Mary!</a></h3>
+<div class="meta">7:30 PM · Lyceum Theatre, Midtown-Times Square</div>
+<p>Cole Escola&#x27;s Mary Todd Lincoln fever dream — still the funniest ticket on Broadway.</p>
+<a class="tickets" href="https://www.ticketmaster.com/oh-mary-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17J9-U">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="The Moth StorySLAM">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-16-2026/event/300064BB208DEB87">The Moth StorySLAM</a></h3>
+<div class="meta">8:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>The Moth StorySLAM at the Bell House: five-minute true stories on &#x27;Second Chances,&#x27; told live.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-16-2026/event/300064BB208DEB87">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="The Nutcracker Variations, performed by Continuum Contemporary Ballet">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-nutcracker-variations-performed-by-continuum-contemporary-ballet-tickets-2005822943419">The Nutcracker Variations, performed by Continuum Contemporary Ballet</a></h3>
+<div class="meta">7:30 PM · Gibney Dance: Agnes Varis Performing Arts Center, Tribeca-Civic Center · 25</div>
+<p>Continuum Contemporary Ballet reimagines The Nutcracker with solo piano and newly commissioned Tchaikovsky twists.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-nutcracker-variations-performed-by-continuum-contemporary-ballet-tickets-2005822943419">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-14" data-name="Jurassic Park">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000638-jurassic-park/">Jurassic Park</a></h3>
+<div class="meta">7:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Jurassic Park on 35mm at Metrograph — the dinosaurs deserve the big screen and real film grain.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000638-jurassic-park/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="The Muppet Christmas Carol">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/the-muppet-christmas-carol/">The Muppet Christmas Carol</a></h3>
+<div class="meta">7:35 PM · IFC Center, Greenwich Village</div>
+<p>Kermit, Miss Piggy and Michael Caine in the most beloved Christmas Carol ever made, at IFC.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/the-muppet-christmas-carol/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Carol">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/prospectpark/movies/carol/">Carol</a></h3>
+<div class="meta">9:00 PM · Nitehawk Cinema Prospect Park, Prospect Park · 24</div>
+<p>Todd Haynes&#x27; Carol at Nitehawk Prospect Park, a benefit screening for For the Gworls rent assistance.</p>
+<a class="tickets" href="https://nitehawkcinema.com/prospectpark/movies/carol/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-17" data-name="Andrew Coe with Paul Freedman | American Bread: A History">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/andrew-coe-stavros-niarchos-foundation-dec-16-2026">Andrew Coe with Paul Freedman | American Bread: A History</a></h3>
+<div class="meta">6:30 PM · Stavros Niarchos Foundation Library, Midtown-Times Square · Free</div>
+<p>Andrew Coe and Paul Freedman on American Bread — how corn, bagels and sourdough built a nation. Free at NYPL.</p>
+<a class="tickets" href="https://bookevents.nyc/events/andrew-coe-stavros-niarchos-foundation-dec-16-2026">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="The Atlantic: 50 Unforgettable Love Stories">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-atlantic-50-unforgettable-love-stories-tickets-2005103849590">The Atlantic: 50 Unforgettable Love Stories</a></h3>
+<div class="meta">7:00 PM · Strand Books, Greenwich Village · $13.61</div>
+<p>The Atlantic&#x27;s editors unpack their 50 Unforgettable Love Stories list in the Strand&#x27;s Rare Book Room.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-atlantic-50-unforgettable-love-stories-tickets-2005103849590">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Arthur Sze Craft Talk: On Translating Chinese Poetry">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/arthur-sze-elizabeth-kray-hall-poets-dec-16-2026">Arthur Sze Craft Talk: On Translating Chinese Poetry</a></h3>
+<div class="meta">7:00 PM · Elizabeth Kray Hall, Poets House, Financial District-Battery Park City · 10</div>
+<p>U.S. Poet Laureate Arthur Sze on translating Chinese poetry, at Poets House.</p>
+<a class="tickets" href="https://bookevents.nyc/events/arthur-sze-elizabeth-kray-hall-poets-dec-16-2026">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="PhDs &amp; Pints: How AI Can Turn An Idea Into A Successful Business">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/phds-pints-how-ai-can-turn-an-idea-into-a-successful-business-tickets-2003828666483">PhDs &amp; Pints: How AI Can Turn An Idea Into A Successful Business</a></h3>
+<div class="meta">6:30 PM · Sour Mouse, Lower East Side · $14.75</div>
+<p>PhDs &amp; Pints: an AI professor explains how AI helps test ideas and launch faster, over drinks at Sour Mouse.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/phds-pints-how-ai-can-turn-an-idea-into-a-successful-business-tickets-2003828666483">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-21" data-name="December 16: A Table For Bangladesh">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/december-16-a-table-for-bangladesh-tickets-2003795005803">December 16: A Table For Bangladesh</a></h3>
+<div class="meta">6:00 PM · Bat Haus, Williamsburg · $108.55</div>
+<p>A three-course Bengali dinner with Indigenous American ingredients marking Bangladesh Victory Day, at Bat Haus.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/december-16-a-table-for-bangladesh-tickets-2003795005803">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Verve Wine&#x27;s &#x27;Classics for the Holidays&#x27; Mini Grand Tasting">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/verve-wines-classics-for-the-holidays-mini-grand-tasting-tickets-2004789874482">Verve Wine&#x27;s &#x27;Classics for the Holidays&#x27; Mini Grand Tasting</a></h3>
+<div class="meta">5:30 PM · Verve Wine NYC, Tribeca-Civic Center · $55.2</div>
+<p>Verve Wine&#x27;s walk-around holiday tasting of classic bottles, with light bites, in Tribeca.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/verve-wines-classics-for-the-holidays-mini-grand-tasting-tickets-2004789874482">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-23" data-name="Collage Club: Winter Solstice Vision Boards">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/3wdq9hhf">Collage Club: Winter Solstice Vision Boards</a></h3>
+<div class="meta">7:00 PM · 20 Grand Ave, Fort Greene · 25</div>
+<p>Cut, paste and vision-board your way into the solstice at RecCreate&#x27;s magazine-collage club in Clinton Hill.</p>
+<a class="tickets" href="https://luma.com/3wdq9hhf">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tech</h2>
+
+<article class="event" id="event-24" data-name="Queens Tech Night 2026">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/queens-tech-night-2026-tickets-2003770431300">Queens Tech Night 2026</a></h3>
+<div class="meta">6:00 PM · Culture Lab LIC, Long Island City-Hunters Point · Free</div>
+<p>Queens Tech Night at Culture Lab LIC, keynoted by Wirecutter&#x27;s Jason Chen — free, and it always sells out.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/queens-tech-night-2026-tickets-2003770431300">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-25" data-name="Not Your Mother’s Mahjong 12/16: Merry Mahjmas 🎄🎅">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/nymm-6v5q">Not Your Mother’s Mahjong 12/16: Merry Mahjmas 🎄🎅</a></h3>
+<div class="meta">6:30 PM · Birdie&#x27;s Sporting Club, Williamsburg</div>
+<p>Not Your Mother&#x27;s Mahjong, Merry Mahjmas edition: tiles, dinner and giveaways at Birdie&#x27;s in Williamsburg.</p>
+<a class="tickets" href="https://luma.com/nymm-6v5q">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-26" data-name="Velvet Brooklyn Psychic Night Wed Dec 16th">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/velvet-brooklyn-psychic-night-wed-dec-16th-tickets-2001896068029">Velvet Brooklyn Psychic Night Wed Dec 16th</a></h3>
+<div class="meta">7:00 PM · Velvet Brooklyn, Williamsburg · Free</div>
+<p>Psychic Night at Velvet Brooklyn: tarot, palm, crystal-ball and purse readings with craft cocktails. Free to enter.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/velvet-brooklyn-psychic-night-wed-dec-16th-tickets-2001896068029">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-27" data-name="Hogwarts Flow, Muggles Welcome - Charity Yoga for Trans Youth (Park Slope)">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/mpe64c0k">Hogwarts Flow, Muggles Welcome - Charity Yoga for Trans Youth (Park Slope)</a></h3>
+<div class="meta">6:30 PM · ShapeShifter Lab, Park Slope · 15</div>
+<p>Hogwarts Flow: all-levels vinyasa to the Harry Potter scores, proceeds to The Trevor Project, in Park Slope.</p>
+<a class="tickets" href="https://luma.com/mpe64c0k">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-28" data-name="Brooklyn Nets v. Dallas Mavericks">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/brooklyn-nets-v-dallas-mavericks-brooklyn-new-york-12-16-2026/event/300064FBC4DD4AB7">Brooklyn Nets v. Dallas Mavericks</a></h3>
+<div class="meta">7:30 PM · Barclays Center, Park Slope</div>
+<p>The Nets host Dallas at Barclays — a Wednesday-night NBA game in downtown Brooklyn.</p>
+<a class="tickets" href="https://www.ticketmaster.com/brooklyn-nets-v-dallas-mavericks-brooklyn-new-york-12-16-2026/event/300064FBC4DD4AB7">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-16";
+const NAMES = ["Goin' Local 80: Lenny Kaye, Friends and Family", "A New York Evening with Sara Bareilles", "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"", "Chris Botti", "Otracami, Mina Walker, h pruz", "S.E.M. Ensemble Winter Concert @ Paula Cooper Gallery", "Good Eggs ft: Mark Normand, Ian Lara, Gary Vider, Jilberto Soto, Matt Ruby, Laura Peek", "The Christmas Song Parody Competition", "Invisible Architecture: An Evening of Comedy with Charlie Flynn", "Pitch Roast Live Dune", "BILT SHOW", "Oh, Mary!", "The Moth StorySLAM", "The Nutcracker Variations, performed by Continuum Contemporary Ballet", "Jurassic Park", "The Muppet Christmas Carol", "Carol", "Andrew Coe with Paul Freedman | American Bread: A History", "The Atlantic: 50 Unforgettable Love Stories", "Arthur Sze Craft Talk: On Translating Chinese Poetry", "PhDs & Pints: How AI Can Turn An Idea Into A Successful Business", "December 16: A Table For Bangladesh", "Verve Wine's 'Classics for the Holidays' Mini Grand Tasting", "Collage Club: Winter Solstice Vision Boards", "Queens Tech Night 2026", "Not Your Mother\u2019s Mahjong 12/16: Merry Mahjmas \ud83c\udf84\ud83c\udf85", "Velvet Brooklyn Psychic Night Wed Dec 16th", "Hogwarts Flow, Muggles Welcome - Charity Yoga for Trans Youth (Park Slope)", "Brooklyn Nets v. Dallas Mavericks"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
