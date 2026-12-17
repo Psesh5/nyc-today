@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Thursday, December 17</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Thursday, December 17</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-17.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Ms. Lauryn Hill &amp; Wyclef Jean: 30 Years of Fugees&#x27; The Score">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/ms-lauryn-hill-wyclef-jean-30-brooklyn-new-york-12-17-2026/event/3000656F9F7343A9">Ms. Lauryn Hill &amp; Wyclef Jean: 30 Years of Fugees&#x27; The Score</a></h3>
+<div class="meta">8:00 PM · Barclays Center, Park Slope</div>
+<p>Lauryn Hill and Wyclef Jean mark 30 years of The Score at Barclays — the night&#x27;s big-room headline.</p>
+<a class="tickets" href="https://www.ticketmaster.com/ms-lauryn-hill-wyclef-jean-30-brooklyn-new-york-12-17-2026/event/3000656F9F7343A9">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Thee Sinseers: Love Stories Tour">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/thee-sinseers-love-stories-tour-new-york-new-york-12-17-2026/event/00006505CBB268BE">Thee Sinseers: Love Stories Tour</a></h3>
+<div class="meta">7:00 PM · Bowery Ballroom, Lower East Side</div>
+<p>East LA soul revivalists Thee Sinseers bring their Love Stories tour to Bowery Ballroom, with Taylor Williams.</p>
+<a class="tickets" href="https://www.ticketmaster.com/thee-sinseers-love-stories-tour-new-york-new-york-12-17-2026/event/00006505CBB268BE">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="A Very Mercury Christmas - 20th Anniversary show! Featuring Yule Dogs">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/a-very-mercury-christmas-20th-anniversary-new-york-new-york-12-17-2026/event/00006557BF5DC598">A Very Mercury Christmas - 20th Anniversary show! Featuring Yule Dogs</a></h3>
+<div class="meta">6:30 PM · Mercury Lounge, Lower East Side</div>
+<p>Mercury Lounge&#x27;s 20th annual Very Mercury Christmas, Yule Dogs and friends, $15 advance / $18 day of.</p>
+<a class="tickets" href="https://www.ticketmaster.com/a-very-mercury-christmas-20th-anniversary-new-york-new-york-12-17-2026/event/00006557BF5DC598">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Reverend Baron, John Andrews and the Yawns">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/reverend-baron-john-andrews-and-the-yawns-tickets-2004310948000">Reverend Baron, John Andrews and the Yawns</a></h3>
+<div class="meta">7:00 PM · Elsewhere - Zone One, East Williamsburg · $25.24</div>
+<p>Indie bill in Elsewhere&#x27;s Zone One: Reverend Baron with John Andrews and the Yawns.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/reverend-baron-john-andrews-and-the-yawns-tickets-2004310948000">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-4" data-name="Robby Hoffman: Live Special Taping">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/robby-hoffman-live-special-taping-new-york-new-york-12-17-2026/event/0300654AD9ED28A0">Robby Hoffman: Live Special Taping</a></h3>
+<div class="meta">7:00 PM · Town Hall, Midtown-Times Square</div>
+<p>Robby Hoffman tapes her special live at Town Hall — arrive early, latecomers may not be seated.</p>
+<a class="tickets" href="https://www.ticketmaster.com/robby-hoffman-live-special-taping-new-york-new-york-12-17-2026/event/0300654AD9ED28A0">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Don&#x27;t Stop I&#x27;m About to Jazz">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/dont-stop-im-about-to-jazz-brooklyn-new-york-12-17-2026/event/3000655250ECA6BD">Don&#x27;t Stop I&#x27;m About to Jazz</a></h3>
+<div class="meta">7:30 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Stand-up sets performed over a live jazz band at The Bell House, hosted by Rose Kelso and JD Roberson.</p>
+<a class="tickets" href="https://www.ticketmaster.com/dont-stop-im-about-to-jazz-brooklyn-new-york-12-17-2026/event/3000655250ECA6BD">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="A Christmas Carol &amp; The Nightmare Before Christmas Entirely From Memory">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/a-christmas-carol-the-nightmare-before-christmas-entirely-from-memory-tickets-2004750386372">A Christmas Carol &amp; The Nightmare Before Christmas Entirely From Memory</a></h3>
+<div class="meta">8:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $14.86</div>
+<p>Comics recreate A Christmas Carol, then veer into The Nightmare Before Christmas — entirely from memory, wigs included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/a-christmas-carol-the-nightmare-before-christmas-entirely-from-memory-tickets-2004750386372">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Caitlin Cook: Mooreeffoc">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/caitlin-cook-mooreeffoc-tickets-2005970737475">Caitlin Cook: Mooreeffoc</a></h3>
+<div class="meta">7:30 PM · Union Hall, Park Slope · $19.26</div>
+<p>Caitlin Cook&#x27;s new musical-comedy hour Mooreeffoc, on archaic words and oddities, with A.J. Holmes opening.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/caitlin-cook-mooreeffoc-tickets-2005970737475">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-8" data-name="George Balanchine&#x27;s The Nutcracker">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZe-0">George Balanchine&#x27;s The Nutcracker</a></h3>
+<div class="meta">7:00 PM · David H. Koch Theater, Upper West Side-Lincoln Square</div>
+<p>Balanchine&#x27;s Nutcracker at Lincoln Center — the classic, done properly.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZe-0">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AA7yQo">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">7:30 PM · New York City Center, Hell&#x27;s Kitchen</div>
+<p>Alvin Ailey American Dance Theater&#x27;s City Center season continues tonight.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AA7yQo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Holidelic - Ages 18+">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AA7v4a">Holidelic - Ages 18+</a></h3>
+<div class="meta">8:00 PM · Racket NYC, Chelsea-Hudson Yards</div>
+<p>Adults-only holiday cabaret chaos at Racket NYC.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AA7v4a">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/17/a-christmas-carol-at-the-merchants-house">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">7:00 PM · Merchant&#x27;s House Museum, Greenwich Village · 50</div>
+<p>Dickens himself (as portrayed) tells A Christmas Carol by candlelight in the 1832 Merchant&#x27;s House parlor; $50-$130.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/17/a-christmas-carol-at-the-merchants-house">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-12" data-name="Scarface [35mm]">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000203-scarface-35mm/">Scarface [35mm]</a></h3>
+<div class="meta">6:30 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>De Palma&#x27;s Scarface on 35mm at Metrograph — loud, quotable, unmissable on film.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000203-scarface-35mm/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Millennium Mambo">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001804-millennium-mambo/">Millennium Mambo</a></h3>
+<div class="meta">9:45 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Hou Hsiao-hsien&#x27;s neon Taipei drift, Millennium Mambo, late at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001804-millennium-mambo/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Film at The Africa Center presents &#x27;Samba Traore&#x27;">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/film-at-the-africa-center-presents-samba-traore-tickets-2005691416017">Film at The Africa Center presents &#x27;Samba Traore&#x27;</a></h3>
+<div class="meta">7:00 PM · The Africa Center, East Harlem (South) · Free</div>
+<p>Free screening of Idrissa Ouédraogo&#x27;s Samba Traoré with the African Film Festival at The Africa Center.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/film-at-the-africa-center-presents-samba-traore-tickets-2005691416017">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-15" data-name="Eugene Hutz + Kelly Cutrone: Lost Innocent World">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/eugene-hutz-kelly-cutrone-lost-innocent-world-tickets-2004396521954">Eugene Hutz + Kelly Cutrone: Lost Innocent World</a></h3>
+<div class="meta">7:00 PM · Strand Bookstore, Greenwich Village · $13.62</div>
+<p>Gogol Bordello&#x27;s Eugene Hutz talks Lost Innocent World with Kelly Cutrone in Strand&#x27;s Rare Book Room.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/eugene-hutz-kelly-cutrone-lost-innocent-world-tickets-2004396521954">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Late Night Science: The Social (Neural) Network">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/late-night-science-the-social-neural-network-tickets-2006068447729">Late Night Science: The Social (Neural) Network</a></h3>
+<div class="meta">7:00 PM · Columbia&#x27;s Jerome L. Greene Science Center, Manhattanville-West Harlem · Free</div>
+<p>Free Columbia lab night: neural networks talk, lab tour, and pizza at the Zuckerman Institute.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/late-night-science-the-social-neural-network-tickets-2006068447729">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Lyricist Lounge Presents Origin Stories feat. Lord Finesse &amp; Diamond D">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://partiful.com/e/K7V0dqwNhF1DOo9weZ31">Lyricist Lounge Presents Origin Stories feat. Lord Finesse &amp; Diamond D</a></h3>
+<div class="meta">7:00 PM · David Rubenstein Atrium at Lincoln Center, Upper West Side-Lincoln Square · Free</div>
+<p>Free Lincoln Center conversation marking 35 years of Lyricist Lounge, with D.I.T.C. legends Lord Finesse and Diamond D.</p>
+<a class="tickets" href="https://partiful.com/e/K7V0dqwNhF1DOo9weZ31">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-18" data-name="Car Orai: A Whisky Grand Tour">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/itw2cw69">Car Orai: A Whisky Grand Tour</a></h3>
+<div class="meta">7:00 PM · car part time, East Williamsburg · $38</div>
+<p>Four whiskies from four countries, each paired with a bite, a record, and a car, inside Williamsburg&#x27;s Car Part Time.</p>
+<a class="tickets" href="https://luma.com/itw2cw69">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="PSYCA Mycelial Community Dinner">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/psycamycelium">PSYCA Mycelial Community Dinner</a></h3>
+<div class="meta">6:00 PM · Caravan Of Dreams, East Village · $35</div>
+<p>A community dinner for founders, clinicians, artists and explorers around one mycelial table at Caravan of Dreams.</p>
+<a class="tickets" href="https://luma.com/psycamycelium">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-20" data-name="House of Yes XMAS SPECTACULAR!">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/house-of-yes-xmas-spectacular-tickets-2005991285936">House of Yes XMAS SPECTACULAR!</a></h3>
+<div class="meta">6:30 PM · House of Yes, Bushwick (West) · $40.46</div>
+<p>House of Yes&#x27;s 14th Xmas Spectacular: drag, aerial, outrageous costumes — wear something sparkly.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/house-of-yes-xmas-spectacular-tickets-2005991285936">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="ComiX Jam!">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/comix-jam-tickets-2000644381200">ComiX Jam!</a></h3>
+<div class="meta">7:00 PM · Anyone Comics, Crown Heights (South) · $12.51</div>
+<p>Indie comics creators jam on their projects at Anyone Comics; bring yours or just hang.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/comix-jam-tickets-2000644381200">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Museum Mixer • December 2026">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://societyillustrators.org/event/museum-mixer-12-17-2026/">Museum Mixer • December 2026</a></h3>
+<div class="meta">5:00 PM · Society of Illustrators, Upper East Side · Free</div>
+<p>Hand find: Society of Illustrators opens all three exhibitions free after work, with live music and mulled wine at The 128 Bar.</p>
+<a class="tickets" href="https://societyillustrators.org/event/museum-mixer-12-17-2026/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-23" data-name="Public Craft Night Mondays and Thursdays!">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098751993">Public Craft Night Mondays and Thursdays!</a></h3>
+<div class="meta">6:30 PM · NYC Resistor, Downtown Brooklyn-DUMBO-Boerum Hill · Free</div>
+<p>Free open craft night at NYC Resistor — bring a project, use the hackerspace, meet makers.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098751993">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tech</h2>
+
+<article class="event" id="event-24" data-name="raid 11: talks on research, ai, and design">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/0dl9vahk">raid 11: talks on research, ai, and design</a></h3>
+<div class="meta">6:30 PM · Flatiron District, Chelsea-Hudson Yards · Free</div>
+<p>raid&#x27;s 11th night of research, AI and design talks — free, approval required, one spot was left this morning.</p>
+<a class="tickets" href="https://luma.com/0dl9vahk">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-25" data-name="Shab-e Yalda with Ayandeh">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/tgot6n1u">Shab-e Yalda with Ayandeh</a></h3>
+<div class="meta">7:00 PM · Poetica Coffee, Williamsburg · Free</div>
+<p>Early Shab-e Yalda solstice celebration with Ayandeh at Poetica Coffee; $20 suggested donation, tea served.</p>
+<a class="tickets" href="https://luma.com/tgot6n1u">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-26" data-name="Thursday Trivia Night!">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/4u96doh8">Thursday Trivia Night!</a></h3>
+<div class="meta">6:30 PM · Boris &amp; Horton, East Village · Free</div>
+<p>Free trivia at Boris &amp; Horton, the East Village dog cafe — bring your smartest people (and dogs).</p>
+<a class="tickets" href="https://luma.com/4u96doh8">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-17";
+const NAMES = ["Ms. Lauryn Hill & Wyclef Jean: 30 Years of Fugees' The Score", "Thee Sinseers: Love Stories Tour", "A Very Mercury Christmas - 20th Anniversary show! Featuring Yule Dogs", "Reverend Baron, John Andrews and the Yawns", "Robby Hoffman: Live Special Taping", "Don't Stop I'm About to Jazz", "A Christmas Carol & The Nightmare Before Christmas Entirely From Memory", "Caitlin Cook: Mooreeffoc", "George Balanchine's The Nutcracker", "Alvin Ailey Dance Theater", "Holidelic - Ages 18+", "A Christmas Carol at the Merchant's House", "Scarface [35mm]", "Millennium Mambo", "Film at The Africa Center presents 'Samba Traore'", "Eugene Hutz + Kelly Cutrone: Lost Innocent World", "Late Night Science: The Social (Neural) Network", "Lyricist Lounge Presents Origin Stories feat. Lord Finesse & Diamond D", "Car Orai: A Whisky Grand Tour", "PSYCA Mycelial Community Dinner", "House of Yes XMAS SPECTACULAR!", "ComiX Jam!", "Museum Mixer \u2022 December 2026", "Public Craft Night Mondays and Thursdays!", "raid 11: talks on research, ai, and design", "Shab-e Yalda with Ayandeh", "Thursday Trivia Night!"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
