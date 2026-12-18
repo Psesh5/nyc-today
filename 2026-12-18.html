@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Friday, December 18</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Friday, December 18</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-18.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Fcukers">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/fcukers-brooklyn-new-york-12-18-2026/event/000065450681D65F">Fcukers</a></h3>
+<div class="meta">8:00 PM · Brooklyn Paramount, Fort Greene</div>
+<p>NYC dance duo Fcukers headline Brooklyn Paramount — doors 8pm, show 9pm, peak Friday energy.</p>
+<a class="tickets" href="https://www.ticketmaster.com/fcukers-brooklyn-new-york-12-18-2026/event/000065450681D65F">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Lord Huron">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZPF3">Lord Huron</a></h3>
+<div class="meta">8:00 PM · Kings Theatre, Flatbush</div>
+<p>Lord Huron bring their cinematic folk-rock to the gorgeous Kings Theatre for a Friday night headline set.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZPF3">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="David DeJesus and the Boptet - Celebrating Charlie Parker">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/david-dejesus-and-the-boptet-birdland-theater-tickets/14447684">David DeJesus and the Boptet - Celebrating Charlie Parker</a></h3>
+<div class="meta">7:00 PM · Birdland Theater, Hell&#x27;s Kitchen · $35.46</div>
+<p>Saxophonist David DeJesus and the Boptet celebrate Charlie Parker with new arrangements from their record Lovebird.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/david-dejesus-and-the-boptet-birdland-theater-tickets/14447684">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Concert">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZwbM">New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Concert</a></h3>
+<div class="meta">7:30 PM · David Geffen Hall, Upper West Side-Lincoln Square</div>
+<p>The Phil plays John Williams&#x27; score live to Harry Potter and the Sorcerer&#x27;s Stone at David Geffen Hall.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZwbM">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Spencer Zahn and friends play Vince Guaraldi&#x27;s &#x27;A Charlie Brown Christmas&#x27; [Early Show]">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://dice.fm/event/6aea21458723ec000177c929">Spencer Zahn and friends play Vince Guaraldi&#x27;s &#x27;A Charlie Brown Christmas&#x27; [Early Show]</a></h3>
+<div class="meta">6:30 PM · Public Records, Gowanus · $28.84</div>
+<p>Hand find: Spencer Zahn and friends play Guaraldi&#x27;s Charlie Brown Christmas score in Public Records&#x27; Atrium — early show, 21+.</p>
+<a class="tickets" href="https://dice.fm/event/6aea21458723ec000177c929">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="The Slackers: Slackfest East Holiday Show w/ The Bandulus + Ratas En Zelo">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://lpr.com/lpr_events/slackerslpr26/">The Slackers: Slackfest East Holiday Show w/ The Bandulus + Ratas En Zelo</a></h3>
+<div class="meta">6:30 PM · Le Poisson Rouge, Greenwich Village · 30</div>
+<p>Hand find: NYC ska legends The Slackers throw their Slackfest East holiday show at LPR with The Bandulus and Ratas En Zelo.</p>
+<a class="tickets" href="https://lpr.com/lpr_events/slackerslpr26/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-6" data-name="SubwayTakes Live! with Kareem Rahma">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/subwaytakes-live-with-kareem-rahma-brooklyn-improv-the-main-room-tickets/15057533">SubwayTakes Live! with Kareem Rahma</a></h3>
+<div class="meta">7:00 PM · Brooklyn Improv (The Main Room), Williamsburg</div>
+<p>Kareem Rahma takes SubwayTakes live — hot takes, a panel of comics, and a chance to defend your own.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/subwaytakes-live-with-kareem-rahma-brooklyn-improv-the-main-room-tickets/15057533">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Jacqueline Novak: &quot;The Spirit of Christmas&quot;">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/jacqueline-novak-the-spirit-of-christmas-brooklyn-new-york-12-18-2026/event/3000657EEF6E7BB1">Jacqueline Novak: &quot;The Spirit of Christmas&quot;</a></h3>
+<div class="meta">7:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Jacqueline Novak does a Christmas show at The Bell House, which is exactly as delightfully unhinged as it sounds.</p>
+<a class="tickets" href="https://www.ticketmaster.com/jacqueline-novak-the-spirit-of-christmas-brooklyn-new-york-12-18-2026/event/3000657EEF6E7BB1">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Matt Rogers: THIS TIME IT&#x27;S *REALLY* CHRISTMAS Tour">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/matt-rogers-this-time-its-really-new-york-new-york-12-18-2026/event/00006523FFC7C2A7">Matt Rogers: THIS TIME IT&#x27;S *REALLY* CHRISTMAS Tour</a></h3>
+<div class="meta">8:00 PM · Bowery Ballroom, Lower East Side · $49.5</div>
+<p>Matt Rogers&#x27; Really Christmas tour hits Bowery Ballroom — $49.50 advance, doors 8pm.</p>
+<a class="tickets" href="https://www.ticketmaster.com/matt-rogers-this-time-its-really-new-york-new-york-12-18-2026/event/00006523FFC7C2A7">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Morir Soñando: Holiday Live Podcast &amp; Comedy Show">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/morir-sonando-holiday-live-podcast-comedy-show-tickets-2004976088453">Morir Soñando: Holiday Live Podcast &amp; Comedy Show</a></h3>
+<div class="meta">7:30 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $11.79</div>
+<p>Glorelys Mora and Sasha Merci close out Morir Soñando&#x27;s first year with a holiday live podcast and comedy night.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/morir-sonando-holiday-live-podcast-comedy-show-tickets-2004976088453">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-10" data-name="The Curious Case of Benjamin Button">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAkkos">The Curious Case of Benjamin Button</a></h3>
+<div class="meta">7:00 PM · Public Theater - Newman Theater, East Village</div>
+<p>The folk-musical Benjamin Button at The Public, in its final weekend before closing Dec 20.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAkkos">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Balkan Erotic Epic  Ages 18+">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAN4Z">Balkan Erotic Epic  Ages 18+</a></h3>
+<div class="meta">7:00 PM · Park Avenue Armory, Upper East Side-Lenox Hill-Roosevelt Island</div>
+<p>Marina Abramović&#x27;s Balkan Erotic Epic at Park Avenue Armory — monumental, 18+, and unlike anything else on tonight.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAN4Z">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Imitation of Life (Appropriate for ages 12 and up)">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAzF8">Imitation of Life (Appropriate for ages 12 and up)</a></h3>
+<div class="meta">7:30 PM · The Griffin Theater - The Shed, Chelsea-Hudson Yards</div>
+<p>Lynn Nottage and John Legend&#x27;s new musical Imitation of Life at The Shed, starring Adrienne Warren.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAzF8">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-13" data-name="Forbidden Planet">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999002434-forbidden-planet/">Forbidden Planet</a></h3>
+<div class="meta">8:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Robby the Robot on the big screen: 1956&#x27;s Forbidden Planet in CinemaScope at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999002434-forbidden-planet/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Tokyo Godfathers">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/tokyo-godfathers/">Tokyo Godfathers</a></h3>
+<div class="meta">11:45 PM · IFC Center, Greenwich Village</div>
+<p>Satoshi Kon&#x27;s Tokyo Godfathers, the Christmas Eve animated classic, late-night at IFC Center.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/tokyo-godfathers/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Dune: Part Three">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/williamsburg/movies/dune-part-three/">Dune: Part Three</a></h3>
+<div class="meta">6:00 PM · Nitehawk Cinema Williamsburg, Williamsburg · 18</div>
+<p>Dune: Part Three at Nitehawk Williamsburg — dinner, drinks, and Paul Atreides as ruthless emperor.</p>
+<a class="tickets" href="https://nitehawkcinema.com/williamsburg/movies/dune-part-three/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-16" data-name="Black Wander: Camille T. Dungy &amp; Patricia Spears Jones LIVE">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/black-wander-camille-t-dungy-patricia-spears-jones-live-tickets-2005057405675">Black Wander: Camille T. Dungy &amp; Patricia Spears Jones LIVE</a></h3>
+<div class="meta">6:00 PM · Recess, Fort Greene · Free</div>
+<p>Camille T. Dungy and Patricia Spears Jones read from Black Nature at Recess in Fort Greene — free.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/black-wander-camille-t-dungy-patricia-spears-jones-live-tickets-2005057405675">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-17" data-name="Most Decadent HOLIDAY Cheese and Wine Tasting">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/most-decadent-holiday-cheese-and-wine-tasting-tickets-2001001002865">Most Decadent HOLIDAY Cheese and Wine Tasting</a></h3>
+<div class="meta">6:30 PM · Murray&#x27;s Cheese Shop, West Village · $140.14</div>
+<p>Murray&#x27;s most decadent tasting: Champagne, foie gras, caviar, truffles and holiday-only cheeses.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/most-decadent-holiday-cheese-and-wine-tasting-tickets-2001001002865">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-18" data-name="Hands-On: Pasta Alla Carbonara (Date Night Edition)">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/hands-on-pasta-alla-carbonara-date-night-edition-tickets-2003486979488">Hands-On: Pasta Alla Carbonara (Date Night Edition)</a></h3>
+<div class="meta">6:00 PM · Eataly NYC Downtown, Financial District-Battery Park City · $118.02</div>
+<p>Make fresh pasta from scratch at Eataly Downtown, then eat carbonara with antipasto, prosecco and wine.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/hands-on-pasta-alla-carbonara-date-night-edition-tickets-2003486979488">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Popping Bubbles Bootcamp with Lucky Kernan">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/popping-bubbles-bootcamp-with-lucky-kernan-tickets-1990511364073">Popping Bubbles Bootcamp with Lucky Kernan</a></h3>
+<div class="meta">6:00 PM · UrbanGlass, Fort Greene · 125</div>
+<p>Glassblowing drills at UrbanGlass: pop bubble after bubble to build real hot-shop muscle memory.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/popping-bubbles-bootcamp-with-lucky-kernan-tickets-1990511364073">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="holiday cards w/ @daydreammmers">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/iodns3yn">holiday cards w/ @daydreammmers</a></h3>
+<div class="meta">6:30 PM · haricot vert&#x27;s dreamworld, Williamsburg · 28</div>
+<p>Collage keepsake holiday cards from vintage magazines and ephemera at haricot vert&#x27;s dreamworld in Williamsburg.</p>
+<a class="tickets" href="https://luma.com/iodns3yn">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tech</h2>
+
+<article class="event" id="event-19" data-name="Holiday Tech Happy Hour by Startup Grind">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/rae1x2o6">Holiday Tech Happy Hour by Startup Grind</a></h3>
+<div class="meta">5:00 PM · Time Out Market Union Square, East Village · Free</div>
+<p>Startup Grind&#x27;s no-pitch holiday happy hour for founders and tech folks at Time Out Market Union Square — free.</p>
+<a class="tickets" href="https://luma.com/rae1x2o6">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Pseudonymous Identities with Tails OS">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/pseudonymous-identities-with-tails-os-tickets-2005670447299">Pseudonymous Identities with Tails OS</a></h3>
+<div class="meta">7:00 PM · NYC Resistor, Downtown Brooklyn-DUMBO-Boerum Hill · 75</div>
+<p>Hands-on Tails OS workshop at NYC Resistor: build a USB drive for a separate, private online identity.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/pseudonymous-identities-with-tails-os-tickets-2005670447299">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-21" data-name="2026 Wrapped: End of Year Community Celebration">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/gxt6q6p6">2026 Wrapped: End of Year Community Celebration</a></h3>
+<div class="meta">6:30 PM · Fabrik NYC, Tribeca-Civic Center · 15</div>
+<p>A cozy year-end reset at Fabrik: guided movement, journaling, accomplishment boards and cake.</p>
+<a class="tickets" href="https://luma.com/gxt6q6p6">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Brooklyn Book Club: Read your book and then meet some people! BYO Book!">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-tickets-1996345147075">Brooklyn Book Club: Read your book and then meet some people! BYO Book!</a></h3>
+<div class="meta">6:00 PM · The Tiny Cupboard, Bushwick (East) · Free</div>
+<p>Bring a book to The Tiny Cupboard, read quietly, then meet fellow readers — free with a food or drink purchase.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-tickets-1996345147075">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-25" data-name="Sweetwater Volume 2: A Black Drag Show">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/ablackdragshow">Sweetwater Volume 2: A Black Drag Show</a></h3>
+<div class="meta">7:00 PM · Gladys Books &amp; Wine, Bedford-Stuyvesant (East) · 20</div>
+<p>Sweetwater Vol. 2: a Black drag show in the downstairs wine lounge at Gladys Books &amp; Wine, hosted by Siren.</p>
+<a class="tickets" href="https://luma.com/ablackdragshow">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="House of Yes XMAS SPECTACULAR!">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://link.dice.fm/U87de6f3ca14">House of Yes XMAS SPECTACULAR!</a></h3>
+<div class="meta">6:30 PM · House of Yes, Bushwick · $65.44</div>
+<p>Hand find: the 14th annual, spiritually unhinged Xmas Spectacular — drag royalty, aerial angels and dance-floor demons, 21+.</p>
+<a class="tickets" href="https://link.dice.fm/U87de6f3ca14">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-27" data-name="Brooklyn Nets v. Orlando Magic (80s Night)">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/brooklyn-nets-v-orlando-magic-80s-brooklyn-new-york-12-18-2026/event/300064FBC4E44AB9">Brooklyn Nets v. Orlando Magic (80s Night)</a></h3>
+<div class="meta">7:30 PM · Barclays Center, Park Slope</div>
+<p>Nets host Orlando for 80s Night at Barclays, with a Buck Williams bobblehead for the first 5,000 fans.</p>
+<a class="tickets" href="https://www.ticketmaster.com/brooklyn-nets-v-orlando-magic-80s-brooklyn-new-york-12-18-2026/event/300064FBC4E44AB9">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-28" data-name="Jugnoo Game Night">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/y1voo75g">Jugnoo Game Night</a></h3>
+<div class="meta">7:00 PM · Windsor Terrace, Prospect Park · 12</div>
+<p>Cards, board games and a matcha or coffee included — half your ticket funds HCI Gaza food aid.</p>
+<a class="tickets" href="https://luma.com/y1voo75g">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-18";
+const NAMES = ["Fcukers", "Lord Huron", "David DeJesus and the Boptet - Celebrating Charlie Parker", "New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Concert", "Spencer Zahn and friends play Vince Guaraldi's 'A Charlie Brown Christmas' [Early Show]", "The Slackers: Slackfest East Holiday Show w/ The Bandulus + Ratas En Zelo", "SubwayTakes Live! with Kareem Rahma", "Jacqueline Novak: \"The Spirit of Christmas\"", "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour", "Morir So\u00f1ando: Holiday Live Podcast & Comedy Show", "The Curious Case of Benjamin Button", "Balkan Erotic Epic  Ages 18+", "Imitation of Life (Appropriate for ages 12 and up)", "Forbidden Planet", "Tokyo Godfathers", "Dune: Part Three", "Black Wander: Camille T. Dungy & Patricia Spears Jones LIVE", "Most Decadent HOLIDAY Cheese and Wine Tasting", "Hands-On: Pasta Alla Carbonara (Date Night Edition)", "Holiday Tech Happy Hour by Startup Grind", "Pseudonymous Identities with Tails OS", "2026 Wrapped: End of Year Community Celebration", "Brooklyn Book Club: Read your book and then meet some people! BYO Book!", "Popping Bubbles Bootcamp with Lucky Kernan", "holiday cards w/ @daydreammmers", "Sweetwater Volume 2: A Black Drag Show", "House of Yes XMAS SPECTACULAR!", "Brooklyn Nets v. Orlando Magic (80s Night)", "Jugnoo Game Night"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

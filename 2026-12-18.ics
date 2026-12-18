@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261218-0@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T200000
+DTEND;TZID=America/New_York:20261218T220000
+SUMMARY:Fcukers
+LOCATION:Brooklyn Paramount\, Fort Greene
+DESCRIPTION:NYC dance duo Fcukers headline Brooklyn Paramount — doors 8pm
+ 
+\, show 9pm\, peak Friday energy. Tickets & info: https://www.ticketmaster.
+ 
+com/fcukers-brooklyn-new-york-12-18-2026/event/000065450681D65F
+URL:https://www.ticketmaster.com/fcukers-brooklyn-new-york-12-18-2026/event
+ 
+/000065450681D65F
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-1@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T200000
+DTEND;TZID=America/New_York:20261218T220000
+SUMMARY:Lord Huron
+LOCATION:Kings Theatre\, Flatbush
+DESCRIPTION:Lord Huron bring their cinematic folk-rock to the gorgeous King
+ 
+s Theatre for a Friday night headline set. Tickets & info: https://www.tick
+ 
+etmaster.com/event/Z7r9jZ1AAZPF3
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZPF3
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-2@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:David DeJesus and the Boptet - Celebrating Charlie Parker
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:Saxophonist David DeJesus and the Boptet celebrate Charlie Park
+ 
+er with new arrangements from their record Lovebird. Tickets & info: https:
+ 
+//www.ticketweb.com/event/david-dejesus-and-the-boptet-birdland-theater-tic
+ 
+kets/14447684
+URL:https://www.ticketweb.com/event/david-dejesus-and-the-boptet-birdland-t
+ 
+heater-tickets/14447684
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-3@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T193000
+DTEND;TZID=America/New_York:20261218T213000
+SUMMARY:New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Co
+ 
+ncert
+LOCATION:David Geffen Hall\, Upper West Side-Lincoln Square
+DESCRIPTION:The Phil plays John Williams' score live to Harry Potter and th
+ 
+e Sorcerer's Stone at David Geffen Hall. Tickets & info: https://www.ticket
+ 
+master.com/event/Z7r9jZ1AAZwbM
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZwbM
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-4@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:Spencer Zahn and friends play Vince Guaraldi's 'A Charlie Brown Chr
+ 
+istmas' [Early Show]
+LOCATION:Public Records\, Gowanus
+DESCRIPTION:Hand find: Spencer Zahn and friends play Guaraldi's Charlie Bro
+ 
+wn Christmas score in Public Records' Atrium — early show\, 21+. Tickets 
+ 
+& info: https://dice.fm/event/6aea21458723ec000177c929
+URL:https://dice.fm/event/6aea21458723ec000177c929
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-5@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:The Slackers: Slackfest East Holiday Show w/ The Bandulus + Ratas E
+ 
+n Zelo
+LOCATION:Le Poisson Rouge\, Greenwich Village
+DESCRIPTION:Hand find: NYC ska legends The Slackers throw their Slackfest E
+ 
+ast holiday show at LPR with The Bandulus and Ratas En Zelo. Tickets & info
+ 
+: https://lpr.com/lpr_events/slackerslpr26/
+URL:https://lpr.com/lpr_events/slackerslpr26/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-6@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:SubwayTakes Live! with Kareem Rahma
+LOCATION:Brooklyn Improv (The Main Room)\, Williamsburg
+DESCRIPTION:Kareem Rahma takes SubwayTakes live — hot takes\, a panel of 
+ 
+comics\, and a chance to defend your own. Tickets & info: https://www.ticke
+ 
+tweb.com/event/subwaytakes-live-with-kareem-rahma-brooklyn-improv-the-main-
+ 
+room-tickets/15057533
+URL:https://www.ticketweb.com/event/subwaytakes-live-with-kareem-rahma-broo
+ 
+klyn-improv-the-main-room-tickets/15057533
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-7@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:Jacqueline Novak: "The Spirit of Christmas"
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Jacqueline Novak does a Christmas show at The Bell House\, whic
+ 
+h is exactly as delightfully unhinged as it sounds. Tickets & info: https:/
+ 
+/www.ticketmaster.com/jacqueline-novak-the-spirit-of-christmas-brooklyn-new
+ 
+-york-12-18-2026/event/3000657EEF6E7BB1
+URL:https://www.ticketmaster.com/jacqueline-novak-the-spirit-of-christmas-b
+ 
+rooklyn-new-york-12-18-2026/event/3000657EEF6E7BB1
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-8@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T200000
+DTEND;TZID=America/New_York:20261218T220000
+SUMMARY:Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:Matt Rogers' Really Christmas tour hits Bowery Ballroom — $49
+ 
+.50 advance\, doors 8pm. Tickets & info: https://www.ticketmaster.com/matt-
+ 
+rogers-this-time-its-really-new-york-new-york-12-18-2026/event/00006523FFC7
+ 
+C2A7
+URL:https://www.ticketmaster.com/matt-rogers-this-time-its-really-new-york-
+ 
+new-york-12-18-2026/event/00006523FFC7C2A7
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-9@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T193000
+DTEND;TZID=America/New_York:20261218T213000
+SUMMARY:Morir Soñando: Holiday Live Podcast & Comedy Show
+LOCATION:littlefield\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Glorelys Mora and Sasha Merci close out Morir Soñando's first 
+ 
+year with a holiday live podcast and comedy night. Tickets & info: https://
+ 
+www.eventbrite.com/e/morir-sonando-holiday-live-podcast-comedy-show-tickets
+ 
+-2004976088453
+URL:https://www.eventbrite.com/e/morir-sonando-holiday-live-podcast-comedy-
+ 
+show-tickets-2004976088453
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-10@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:The Curious Case of Benjamin Button
+LOCATION:Public Theater - Newman Theater\, East Village
+DESCRIPTION:The folk-musical Benjamin Button at The Public\, in its final w
+ 
+eekend before closing Dec 20. Tickets & info: https://www.ticketmaster.com/
+ 
+event/Z7r9jZ1AAkkos
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAkkos
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-11@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:Balkan Erotic Epic  Ages 18+
+LOCATION:Park Avenue Armory\, Upper East Side-Lenox Hill-Roosevelt Island
+DESCRIPTION:Marina Abramović's Balkan Erotic Epic at Park Avenue Armory 
+ 
+ monumental\, 18+\, and unlike anything else on tonight. Tickets & info: h
+ 
+ttps://www.ticketmaster.com/event/Z7r9jZ1AAAN4Z
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAN4Z
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-12@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T193000
+DTEND;TZID=America/New_York:20261218T213000
+SUMMARY:Imitation of Life (Appropriate for ages 12 and up)
+LOCATION:The Griffin Theater - The Shed\, Chelsea-Hudson Yards
+DESCRIPTION:Lynn Nottage and John Legend's new musical Imitation of Life at
+ 
+ The Shed\, starring Adrienne Warren. Tickets & info: https://www.ticketmas
+ 
+ter.com/event/Z7r9jZ1AAAzF8
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAzF8
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-13@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T200000
+DTEND;TZID=America/New_York:20261218T220000
+SUMMARY:Forbidden Planet
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Robby the Robot on the big screen: 1956's Forbidden Planet in C
+ 
+inemaScope at Metrograph. Tickets & info: https://metrograph.com/film/99990
+ 
+02434-forbidden-planet/
+URL:https://metrograph.com/film/9999002434-forbidden-planet/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-14@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T234500
+DTEND;TZID=America/New_York:20261219T014500
+SUMMARY:Tokyo Godfathers
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Satoshi Kon's Tokyo Godfathers\, the Christmas Eve animated cla
+ 
+ssic\, late-night at IFC Center. Tickets & info: https://www.ifccenter.com/
+ 
+films/tokyo-godfathers/
+URL:https://www.ifccenter.com/films/tokyo-godfathers/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-15@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Cinema Williamsburg\, Williamsburg
+DESCRIPTION:Dune: Part Three at Nitehawk Williamsburg — dinner\, drinks\,
+ 
+ and Paul Atreides as ruthless emperor. Tickets & info: https://nitehawkcin
+ 
+ema.com/williamsburg/movies/dune-part-three/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-16@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+SUMMARY:Black Wander: Camille T. Dungy & Patricia Spears Jones LIVE
+LOCATION:Recess\, Fort Greene
+DESCRIPTION:Camille T. Dungy and Patricia Spears Jones read from Black Natu
+ 
+re at Recess in Fort Greene — free. Tickets & info: https://www.eventbrit
+ 
+e.com/e/black-wander-camille-t-dungy-patricia-spears-jones-live-tickets-200
+ 
+5057405675
+URL:https://www.eventbrite.com/e/black-wander-camille-t-dungy-patricia-spea
+ 
+rs-jones-live-tickets-2005057405675
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-17@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:Most Decadent HOLIDAY Cheese and Wine Tasting
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Murray's most decadent tasting: Champagne\, foie gras\, caviar\
+ 
+, truffles and holiday-only cheeses. Tickets & info: https://www.eventbrite
+ 
+.com/e/most-decadent-holiday-cheese-and-wine-tasting-tickets-2001001002865
+URL:https://www.eventbrite.com/e/most-decadent-holiday-cheese-and-wine-tast
+ 
+ing-tickets-2001001002865
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-18@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+SUMMARY:Hands-On: Pasta Alla Carbonara (Date Night Edition)
+LOCATION:Eataly NYC Downtown\, Financial District-Battery Park City
+DESCRIPTION:Make fresh pasta from scratch at Eataly Downtown\, then eat car
+ 
+bonara with antipasto\, prosecco and wine. Tickets & info: https://www.even
+ 
+tbrite.com/e/hands-on-pasta-alla-carbonara-date-night-edition-tickets-20034
+ 
+86979488
+URL:https://www.eventbrite.com/e/hands-on-pasta-alla-carbonara-date-night-e
+ 
+dition-tickets-2003486979488
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-19@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:Holiday Tech Happy Hour by Startup Grind
+LOCATION:Time Out Market Union Square\, East Village
+DESCRIPTION:Startup Grind's no-pitch holiday happy hour for founders and te
+ 
+ch folks at Time Out Market Union Square — free. Tickets & info: https://
+ 
+luma.com/rae1x2o6
+URL:https://luma.com/rae1x2o6
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-20@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:Pseudonymous Identities with Tails OS
+LOCATION:NYC Resistor\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:Hands-on Tails OS workshop at NYC Resistor: build a USB drive f
+ 
+or a separate\, private online identity. Tickets & info: https://www.eventb
+ 
+rite.com/e/pseudonymous-identities-with-tails-os-tickets-2005670447299
+URL:https://www.eventbrite.com/e/pseudonymous-identities-with-tails-os-tick
+ 
+ets-2005670447299
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-21@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:2026 Wrapped: End of Year Community Celebration
+LOCATION:Fabrik NYC\, Tribeca-Civic Center
+DESCRIPTION:A cozy year-end reset at Fabrik: guided movement\, journaling\,
+ 
+ accomplishment boards and cake. Tickets & info: https://luma.com/gxt6q6p6
+URL:https://luma.com/gxt6q6p6
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-22@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+SUMMARY:Brooklyn Book Club: Read your book and then meet some people! BYO B
+ 
+ook!
+LOCATION:The Tiny Cupboard\, Bushwick (East)
+DESCRIPTION:Bring a book to The Tiny Cupboard\, read quietly\, then meet fe
+ 
+llow readers — free with a food or drink purchase. Tickets & info: https:
+ 
+//www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some
+ 
+-people-byo-book-tickets-1996345147075
+URL:https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then
+ 
+-meet-some-people-byo-book-tickets-1996345147075
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-23@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+SUMMARY:Popping Bubbles Bootcamp with Lucky Kernan
+LOCATION:UrbanGlass\, Fort Greene
+DESCRIPTION:Glassblowing drills at UrbanGlass: pop bubble after bubble to b
+ 
+uild real hot-shop muscle memory. Tickets & info: https://www.eventbrite.co
+ 
+m/e/popping-bubbles-bootcamp-with-lucky-kernan-tickets-1990511364073
+URL:https://www.eventbrite.com/e/popping-bubbles-bootcamp-with-lucky-kernan
+ 
+-tickets-1990511364073
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-24@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:holiday cards w/ @daydreammmers
+LOCATION:haricot vert's dreamworld\, Williamsburg
+DESCRIPTION:Collage keepsake holiday cards from vintage magazines and ephem
+ 
+era at haricot vert's dreamworld in Williamsburg. Tickets & info: https://l
+ 
+uma.com/iodns3yn
+URL:https://luma.com/iodns3yn
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-25@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:Sweetwater Volume 2: A Black Drag Show
+LOCATION:Gladys Books & Wine\, Bedford-Stuyvesant (East)
+DESCRIPTION:Sweetwater Vol. 2: a Black drag show in the downstairs wine lou
+ 
+nge at Gladys Books & Wine\, hosted by Siren. Tickets & info: https://luma.
+ 
+com/ablackdragshow
+URL:https://luma.com/ablackdragshow
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-26@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:House of Yes XMAS SPECTACULAR!
+LOCATION:House of Yes\, Bushwick
+DESCRIPTION:Hand find: the 14th annual\, spiritually unhinged Xmas Spectacu
+ 
+lar — drag royalty\, aerial angels and dance-floor demons\, 21+. Tickets 
+ 
+& info: https://link.dice.fm/U87de6f3ca14
+URL:https://link.dice.fm/U87de6f3ca14
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-27@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T193000
+DTEND;TZID=America/New_York:20261218T213000
+SUMMARY:Brooklyn Nets v. Orlando Magic (80s Night)
+LOCATION:Barclays Center\, Park Slope
+DESCRIPTION:Nets host Orlando for 80s Night at Barclays\, with a Buck Willi
+ 
+ams bobblehead for the first 5\,000 fans. Tickets & info: https://www.ticke
+ 
+tmaster.com/brooklyn-nets-v-orlando-magic-80s-brooklyn-new-york-12-18-2026/
+ 
+event/300064FBC4E44AB9
+URL:https://www.ticketmaster.com/brooklyn-nets-v-orlando-magic-80s-brooklyn
+ 
+-new-york-12-18-2026/event/300064FBC4E44AB9
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261218-28@concierge
+DTSTAMP:20261218T125952Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T210000
+SUMMARY:Jugnoo Game Night
+LOCATION:Windsor Terrace\, Prospect Park
+DESCRIPTION:Cards\, board games and a matcha or coffee included — half yo
+ 
+ur ticket funds HCI Gaza food aid. Tickets & info: https://luma.com/y1voo75
+ 
+g
+URL:https://luma.com/y1voo75g
+END:VEVENT
+END:VCALENDAR
