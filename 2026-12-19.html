@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Saturday, December 19</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Saturday, December 19</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-19.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Stacey Kent">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005733">Stacey Kent</a></h3>
+<div class="meta">10:30 PM · Birdland, Hell&#x27;s Kitchen · $45.76</div>
+<p>Late set from the Grammy-nominated jazz singer in Birdland&#x27;s intimate room — note the 10:30pm start.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005733">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="The Crossing @ Christmas">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-crossing-christmas-tickets-2003201241839">The Crossing @ Christmas</a></h3>
+<div class="meta">5:00 PM · Saint Peter&#x27;s Church, East Midtown-Turtle Bay · $44.52</div>
+<p>Grammy-winning choir&#x27;s only NYC Christmas concert, with David Lang and a Gavin Bryars world premiere.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-crossing-christmas-tickets-2003201241839">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="LPR Presents: Son Lux &amp; Friends">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lpr-presents-son-lux-friends-tickets-2006005649899">LPR Presents: Son Lux &amp; Friends</a></h3>
+<div class="meta">7:00 PM · Elsewhere - The Hall, East Williamsburg · $40.2</div>
+<p>Son Lux brings friends to Elsewhere&#x27;s Hall for an indie-electronic Saturday night.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lpr-presents-son-lux-friends-tickets-2006005649899">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Medieval midnight">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/medieval-midnight-tickets-2004203542748">Medieval midnight</a></h3>
+<div class="meta">7:30 PM · St. Mary&#x27;s Roman Catholic Church, Lower East Side · Free</div>
+<p>Monastic medieval compositions unheard for centuries, revived in a Lower East Side church. Free.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/medieval-midnight-tickets-2004203542748">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-4" data-name="The George Lucas Talk Show">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/the-george-lucas-talk-show-brooklyn-new-york-12-19-2026/event/3000653B4011B32C">The George Lucas Talk Show</a></h3>
+<div class="meta">7:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Connor Ratliff as George Lucas, Griffin Newman as Watto — the cult live talk show returns to The Bell House.</p>
+<a class="tickets" href="https://www.ticketmaster.com/the-george-lucas-talk-show-brooklyn-new-york-12-19-2026/event/3000653B4011B32C">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Comedy for Cancer ft. Morgan Jay, Maddy Smith, JC Mendoza, Max Manticof, and Jourdain Fisher">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/comedy-for-cancer-ft-morgan-brooklyn-improv-the-main-room-tickets/15060693">Comedy for Cancer ft. Morgan Jay, Maddy Smith, JC Mendoza, Max Manticof, and Jourdain Fisher</a></h3>
+<div class="meta">7:00 PM · Brooklyn Improv (The Main Room), Williamsburg · $27</div>
+<p>Morgan Jay and friends headline the 7th annual benefit show at Brooklyn Improv.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/comedy-for-cancer-ft-morgan-brooklyn-improv-the-main-room-tickets/15060693">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Live! from Brooklyn Comedy Showcase ft. Ali Sultan, Grace O’Malley, Jordan Rock, Isa Medina, Soo Ra, and Dan Davies">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/live-from-brooklyn-comedy-showcase-brooklyn-improv-the-lab-tickets/15082253">Live! from Brooklyn Comedy Showcase ft. Ali Sultan, Grace O’Malley, Jordan Rock, Isa Medina, Soo Ra, and Dan Davies</a></h3>
+<div class="meta">6:45 PM · Brooklyn Improv (The Lab), Williamsburg · $13.75</div>
+<p>Ali Sultan, Grace O&#x27;Malley, Jordan Rock and more in The Lab — cheap, tight, early enough for dinner after.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/live-from-brooklyn-comedy-showcase-brooklyn-improv-the-lab-tickets/15082253">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="The Prime Time Show at Flop House">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.meetup.com/new-friends-williamsburg/events/317494067/">The Prime Time Show at Flop House</a></h3>
+<div class="meta">8:00 PM · Flop House (362 Grand St), Williamsburg · 20</div>
+<p>Hand find: 6–8 working comics, tight sets, no drink minimum, done by 9:30 in Williamsburg.</p>
+<a class="tickets" href="https://www.meetup.com/new-friends-williamsburg/events/317494067/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Bombshell Comedy - Dec 2026">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/bombshell-comedy-dec-2026-tickets-2005055618329">Bombshell Comedy - Dec 2026</a></h3>
+<div class="meta">6:30 PM · Tipsy Village, Lower East Side · $12.51</div>
+<p>Hand find: blonde comics and blonde-adjacent — Flop House&#x27;s feel-good theme show on the LES.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/bombshell-comedy-dec-2026-tickets-2005055618329">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-9" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxa">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">2:00 PM · New York City Center, Hell&#x27;s Kitchen · 45</div>
+<p>Saturday matinee: Jamar Roberts&#x27; Luther Vandross premiere Power of Love plus Revelations, with post-show Q&amp;A.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxa">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-10" data-name="Stalker">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001012-stalker/">Stalker</a></h3>
+<div class="meta">10:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Tarkovsky&#x27;s haunted sci-fi masterpiece on the big screen at Metrograph — a proper Saturday-night pilgrimage.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001012-stalker/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Pather Panchali">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999002990-pather-panchali/">Pather Panchali</a></h3>
+<div class="meta">1:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Satyajit Ray&#x27;s debut, with Ravi Shankar&#x27;s score — the start of the Apu trilogy at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999002990-pather-panchali/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="L&#x27;Innocente">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/linnocente">L&#x27;Innocente</a></h3>
+<div class="meta">5:45 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Visconti&#x27;s final film in a new 4K restoration at Film Forum, held over through Dec 24.</p>
+<a class="tickets" href="https://filmforum.org/film/linnocente">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-13" data-name="Golden Hour Fest hosted by Charlene Kaye - a festival of all Asian artists!">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/golden-hour-fest-hosted-by-charlene-kaye-a-festival-of-all-asian-artists-tickets-2003070969190">Golden Hour Fest hosted by Charlene Kaye - a festival of all Asian artists!</a></h3>
+<div class="meta">7:30 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook · $29.5</div>
+<p>Charlene Kaye&#x27;s annual festival of Asian musicians, comedians and drag artists at littlefield.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/golden-hour-fest-hosted-by-charlene-kaye-a-festival-of-all-asian-artists-tickets-2003070969190">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Catbaret! NYC’s Cat-Themed Variety Show: Meowy Xmas &amp; Happy Hanukkats">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/catbaret-nycs-cat-themed-variety-show-meowy-xmas-happy-hanukkats-tickets-1968865330203">Catbaret! NYC’s Cat-Themed Variety Show: Meowy Xmas &amp; Happy Hanukkats</a></h3>
+<div class="meta">9:30 PM · Caveat, Lower East Side · $24.41</div>
+<p>Cat-themed cabaret — comedy, music, magic and purr-lesque, with free cat ears. Humans only.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/catbaret-nycs-cat-themed-variety-show-meowy-xmas-happy-hanukkats-tickets-1968865330203">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-15" data-name="Lectures on Tap - &quot;Less Is More: Why We Add &amp; How We Can Subtract in Life&quot;">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lectures-on-tap-less-is-more-why-we-add-how-we-can-subtract-in-life-tickets-2004691574464">Lectures on Tap - &quot;Less Is More: Why We Add &amp; How We Can Subtract in Life&quot;</a></h3>
+<div class="meta">6:30 PM · Lower East Side, Lower East Side · $41.32</div>
+<p>A bar lecture on why we keep adding more — and what subtracting could unlock before the new year.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lectures-on-tap-less-is-more-why-we-add-how-we-can-subtract-in-life-tickets-2004691574464">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Honey Goddess Romantasy as Spellbook, Black Women’s Power &amp; Ancestral Magic">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/honey-goddess-romantasy-as-spellbook-black-womens-power-ancestral-magic-tickets-2005994643980">Honey Goddess Romantasy as Spellbook, Black Women’s Power &amp; Ancestral Magic</a></h3>
+<div class="meta">3:00 PM · The Free Black Women&#x27;s Library, Bedford-Stuyvesant (East) · Free</div>
+<p>Abiola Abrams launches her romantasy Honey Goddess with readings, oracle cards and a signing in Bed-Stuy.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/honey-goddess-romantasy-as-spellbook-black-womens-power-ancestral-magic-tickets-2005994643980">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-17" data-name="Onigiri Pop-Up with HIBINO day by day">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/njynlvdv">Onigiri Pop-Up with HIBINO day by day</a></h3>
+<div class="meta">1:00 PM · NowHere, Tribeca-Civic Center · Free</div>
+<p>Seasonal Hudson Valley onigiri returns to NowHere café — come for lunch, stay for the gallery show.</p>
+<a class="tickets" href="https://luma.com/njynlvdv">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Big &amp; Bold! Red Wine &amp; Cheese Pairing">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/big-bold-red-wine-cheese-pairing-tickets-2002309262906">Big &amp; Bold! Red Wine &amp; Cheese Pairing</a></h3>
+<div class="meta">5:30 PM · Murray&#x27;s Cheese Shop, West Village · $103.3</div>
+<p>Murray&#x27;s experts pair four bold reds with four exceptional cheeses in their Bleecker classroom.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/big-bold-red-wine-cheese-pairing-tickets-2002309262906">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-19" data-name="Soldering Workshop: Make an LED Tile">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2005237010879">Soldering Workshop: Make an LED Tile</a></h3>
+<div class="meta">11:00 AM · NYC Resistor, Downtown Brooklyn-DUMBO-Boerum Hill · $97.88</div>
+<p>Learn to solder by building an LED Game of Life tile at NYC Resistor — all materials included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2005237010879">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Wreath Making &amp; Decorating 🎄">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/woim752w">Wreath Making &amp; Decorating 🎄</a></h3>
+<div class="meta">6:00 PM · 43-32 22nd St, Long Island City-Hunters Point · $80</div>
+<p>Fresh pine, a hundred ribbon styles, dried fruit and bells — leave with a florist-grade wreath in LIC.</p>
+<a class="tickets" href="https://luma.com/woim752w">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-21" data-name="Queer Book Store Crawl">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/queer-book-store-crawl-tickets-2004167521006">Queer Book Store Crawl</a></h3>
+<div class="meta">12:00 PM · Sweet Pickle Books, Chinatown-Two Bridges · Free</div>
+<p>A free East Village crawl through five queer-friendly bookstores, ending with coffee and finds.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/queer-book-store-crawl-tickets-2004167521006">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Van Cortlandt by Candlelight">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/van-cortlandt-by-candlelight-tickets-2004666468371">Van Cortlandt by Candlelight</a></h3>
+<div class="meta">5:00 PM · Van Cortlandt House Museum, Van Cortlandt Park · 5</div>
+<p>The Bronx&#x27;s historic house after dark by candlelight — $5, walk-ins welcome as space permits.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/van-cortlandt-by-candlelight-tickets-2004666468371">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Holiday House Tour: How New York City Reinvented Christmas in the 19th Century">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/19/holiday-house-tour-how-new-york-city-reinvented-christmas-in">Holiday House Tour: How New York City Reinvented Christmas in the 19th Century</a></h3>
+<div class="meta">3:00 PM · Merchant&#x27;s House Museum, Greenwich Village · 20</div>
+<p>How 19th-century New Yorkers invented modern Christmas, inside the Merchant&#x27;s House Museum.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/19/holiday-house-tour-how-new-york-city-reinvented-christmas-in">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-24" data-name="CBS Sports Classic">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/cbs-sports-classic-new-york-new-york-12-19-2026/event/3B00643BE4CF9B65">CBS Sports Classic</a></h3>
+<div class="meta">12:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>College hoops doubleheader at MSG: Kansas vs Ohio State, then North Carolina vs Kentucky.</p>
+<a class="tickets" href="https://www.ticketmaster.com/cbs-sports-classic-new-york-new-york-12-19-2026/event/3B00643BE4CF9B65">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-25" data-name="Seal Exploration">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/19/seal-exploration">Seal Exploration</a></h3>
+<div class="meta">12:00 PM · Orchard Beach Nature Center (in Pelham Bay Park), Pelham Bay Park · Free</div>
+<p>Urban Park Rangers lead a free harbor-seal watch off Orchard Beach in Pelham Bay Park.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/19/seal-exploration">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tech</h2>
+
+<article class="event" id="event-26" data-name="Escaping Flatland NYC IRL v5">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/gxkkdv4k">Escaping Flatland NYC IRL v5</a></h3>
+<div class="meta">5:00 PM · Fractal Tech, East Williamsburg · Free</div>
+<p>Fractal NYC&#x27;s meetup on attention, beauty and living intentionally — mingling plus structured discussion.</p>
+<a class="tickets" href="https://luma.com/gxkkdv4k">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-19";
+const NAMES = ["Stacey Kent", "The Crossing @ Christmas", "LPR Presents: Son Lux & Friends", "Medieval midnight", "The George Lucas Talk Show", "Comedy for Cancer ft. Morgan Jay, Maddy Smith, JC Mendoza, Max Manticof, and Jourdain Fisher", "Live! from Brooklyn Comedy Showcase ft. Ali Sultan, Grace O\u2019Malley, Jordan Rock, Isa Medina, Soo Ra, and Dan Davies", "The Prime Time Show at Flop House", "Bombshell Comedy - Dec 2026", "Alvin Ailey Dance Theater", "Stalker", "Pather Panchali", "L'Innocente", "Golden Hour Fest hosted by Charlene Kaye - a festival of all Asian artists!", "Catbaret! NYC\u2019s Cat-Themed Variety Show: Meowy Xmas & Happy Hanukkats", "Lectures on Tap - \"Less Is More: Why We Add & How We Can Subtract in Life\"", "Honey Goddess Romantasy as Spellbook, Black Women\u2019s Power & Ancestral Magic", "Onigiri Pop-Up with HIBINO day by day", "Big & Bold! Red Wine & Cheese Pairing", "Soldering Workshop: Make an LED Tile", "Wreath Making & Decorating \ud83c\udf84", "Queer Book Store Crawl", "Van Cortlandt by Candlelight", "Holiday House Tour: How New York City Reinvented Christmas in the 19th Century", "CBS Sports Classic", "Seal Exploration", "Escaping Flatland NYC IRL v5"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

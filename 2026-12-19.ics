@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261219-0@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T223000
+DTEND;TZID=America/New_York:20261220T003000
+SUMMARY:Stacey Kent
+LOCATION:Birdland\, Hell's Kitchen
+DESCRIPTION:Late set from the Grammy-nominated jazz singer in Birdland's in
+ 
+timate room — note the 10:30pm start. Tickets & info: https://www.ticketw
+ 
+eb.com/event/stacey-kent-birdland-jazz-club-tickets/15005733
+URL:https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/
+ 
+15005733
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-1@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T170000
+DTEND;TZID=America/New_York:20261219T190000
+SUMMARY:The Crossing @ Christmas
+LOCATION:Saint Peter's Church\, East Midtown-Turtle Bay
+DESCRIPTION:Grammy-winning choir's only NYC Christmas concert\, with David 
+ 
+Lang and a Gavin Bryars world premiere. Tickets & info: https://www.eventbr
+ 
+ite.com/e/the-crossing-christmas-tickets-2003201241839
+URL:https://www.eventbrite.com/e/the-crossing-christmas-tickets-20032012418
+ 
+39
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-2@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T210000
+SUMMARY:LPR Presents: Son Lux & Friends
+LOCATION:Elsewhere - The Hall\, East Williamsburg
+DESCRIPTION:Son Lux brings friends to Elsewhere's Hall for an indie-electro
+ 
+nic Saturday night. Tickets & info: https://www.eventbrite.com/e/lpr-presen
+ 
+ts-son-lux-friends-tickets-2006005649899
+URL:https://www.eventbrite.com/e/lpr-presents-son-lux-friends-tickets-20060
+ 
+05649899
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-3@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T193000
+DTEND;TZID=America/New_York:20261219T213000
+SUMMARY:Medieval midnight
+LOCATION:St. Mary's Roman Catholic Church\, Lower East Side
+DESCRIPTION:Monastic medieval compositions unheard for centuries\, revived 
+ 
+in a Lower East Side church. Free. Tickets & info: https://www.eventbrite.c
+ 
+om/e/medieval-midnight-tickets-2004203542748
+URL:https://www.eventbrite.com/e/medieval-midnight-tickets-2004203542748
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-4@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T210000
+SUMMARY:The George Lucas Talk Show
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Connor Ratliff as George Lucas\, Griffin Newman as Watto — th
+ 
+e cult live talk show returns to The Bell House. Tickets & info: https://ww
+ 
+w.ticketmaster.com/the-george-lucas-talk-show-brooklyn-new-york-12-19-2026/
+ 
+event/3000653B4011B32C
+URL:https://www.ticketmaster.com/the-george-lucas-talk-show-brooklyn-new-yo
+ 
+rk-12-19-2026/event/3000653B4011B32C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-5@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T210000
+SUMMARY:Comedy for Cancer ft. Morgan Jay\, Maddy Smith\, JC Mendoza\, Max M
+ 
+anticof\, and Jourdain Fisher
+LOCATION:Brooklyn Improv (The Main Room)\, Williamsburg
+DESCRIPTION:Morgan Jay and friends headline the 7th annual benefit show at 
+ 
+Brooklyn Improv. Tickets & info: https://www.ticketweb.com/event/comedy-for
+ 
+-cancer-ft-morgan-brooklyn-improv-the-main-room-tickets/15060693
+URL:https://www.ticketweb.com/event/comedy-for-cancer-ft-morgan-brooklyn-im
+ 
+prov-the-main-room-tickets/15060693
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-6@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T184500
+DTEND;TZID=America/New_York:20261219T204500
+SUMMARY:Live! from Brooklyn Comedy Showcase ft. Ali Sultan\, Grace O’Mall
+ 
+ey\, Jordan Rock\, Isa Medina\, Soo Ra\, and Dan Davies
+LOCATION:Brooklyn Improv (The Lab)\, Williamsburg
+DESCRIPTION:Ali Sultan\, Grace O'Malley\, Jordan Rock and more in The Lab 
+ 
+ cheap\, tight\, early enough for dinner after. Tickets & info: https://w
+ 
+ww.ticketweb.com/event/live-from-brooklyn-comedy-showcase-brooklyn-improv-t
+ 
+he-lab-tickets/15082253
+URL:https://www.ticketweb.com/event/live-from-brooklyn-comedy-showcase-broo
+ 
+klyn-improv-the-lab-tickets/15082253
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-7@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T200000
+DTEND;TZID=America/New_York:20261219T220000
+SUMMARY:The Prime Time Show at Flop House
+LOCATION:Flop House (362 Grand St)\, Williamsburg
+DESCRIPTION:Hand find: 6–8 working comics\, tight sets\, no drink minimum
+ 
+\, done by 9:30 in Williamsburg. Tickets & info: https://www.meetup.com/new
+ 
+-friends-williamsburg/events/317494067/
+URL:https://www.meetup.com/new-friends-williamsburg/events/317494067/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-8@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T183000
+DTEND;TZID=America/New_York:20261219T203000
+SUMMARY:Bombshell Comedy - Dec 2026
+LOCATION:Tipsy Village\, Lower East Side
+DESCRIPTION:Hand find: blonde comics and blonde-adjacent — Flop House's f
+ 
+eel-good theme show on the LES. Tickets & info: https://www.eventbrite.com/
+ 
+e/bombshell-comedy-dec-2026-tickets-2005055618329
+URL:https://www.eventbrite.com/e/bombshell-comedy-dec-2026-tickets-20050556
+ 
+18329
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-9@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T140000
+DTEND;TZID=America/New_York:20261219T160000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Saturday matinee: Jamar Roberts' Luther Vandross premiere Power
+ 
+ of Love plus Revelations\, with post-show Q&A. Tickets & info: https://www
+ 
+.ticketmaster.com/event/Z7r9jZ1AAvxxa
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxxa
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-10@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T220000
+DTEND;TZID=America/New_York:20261220T000000
+SUMMARY:Stalker
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Tarkovsky's haunted sci-fi masterpiece on the big screen at Met
+ 
+rograph — a proper Saturday-night pilgrimage. Tickets & info: https://met
+ 
+rograph.com/film/9999001012-stalker/
+URL:https://metrograph.com/film/9999001012-stalker/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-11@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T130000
+DTEND;TZID=America/New_York:20261219T150000
+SUMMARY:Pather Panchali
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Satyajit Ray's debut\, with Ravi Shankar's score — the start 
+ 
+of the Apu trilogy at Metrograph. Tickets & info: https://metrograph.com/fi
+ 
+lm/9999002990-pather-panchali/
+URL:https://metrograph.com/film/9999002990-pather-panchali/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-12@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T174500
+DTEND;TZID=America/New_York:20261219T194500
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Visconti's final film in a new 4K restoration at Film Forum\, h
+ 
+eld over through Dec 24. Tickets & info: https://filmforum.org/film/linnoce
+ 
+nte
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-13@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T193000
+DTEND;TZID=America/New_York:20261219T213000
+SUMMARY:Golden Hour Fest hosted by Charlene Kaye - a festival of all Asian 
+ 
+artists!
+LOCATION:littlefield\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Charlene Kaye's annual festival of Asian musicians\, comedians 
+ 
+and drag artists at littlefield. Tickets & info: https://www.eventbrite.com
+ 
+/e/golden-hour-fest-hosted-by-charlene-kaye-a-festival-of-all-asian-artists
+ 
+-tickets-2003070969190
+URL:https://www.eventbrite.com/e/golden-hour-fest-hosted-by-charlene-kaye-a
+ 
+-festival-of-all-asian-artists-tickets-2003070969190
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-14@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T213000
+DTEND;TZID=America/New_York:20261219T233000
+SUMMARY:Catbaret! NYC’s Cat-Themed Variety Show: Meowy Xmas & Happy Hanuk
+ 
+kats
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Cat-themed cabaret — comedy\, music\, magic and purr-lesque\,
+ 
+ with free cat ears. Humans only. Tickets & info: https://www.eventbrite.co
+ 
+m/e/catbaret-nycs-cat-themed-variety-show-meowy-xmas-happy-hanukkats-ticket
+ 
+s-1968865330203
+URL:https://www.eventbrite.com/e/catbaret-nycs-cat-themed-variety-show-meow
+ 
+y-xmas-happy-hanukkats-tickets-1968865330203
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-15@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T183000
+DTEND;TZID=America/New_York:20261219T203000
+SUMMARY:Lectures on Tap - "Less Is More: Why We Add & How We Can Subtract i
+ 
+n Life"
+LOCATION:Lower East Side\, Lower East Side
+DESCRIPTION:A bar lecture on why we keep adding more — and what subtracti
+ 
+ng could unlock before the new year. Tickets & info: https://www.eventbrite
+ 
+.com/e/lectures-on-tap-less-is-more-why-we-add-how-we-can-subtract-in-life-
+ 
+tickets-2004691574464
+URL:https://www.eventbrite.com/e/lectures-on-tap-less-is-more-why-we-add-ho
+ 
+w-we-can-subtract-in-life-tickets-2004691574464
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-16@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T170000
+SUMMARY:Honey Goddess Romantasy as Spellbook\, Black Women’s Power & Ance
+ 
+stral Magic
+LOCATION:The Free Black Women's Library\, Bedford-Stuyvesant (East)
+DESCRIPTION:Abiola Abrams launches her romantasy Honey Goddess with reading
+ 
+s\, oracle cards and a signing in Bed-Stuy. Tickets & info: https://www.eve
+ 
+ntbrite.com/e/honey-goddess-romantasy-as-spellbook-black-womens-power-ances
+ 
+tral-magic-tickets-2005994643980
+URL:https://www.eventbrite.com/e/honey-goddess-romantasy-as-spellbook-black
+ 
+-womens-power-ancestral-magic-tickets-2005994643980
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-17@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T130000
+DTEND;TZID=America/New_York:20261219T150000
+SUMMARY:Onigiri Pop-Up with HIBINO day by day
+LOCATION:NowHere\, Tribeca-Civic Center
+DESCRIPTION:Seasonal Hudson Valley onigiri returns to NowHere café — com
+ 
+e for lunch\, stay for the gallery show. Tickets & info: https://luma.com/n
+ 
+jynlvdv
+URL:https://luma.com/njynlvdv
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-18@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T173000
+DTEND;TZID=America/New_York:20261219T193000
+SUMMARY:Big & Bold! Red Wine & Cheese Pairing
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Murray's experts pair four bold reds with four exceptional chee
+ 
+ses in their Bleecker classroom. Tickets & info: https://www.eventbrite.com
+ 
+/e/big-bold-red-wine-cheese-pairing-tickets-2002309262906
+URL:https://www.eventbrite.com/e/big-bold-red-wine-cheese-pairing-tickets-2
+ 
+002309262906
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-19@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+SUMMARY:Soldering Workshop: Make an LED Tile
+LOCATION:NYC Resistor\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:Learn to solder by building an LED Game of Life tile at NYC Res
+ 
+istor — all materials included. Tickets & info: https://www.eventbrite.co
+ 
+m/e/soldering-workshop-make-an-led-tile-tickets-2005237010879
+URL:https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-ticket
+ 
+s-2005237010879
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-20@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T180000
+DTEND;TZID=America/New_York:20261219T200000
+SUMMARY:Wreath Making & Decorating 🎄
+LOCATION:43-32 22nd St\, Long Island City-Hunters Point
+DESCRIPTION:Fresh pine\, a hundred ribbon styles\, dried fruit and bells 
+ 
+ leave with a florist-grade wreath in LIC. Tickets & info: https://luma.co
+ 
+m/woim752w
+URL:https://luma.com/woim752w
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-21@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T120000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Queer Book Store Crawl
+LOCATION:Sweet Pickle Books\, Chinatown-Two Bridges
+DESCRIPTION:A free East Village crawl through five queer-friendly bookstore
+ 
+s\, ending with coffee and finds. Tickets & info: https://www.eventbrite.co
+ 
+m/e/queer-book-store-crawl-tickets-2004167521006
+URL:https://www.eventbrite.com/e/queer-book-store-crawl-tickets-20041675210
+ 
+06
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-22@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T170000
+DTEND;TZID=America/New_York:20261219T190000
+SUMMARY:Van Cortlandt by Candlelight
+LOCATION:Van Cortlandt House Museum\, Van Cortlandt Park
+DESCRIPTION:The Bronx's historic house after dark by candlelight — $5\, w
+ 
+alk-ins welcome as space permits. Tickets & info: https://www.eventbrite.co
+ 
+m/e/van-cortlandt-by-candlelight-tickets-2004666468371
+URL:https://www.eventbrite.com/e/van-cortlandt-by-candlelight-tickets-20046
+ 
+66468371
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-23@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T170000
+SUMMARY:Holiday House Tour: How New York City Reinvented Christmas in the 1
+ 
+9th Century
+LOCATION:Merchant's House Museum\, Greenwich Village
+DESCRIPTION:How 19th-century New Yorkers invented modern Christmas\, inside
+ 
+ the Merchant's House Museum. Tickets & info: http://www.nycgovparks.org/ev
+ 
+ents/2026/12/19/holiday-house-tour-how-new-york-city-reinvented-christmas-i
+ 
+n
+URL:http://www.nycgovparks.org/events/2026/12/19/holiday-house-tour-how-new
+ 
+-york-city-reinvented-christmas-in
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-24@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T120000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:CBS Sports Classic
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:College hoops doubleheader at MSG: Kansas vs Ohio State\, then 
+ 
+North Carolina vs Kentucky. Tickets & info: https://www.ticketmaster.com/cb
+ 
+s-sports-classic-new-york-new-york-12-19-2026/event/3B00643BE4CF9B65
+URL:https://www.ticketmaster.com/cbs-sports-classic-new-york-new-york-12-19
+ 
+-2026/event/3B00643BE4CF9B65
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-25@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T120000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Seal Exploration
+LOCATION:Orchard Beach Nature Center (in Pelham Bay Park)\, Pelham Bay Park
+DESCRIPTION:Urban Park Rangers lead a free harbor-seal watch off Orchard Be
+ 
+ach in Pelham Bay Park. Tickets & info: http://www.nycgovparks.org/events/2
+ 
+026/12/19/seal-exploration
+URL:http://www.nycgovparks.org/events/2026/12/19/seal-exploration
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261219-26@concierge
+DTSTAMP:20261219T130135Z
+DTSTART;TZID=America/New_York:20261219T170000
+DTEND;TZID=America/New_York:20261219T190000
+SUMMARY:Escaping Flatland NYC IRL v5
+LOCATION:Fractal Tech\, East Williamsburg
+DESCRIPTION:Fractal NYC's meetup on attention\, beauty and living intention
+ 
+ally — mingling plus structured discussion. Tickets & info: https://luma.
+ 
+com/gxkkdv4k
+URL:https://luma.com/gxkkdv4k
+END:VEVENT
+END:VCALENDAR
