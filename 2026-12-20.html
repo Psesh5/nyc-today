@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Sunday, December 20</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Sunday, December 20</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-20.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Harlem Gospel Choir">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030363">Harlem Gospel Choir</a></h3>
+<div class="meta">1:00 PM · Blue Note Jazz Club - NY, SoHo-Little Italy-Hudson Square · $38.24</div>
+<p>Sunday gospel brunch at Blue Note — big harmonies, first-come seating, $20 brunch minimum.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030363">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Concert">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAfvN">New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Concert</a></h3>
+<div class="meta">2:00 PM · David Geffen Hall, Upper West Side-Lincoln Square</div>
+<p>The Phil plays John Williams live to the first Harry Potter film at David Geffen Hall.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAfvN">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="LPR Presents: The Slackers">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lpr-presents-the-slackers-tickets-2004981075369">LPR Presents: The Slackers</a></h3>
+<div class="meta">7:00 PM · littlefield, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Slackfest East holiday show: ska legends The Slackers with Be Decent at littlefield.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lpr-presents-the-slackers-tickets-2004981075369">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Night of the Invincible Sun">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/night-of-the-invincible-sun-tickets-2006076193898">Night of the Invincible Sun</a></h3>
+<div class="meta">5:00 PM · Green-Wood Cemetery, Green-Wood Cemetery</div>
+<p>Pianist Margaret Leng Tan and artist Jia Sung mark the solstice eve with music and readings in Green-Wood&#x27;s Historic Chapel.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/night-of-the-invincible-sun-tickets-2006076193898">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Compline by Candlelight">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://trinitychurchnyc.org/music/compline-candlelight">Compline by Candlelight</a></h3>
+<div class="meta">7:00 PM · St. Paul&#x27;s Chapel, Financial District · Free</div>
+<p>Thirty candlelit minutes of Trinity Choir chant at St. Paul&#x27;s Chapel — the calmest way to end the weekend.</p>
+<a class="tickets" href="https://trinitychurchnyc.org/music/compline-candlelight">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-5" data-name="Janine Harouni: This Is What You Waited For (encore performance) ">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/janine-harouni-this-is-what-you-new-york-new-york-12-20-2026/event/0000655B24A72F68">Janine Harouni: This Is What You Waited For (encore performance) </a></h3>
+<div class="meta">7:00 PM · Gramercy Theatre, Gramercy</div>
+<p>Encore of Janine Harouni&#x27;s razor-sharp hour on marriage, parenting and lost sleep at Gramercy Theatre.</p>
+<a class="tickets" href="https://www.ticketmaster.com/janine-harouni-this-is-what-you-new-york-new-york-12-20-2026/event/0000655B24A72F68">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Carmen &amp; Fiends">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/carmen-fiends-brooklyn-new-york-12-20-2026/event/30006561ECF18C4C">Carmen &amp; Fiends</a></h3>
+<div class="meta">7:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Carmen Christopher hosts John Wilson, Ana Fabrega, Devon Walker and more at The Bell House.</p>
+<a class="tickets" href="https://www.ticketmaster.com/carmen-fiends-brooklyn-new-york-12-20-2026/event/30006561ECF18C4C">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Yerrrlywood ft: Morgan Jay, Chris Redd, Caitlin Peluffo, Daniel Simonsen, Brendan Sagalow, JC Mendoza">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/yerrrlywood-ft-morgan-jay-chris-redd-caitlin-peluffo-daniel-simonsen-brendan-sagalow-jc-mendoza">Yerrrlywood ft: Morgan Jay, Chris Redd, Caitlin Peluffo, Daniel Simonsen, Brendan Sagalow, JC Mendoza</a></h3>
+<div class="meta">8:00 PM · New York Comedy Club on 4th Street · $38</div>
+<p>East-meets-west showcase with Morgan Jay, Chris Redd, Caitlin Peluffo and Daniel Simonsen.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/yerrrlywood-ft-morgan-jay-chris-redd-caitlin-peluffo-daniel-simonsen-brendan-sagalow-jc-mendoza">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="No Cheeses For Us Meeces">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://events.leapevents.com/event/no-cheeses-for-us-meecesveyucgk">No Cheeses For Us Meeces</a></h3>
+<div class="meta">7:00 PM · Laurie Beechman Theater, Hell&#x27;s Kitchen · 50</div>
+<p>Broadway singers and a live band perform every song from The Muppet Christmas Carol, hosted by Pizza Rat.</p>
+<a class="tickets" href="https://events.leapevents.com/event/no-cheeses-for-us-meecesveyucgk">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-9" data-name="Imitation of Life (Appropriate for ages 12 and up)">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAzFK">Imitation of Life (Appropriate for ages 12 and up)</a></h3>
+<div class="meta">1:00 PM · The Griffin Theater - The Shed, Chelsea-Hudson Yards</div>
+<p>The Shed stages Imitation of Life — a big, searching new play in the Griffin Theater.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAzFK">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="A Christmas Carol">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZyox">A Christmas Carol</a></h3>
+<div class="meta">3:00 PM · Perelman Performing Arts Center, Tribeca-Civic Center</div>
+<p>A Christmas Carol at the Perelman, downtown&#x27;s jewel-box theater by the World Trade Center.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZyox">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="The Naughty List: A Sapphic Holiday Burlesque Spectacular">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://clubcummingnyc.com/schedule/2026/12/20/the-naughty-list-a-sapphic-holiday-burlesque-spectacular">The Naughty List: A Sapphic Holiday Burlesque Spectacular</a></h3>
+<div class="meta">8:30 PM · Club Cumming, East Village</div>
+<p>Lydia Vengeance hosts burlesque, live music and comedy for Sapphic Sunday at Club Cumming; doors 8pm.</p>
+<a class="tickets" href="https://clubcummingnyc.com/schedule/2026/12/20/the-naughty-list-a-sapphic-holiday-burlesque-spectacular">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-12" data-name="The Devils">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/the-devils/">The Devils</a></h3>
+<div class="meta">7:10 PM · IFC Center, Greenwich Village</div>
+<p>Ken Russell&#x27;s once-banned 1971 The Devils back on the big screen at IFC.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/the-devils/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Godzilla">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001836-godzilla/">Godzilla</a></h3>
+<div class="meta">7:20 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>The original 1954 Godzilla, Ishiro Honda&#x27;s kaiju landmark, at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001836-godzilla/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Dune: Part Three">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nitehawkcinema.com/williamsburg/movies/dune-part-three/">Dune: Part Three</a></h3>
+<div class="meta">5:35 PM · Nitehawk Cinema Williamsburg, Williamsburg · $9</div>
+<p>Dune: Part Three with dinner and drinks at Nitehawk Williamsburg.</p>
+<a class="tickets" href="https://nitehawkcinema.com/williamsburg/movies/dune-part-three/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-15" data-name="Brooklyn Nerdy Holiday Market | Gaming, Holiday Crafts, Vader Santa + More!">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-gaming-holiday-crafts-vader-santa-more-tickets-2004831207109">Brooklyn Nerdy Holiday Market | Gaming, Holiday Crafts, Vader Santa + More!</a></h3>
+<div class="meta">1:00 PM · The Makers&#x27; Space, Williamsburg</div>
+<p>Twenty-plus nerdy local vendors, holiday crafts and a Vader Santa in Williamsburg.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-gaming-holiday-crafts-vader-santa-more-tickets-2004831207109">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="The Free Black Women&#x27;s Library Holiday Open House &amp; Celebration">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-free-black-womens-library-holiday-open-house-celebration-tickets-2005542959981">The Free Black Women&#x27;s Library Holiday Open House &amp; Celebration</a></h3>
+<div class="meta">2:00 PM · The Free Black Women&#x27;s Library, Bedford-Stuyvesant (East) · Free</div>
+<p>The library&#x27;s last public program of 2026: games, readings and performances in Bed-Stuy.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-free-black-womens-library-holiday-open-house-celebration-tickets-2005542959981">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Winter Solstice Weekend">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.wavehill.org/wave-hill-winter-haven-2026">Winter Solstice Weekend</a></h3>
+<div class="meta">10:00 AM · Wave Hill, Riverdale-Spuyten Duyvil · 10</div>
+<p>Lantern-making, winter silhouettes and a sunset garden walk for the solstice weekend at Wave Hill.</p>
+<a class="tickets" href="https://www.wavehill.org/wave-hill-winter-haven-2026">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-18" data-name="Writing Exile, a public reading">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/writing-exile-a-public-reading-tickets-2005718855088">Writing Exile, a public reading</a></h3>
+<div class="meta">5:30 PM · Bureau of General Services—Queer Division, West Village · Free</div>
+<p>Readings from the Bureau&#x27;s workshop centering immigrant, asylum-seeker and refugee writers.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/writing-exile-a-public-reading-tickets-2005718855088">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-19" data-name="Tortas Ahogadas by Chef Ro">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/oajeztfg">Tortas Ahogadas by Chef Ro</a></h3>
+<div class="meta">1:00 PM · The Cactus Shop, Williamsburg</div>
+<p>Guadalajara&#x27;s drowned sandwich by Chef Ro at The Cactus Shop, 1pm until sold out; $20 torta-and-taco combo.</p>
+<a class="tickets" href="https://luma.com/oajeztfg">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Let&#x27;s Talk About Sake!">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lets-talk-about-sake-tickets-2003933749790">Let&#x27;s Talk About Sake!</a></h3>
+<div class="meta">1:30 PM · Kato Sake Works, Bushwick (West) · 45</div>
+<p>A 90-minute guided tasting at Kato Sake Works, Bushwick&#x27;s own sake brewery.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lets-talk-about-sake-tickets-2003933749790">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="DREAM DINNER PARTY + SPEAK-EASY &quot;The Chinese Jewish Holiday Party&quot; An NYC Tradition, Reimagined.">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/mouth5">DREAM DINNER PARTY + SPEAK-EASY &quot;The Chinese Jewish Holiday Party&quot; An NYC Tradition, Reimagined.</a></h3>
+<div class="meta">7:00 PM · Manhattan, SoHo-Little Italy-Hudson Square · $88</div>
+<p>A secret Nolita speakeasy reimagines the Chinese-Jewish holiday tradition: beef noodle soup, roast duck, latkes and dancing.</p>
+<a class="tickets" href="https://luma.com/mouth5">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-22" data-name="Lavender Market: Winter Solstice">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lavender-market-winter-solstice-tickets-2004552842513">Lavender Market: Winter Solstice</a></h3>
+<div class="meta">12:00 PM · BOYFRIEND co-op café + bar, Bushwick (West) · Free</div>
+<p>A handmade lesbian holiday market with 15+ vendors and free community crafts in Bushwick.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lavender-market-winter-solstice-tickets-2004552842513">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Sundae Sermon Holiday Party and Dance for Cancer Awareness">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/sundae-sermon-holiday-party-and-dance-for-cancer-awareness-tickets-2006225932771">Sundae Sermon Holiday Party and Dance for Cancer Awareness</a></h3>
+<div class="meta">1:00 PM · The Africa Center, East Harlem (South) · $17.85</div>
+<p>DJ Stormin&#x27; Norman and Salah Ananse close out Sundae Sermon&#x27;s year with a holiday dance for cancer awareness.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/sundae-sermon-holiday-party-and-dance-for-cancer-awareness-tickets-2006225932771">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-24" data-name="Ukrainian Didukh Workshop">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/5tul3ggx">Ukrainian Didukh Workshop</a></h3>
+<div class="meta">12:00 PM · 54 Eldridge St, Chinatown-Two Bridges · $95</div>
+<p>Make a traditional Ukrainian Didukh harvest sheaf with natural materials — only a couple of spots were left this morning.</p>
+<a class="tickets" href="https://luma.com/5tul3ggx">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-25" data-name="Forgot Machine · Robots that Know When They Don’t Know">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/4nnnv4r1">Forgot Machine · Robots that Know When They Don’t Know</a></h3>
+<div class="meta">2:00 PM · 56 Bogart St, East Williamsburg · $6</div>
+<p>Princeton roboticist May Mei on robots that recognize the limits of their own knowledge, plus discussion in Bushwick.</p>
+<a class="tickets" href="https://luma.com/4nnnv4r1">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-26" data-name="Rest in Pace: Winter Solstice">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.green-wood.com/event/rest-in-pace-winter-solstice/">Rest in Pace: Winter Solstice</a></h3>
+<div class="meta">3:00 PM · Green-Wood Cemetery, Green-Wood Cemetery · Free</div>
+<p>A leisurely, story-filled solstice walk through Green-Wood as the shortest day turns to the longest night.</p>
+<a class="tickets" href="https://www.green-wood.com/event/rest-in-pace-winter-solstice/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="New York Sign Museum Tour">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/new-york-sign-museum-december-20th-tour-300pm-tickets-2003465384898">New York Sign Museum Tour</a></h3>
+<div class="meta">3:00 PM · 2465 Atlantic Ave, Ocean Hill</div>
+<p>Tour Noble Signs&#x27; collection of rescued New York signage inside its Ocean Hill shop.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/new-york-sign-museum-december-20th-tour-300pm-tickets-2003465384898">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-28" data-name="Lucha XMas Brooklyn">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lucha-xmas-brooklyn-tickets-2005514062548">Lucha XMas Brooklyn</a></h3>
+<div class="meta">5:00 PM · The Brooklyn Monarch, East Williamsburg · $28.52</div>
+<p>Santa vs. The Grinch in high-flying lucha libre action at The Brooklyn Monarch.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lucha-xmas-brooklyn-tickets-2005514062548">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-20";
+const NAMES = ["Harlem Gospel Choir", "New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Concert", "LPR Presents: The Slackers", "Night of the Invincible Sun", "Compline by Candlelight", "Janine Harouni: This Is What You Waited For (encore performance) ", "Carmen & Fiends", "Yerrrlywood ft: Morgan Jay, Chris Redd, Caitlin Peluffo, Daniel Simonsen, Brendan Sagalow, JC Mendoza", "No Cheeses For Us Meeces", "Imitation of Life (Appropriate for ages 12 and up)", "A Christmas Carol", "The Naughty List: A Sapphic Holiday Burlesque Spectacular", "The Devils", "Godzilla", "Dune: Part Three", "Brooklyn Nerdy Holiday Market | Gaming, Holiday Crafts, Vader Santa + More!", "The Free Black Women's Library Holiday Open House & Celebration", "Winter Solstice Weekend", "Writing Exile, a public reading", "Tortas Ahogadas by Chef Ro", "Let's Talk About Sake!", "DREAM DINNER PARTY + SPEAK-EASY \"The Chinese Jewish Holiday Party\" An NYC Tradition, Reimagined.", "Lavender Market: Winter Solstice", "Sundae Sermon Holiday Party and Dance for Cancer Awareness", "Ukrainian Didukh Workshop", "Forgot Machine \u00b7 Robots that Know When They Don\u2019t Know", "Rest in Pace: Winter Solstice", "New York Sign Museum Tour", "Lucha XMas Brooklyn"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

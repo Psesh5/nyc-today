@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261220-0@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T150000
+SUMMARY:Harlem Gospel Choir
+LOCATION:Blue Note Jazz Club - NY\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Sunday gospel brunch at Blue Note — big harmonies\, first-com
+ 
+e seating\, $20 brunch minimum. Tickets & info: https://www.ticketweb.com/e
+ 
+vent/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030363
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-not
+ 
+e-jazz-club-tickets/15030363
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-1@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T160000
+SUMMARY:New York Philharmonic w/ Harry Potter and the Sorcerers Stone in Co
+ 
+ncert
+LOCATION:David Geffen Hall\, Upper West Side-Lincoln Square
+DESCRIPTION:The Phil plays John Williams live to the first Harry Potter fil
+ 
+m at David Geffen Hall. Tickets & info: https://www.ticketmaster.com/event/
+ 
+Z7r9jZ1AAAfvN
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAfvN
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-2@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:LPR Presents: The Slackers
+LOCATION:littlefield\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Slackfest East holiday show: ska legends The Slackers with Be D
+ 
+ecent at littlefield. Tickets & info: https://www.eventbrite.com/e/lpr-pres
+ 
+ents-the-slackers-tickets-2004981075369
+URL:https://www.eventbrite.com/e/lpr-presents-the-slackers-tickets-20049810
+ 
+75369
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-3@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T170000
+DTEND;TZID=America/New_York:20261220T190000
+SUMMARY:Night of the Invincible Sun
+LOCATION:Green-Wood Cemetery\, Green-Wood Cemetery
+DESCRIPTION:Pianist Margaret Leng Tan and artist Jia Sung mark the solstice
+ 
+ eve with music and readings in Green-Wood's Historic Chapel. Tickets & inf
+ 
+o: https://www.eventbrite.com/e/night-of-the-invincible-sun-tickets-2006076
+ 
+193898
+URL:https://www.eventbrite.com/e/night-of-the-invincible-sun-tickets-200607
+ 
+6193898
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-4@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:Compline by Candlelight
+LOCATION:St. Paul's Chapel\, Financial District
+DESCRIPTION:Thirty candlelit minutes of Trinity Choir chant at St. Paul's C
+ 
+hapel — the calmest way to end the weekend. Tickets & info: https://trini
+ 
+tychurchnyc.org/music/compline-candlelight
+URL:https://trinitychurchnyc.org/music/compline-candlelight
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-5@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:Janine Harouni: This Is What You Waited For (encore performance) 
+LOCATION:Gramercy Theatre\, Gramercy
+DESCRIPTION:Encore of Janine Harouni's razor-sharp hour on marriage\, paren
+ 
+ting and lost sleep at Gramercy Theatre. Tickets & info: https://www.ticket
+ 
+master.com/janine-harouni-this-is-what-you-new-york-new-york-12-20-2026/eve
+ 
+nt/0000655B24A72F68
+URL:https://www.ticketmaster.com/janine-harouni-this-is-what-you-new-york-n
+ 
+ew-york-12-20-2026/event/0000655B24A72F68
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-6@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:Carmen & Fiends
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Carmen Christopher hosts John Wilson\, Ana Fabrega\, Devon Walk
+ 
+er and more at The Bell House. Tickets & info: https://www.ticketmaster.com
+ 
+/carmen-fiends-brooklyn-new-york-12-20-2026/event/30006561ECF18C4C
+URL:https://www.ticketmaster.com/carmen-fiends-brooklyn-new-york-12-20-2026
+ 
+/event/30006561ECF18C4C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-7@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T200000
+DTEND;TZID=America/New_York:20261220T220000
+SUMMARY:Yerrrlywood ft: Morgan Jay\, Chris Redd\, Caitlin Peluffo\, Daniel 
+ 
+Simonsen\, Brendan Sagalow\, JC Mendoza
+LOCATION:New York Comedy Club on 4th Street
+DESCRIPTION:East-meets-west showcase with Morgan Jay\, Chris Redd\, Caitlin
+ 
+ Peluffo and Daniel Simonsen. Tickets & info: https://newyorkcomedyclub.com
+ 
+/events/yerrrlywood-ft-morgan-jay-chris-redd-caitlin-peluffo-daniel-simonse
+ 
+n-brendan-sagalow-jc-mendoza
+URL:https://newyorkcomedyclub.com/events/yerrrlywood-ft-morgan-jay-chris-re
+ 
+dd-caitlin-peluffo-daniel-simonsen-brendan-sagalow-jc-mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-8@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:No Cheeses For Us Meeces
+LOCATION:Laurie Beechman Theater\, Hell's Kitchen
+DESCRIPTION:Broadway singers and a live band perform every song from The Mu
+ 
+ppet Christmas Carol\, hosted by Pizza Rat. Tickets & info: https://events.
+ 
+leapevents.com/event/no-cheeses-for-us-meecesveyucgk
+URL:https://events.leapevents.com/event/no-cheeses-for-us-meecesveyucgk
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-9@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T150000
+SUMMARY:Imitation of Life (Appropriate for ages 12 and up)
+LOCATION:The Griffin Theater - The Shed\, Chelsea-Hudson Yards
+DESCRIPTION:The Shed stages Imitation of Life — a big\, searching new pla
+ 
+y in the Griffin Theater. Tickets & info: https://www.ticketmaster.com/even
+ 
+t/Z7r9jZ1AAAzFK
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAzFK
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-10@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T170000
+SUMMARY:A Christmas Carol
+LOCATION:Perelman Performing Arts Center\, Tribeca-Civic Center
+DESCRIPTION:A Christmas Carol at the Perelman\, downtown's jewel-box theate
+ 
+r by the World Trade Center. Tickets & info: https://www.ticketmaster.com/e
+ 
+vent/Z7r9jZ1AAZyox
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZyox
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-11@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T203000
+DTEND;TZID=America/New_York:20261220T223000
+SUMMARY:The Naughty List: A Sapphic Holiday Burlesque Spectacular
+LOCATION:Club Cumming\, East Village
+DESCRIPTION:Lydia Vengeance hosts burlesque\, live music and comedy for Sap
+ 
+phic Sunday at Club Cumming\; doors 8pm. Tickets & info: https://clubcummin
+ 
+gnyc.com/schedule/2026/12/20/the-naughty-list-a-sapphic-holiday-burlesque-s
+ 
+pectacular
+URL:https://clubcummingnyc.com/schedule/2026/12/20/the-naughty-list-a-sapph
+ 
+ic-holiday-burlesque-spectacular
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-12@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T191000
+DTEND;TZID=America/New_York:20261220T211000
+SUMMARY:The Devils
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Ken Russell's once-banned 1971 The Devils back on the big scree
+ 
+n at IFC. Tickets & info: https://www.ifccenter.com/films/the-devils/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-13@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T192000
+DTEND;TZID=America/New_York:20261220T212000
+SUMMARY:Godzilla
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:The original 1954 Godzilla\, Ishiro Honda's kaiju landmark\, at
+ 
+ Metrograph. Tickets & info: https://metrograph.com/film/9999001836-godzill
+ 
+a/
+URL:https://metrograph.com/film/9999001836-godzilla/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-14@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T173500
+DTEND;TZID=America/New_York:20261220T193500
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Cinema Williamsburg\, Williamsburg
+DESCRIPTION:Dune: Part Three with dinner and drinks at Nitehawk Williamsbur
+ 
+g. Tickets & info: https://nitehawkcinema.com/williamsburg/movies/dune-part
+ 
+-three/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-15@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T150000
+SUMMARY:Brooklyn Nerdy Holiday Market | Gaming\, Holiday Crafts\, Vader San
+ 
+ta + More!
+LOCATION:The Makers' Space\, Williamsburg
+DESCRIPTION:Twenty-plus nerdy local vendors\, holiday crafts and a Vader Sa
+ 
+nta in Williamsburg. Tickets & info: https://www.eventbrite.com/e/brooklyn-
+ 
+nerdy-holiday-market-gaming-holiday-crafts-vader-santa-more-tickets-2004831
+ 
+207109
+URL:https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-gaming-holid
+ 
+ay-crafts-vader-santa-more-tickets-2004831207109
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-16@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T160000
+SUMMARY:The Free Black Women's Library Holiday Open House & Celebration
+LOCATION:The Free Black Women's Library\, Bedford-Stuyvesant (East)
+DESCRIPTION:The library's last public program of 2026: games\, readings and
+ 
+ performances in Bed-Stuy. Tickets & info: https://www.eventbrite.com/e/the
+ 
+-free-black-womens-library-holiday-open-house-celebration-tickets-200554295
+ 
+9981
+URL:https://www.eventbrite.com/e/the-free-black-womens-library-holiday-open
+ 
+-house-celebration-tickets-2005542959981
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-17@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T120000
+SUMMARY:Winter Solstice Weekend
+LOCATION:Wave Hill\, Riverdale-Spuyten Duyvil
+DESCRIPTION:Lantern-making\, winter silhouettes and a sunset garden walk fo
+ 
+r the solstice weekend at Wave Hill. Tickets & info: https://www.wavehill.o
+ 
+rg/wave-hill-winter-haven-2026
+URL:https://www.wavehill.org/wave-hill-winter-haven-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-18@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T173000
+DTEND;TZID=America/New_York:20261220T193000
+SUMMARY:Writing Exile\, a public reading
+LOCATION:Bureau of General Services—Queer Division\, West Village
+DESCRIPTION:Readings from the Bureau's workshop centering immigrant\, asylu
+ 
+m-seeker and refugee writers. Tickets & info: https://www.eventbrite.com/e/
+ 
+writing-exile-a-public-reading-tickets-2005718855088
+URL:https://www.eventbrite.com/e/writing-exile-a-public-reading-tickets-200
+ 
+5718855088
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-19@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T150000
+SUMMARY:Tortas Ahogadas by Chef Ro
+LOCATION:The Cactus Shop\, Williamsburg
+DESCRIPTION:Guadalajara's drowned sandwich by Chef Ro at The Cactus Shop\, 
+ 
+1pm until sold out\; $20 torta-and-taco combo. Tickets & info: https://luma
+ 
+.com/oajeztfg
+URL:https://luma.com/oajeztfg
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-20@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T133000
+DTEND;TZID=America/New_York:20261220T153000
+SUMMARY:Let's Talk About Sake!
+LOCATION:Kato Sake Works\, Bushwick (West)
+DESCRIPTION:A 90-minute guided tasting at Kato Sake Works\, Bushwick's own 
+ 
+sake brewery. Tickets & info: https://www.eventbrite.com/e/lets-talk-about-
+ 
+sake-tickets-2003933749790
+URL:https://www.eventbrite.com/e/lets-talk-about-sake-tickets-2003933749790
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-21@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T190000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:DREAM DINNER PARTY + SPEAK-EASY "The Chinese Jewish Holiday Party" 
+ 
+An NYC Tradition\, Reimagined.
+LOCATION:Manhattan\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:A secret Nolita speakeasy reimagines the Chinese-Jewish holiday
+ 
+ tradition: beef noodle soup\, roast duck\, latkes and dancing. Tickets & i
+ 
+nfo: https://luma.com/mouth5
+URL:https://luma.com/mouth5
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-22@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T120000
+DTEND;TZID=America/New_York:20261220T140000
+SUMMARY:Lavender Market: Winter Solstice
+LOCATION:BOYFRIEND co-op café + bar\, Bushwick (West)
+DESCRIPTION:A handmade lesbian holiday market with 15+ vendors and free com
+ 
+munity crafts in Bushwick. Tickets & info: https://www.eventbrite.com/e/lav
+ 
+ender-market-winter-solstice-tickets-2004552842513
+URL:https://www.eventbrite.com/e/lavender-market-winter-solstice-tickets-20
+ 
+04552842513
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-23@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T130000
+DTEND;TZID=America/New_York:20261220T150000
+SUMMARY:Sundae Sermon Holiday Party and Dance for Cancer Awareness
+LOCATION:The Africa Center\, East Harlem (South)
+DESCRIPTION:DJ Stormin' Norman and Salah Ananse close out Sundae Sermon's y
+ 
+ear with a holiday dance for cancer awareness. Tickets & info: https://www.
+ 
+eventbrite.com/e/sundae-sermon-holiday-party-and-dance-for-cancer-awareness
+ 
+-tickets-2006225932771
+URL:https://www.eventbrite.com/e/sundae-sermon-holiday-party-and-dance-for-
+ 
+cancer-awareness-tickets-2006225932771
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-24@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T120000
+DTEND;TZID=America/New_York:20261220T140000
+SUMMARY:Ukrainian Didukh Workshop
+LOCATION:54 Eldridge St\, Chinatown-Two Bridges
+DESCRIPTION:Make a traditional Ukrainian Didukh harvest sheaf with natural 
+ 
+materials — only a couple of spots were left this morning. Tickets & info
+ 
+: https://luma.com/5tul3ggx
+URL:https://luma.com/5tul3ggx
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-25@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T160000
+SUMMARY:Forgot Machine · Robots that Know When They Don’t Know
+LOCATION:56 Bogart St\, East Williamsburg
+DESCRIPTION:Princeton roboticist May Mei on robots that recognize the limit
+ 
+s of their own knowledge\, plus discussion in Bushwick. Tickets & info: htt
+ 
+ps://luma.com/4nnnv4r1
+URL:https://luma.com/4nnnv4r1
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-26@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T170000
+SUMMARY:Rest in Pace: Winter Solstice
+LOCATION:Green-Wood Cemetery\, Green-Wood Cemetery
+DESCRIPTION:A leisurely\, story-filled solstice walk through Green-Wood as 
+ 
+the shortest day turns to the longest night. Tickets & info: https://www.gr
+ 
+een-wood.com/event/rest-in-pace-winter-solstice/
+URL:https://www.green-wood.com/event/rest-in-pace-winter-solstice/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-27@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T170000
+SUMMARY:New York Sign Museum Tour
+LOCATION:2465 Atlantic Ave\, Ocean Hill
+DESCRIPTION:Tour Noble Signs' collection of rescued New York signage inside
+ 
+ its Ocean Hill shop. Tickets & info: https://www.eventbrite.com/e/new-york
+ 
+-sign-museum-december-20th-tour-300pm-tickets-2003465384898
+URL:https://www.eventbrite.com/e/new-york-sign-museum-december-20th-tour-30
+ 
+0pm-tickets-2003465384898
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261220-28@concierge
+DTSTAMP:20261220T130133Z
+DTSTART;TZID=America/New_York:20261220T170000
+DTEND;TZID=America/New_York:20261220T190000
+SUMMARY:Lucha XMas Brooklyn
+LOCATION:The Brooklyn Monarch\, East Williamsburg
+DESCRIPTION:Santa vs. The Grinch in high-flying lucha libre action at The B
+ 
+rooklyn Monarch. Tickets & info: https://www.eventbrite.com/e/lucha-xmas-br
+ 
+ooklyn-tickets-2005514062548
+URL:https://www.eventbrite.com/e/lucha-xmas-brooklyn-tickets-2005514062548
+END:VEVENT
+END:VCALENDAR
