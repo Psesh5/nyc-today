@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261222-0@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T213000
+SUMMARY:Maria Stuarda
+LOCATION:Metropolitan Opera House\, Upper West Side
+DESCRIPTION:Final performance of the run: Lisette Oropesa and Angela Meade 
+ 
+as rival queens in Donizetti's bel canto showdown\, tickets from $33. Ticke
+ 
+ts & info: https://www.metopera.org/season/2026-27-season/maria-stuarda/
+URL:https://www.metopera.org/season/2026-27-season/maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-1@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Chris Botti
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Trumpeter Chris Botti's holiday run at the Blue Note — polish
+ 
+ed\, festive\, and very December-in-New-York. Tickets & info: https://www.t
+ 
+icketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237944
+URL:https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets
+ 
+/14237944
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-2@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Eric Benet
+LOCATION:Sony Hall\, Midtown
+DESCRIPTION:R&B crooner Eric Benet in cabaret mode at Sony Hall. Tickets & 
+ 
+info: https://www.ticketmaster.com/eric-benet-new-york-new-york-12-22-2026/
+ 
+event/00006532CEFACA5A
+URL:https://www.ticketmaster.com/eric-benet-new-york-new-york-12-22-2026/ev
+ 
+ent/00006532CEFACA5A
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-3@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T183000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:Ajile | Jules Daud | Gary Hood
+LOCATION:Berlin\, East Village
+DESCRIPTION:A cheap\, scrappy East Village triple bill at Berlin — the ki
+ 
+nd of $13 night that keeps the scene alive. Tickets & info: https://www.tic
+ 
+ketweb.com/event/ajile-jules-daud-berlin-tickets/15106953
+URL:https://www.ticketweb.com/event/ajile-jules-daud-berlin-tickets/1510695
+ 
+3
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-4@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Stoop East
+LOCATION:Bowery Palace\, East Village
+DESCRIPTION:Year-end hip-hop showcase at Bowery Palace with Moses the Marau
+ 
+der\, Rhakim Ali and more emerging NYC voices. Tickets & info: https://www.
+ 
+ticketweb.com/event/stoop-east-bowery-palace-tickets/15084533
+URL:https://www.ticketweb.com/event/stoop-east-bowery-palace-tickets/150845
+ 
+33
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-5@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T213000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:The Ailey company's City Center season — Revelations-era powe
+ 
+r and precision in Hell's Kitchen. Tickets & info: https://www.ticketmaster
+ 
+.com/event/Z7r9jZ1AAvxxv
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxxv
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-6@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side
+DESCRIPTION:August Wilson's Pittsburgh Cycle gem at Lincoln Center's intima
+ 
+te Newhouse Theater. Tickets & info: https://www.ticketmaster.com/august-wi
+ 
+lsons-seven-guitars-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ1AvZo-V
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-22-2026/event/Z1r9uZruZqGZ1AvZo-V
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-7@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Much Ado About Nothing
+LOCATION:Winter Garden Theatre\, Midtown
+DESCRIPTION:First preview of a new Shakespeare staging at the Winter Garden
+ 
+ — be there before the reviews land. Tickets & info: https://www.ticketma
+ 
+ster.com/much-ado-about-nothing-new-york-new-york-12-22-2026/event/Z1r9uZru
+ 
+ZqGZ17Jbqo
+URL:https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-1
+ 
+2-22-2026/event/Z1r9uZruZqGZ17Jbqo
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-8@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:A View from the Bridge
+LOCATION:La MaMa\, East Village
+DESCRIPTION:Arthur Miller's waterfront tragedy staged at experimental La Ma
+ 
+Ma in the East Village. Tickets & info: https://www.ticketmaster.com/event/
+ 
+Z7r9jZ1AAZ7fe
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ7fe
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-9@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Billy Crystal: 860
+LOCATION:Imperial Theatre - NY\, Hell's Kitchen
+DESCRIPTION:Billy Crystal's solo Broadway show at the Imperial — a rare\,
+ 
+ limited-engagement night of storytelling. Tickets & info: https://www.tick
+ 
+etmaster.com/billy-crystal-860-new-york-new-york-12-22-2026/event/Z1r9uZruZ
+ 
+qGZ1AvZa_g
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-22-
+ 
+2026/event/Z1r9uZruZqGZ1AvZa_g
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-10@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Comic Strip Live 50th Anniversary Show
+LOCATION:Comic Strip Live\, Upper East Side
+DESCRIPTION:Fifty years of the Comic Strip celebrated by comics from HBO\, 
+ 
+The Tonight Show and SNL. Tickets & info: https://www.eventbrite.com/e/barr
+ 
+y-weintraub-harrison-greenbaum-alli-breen-mike-yard-marla-schultz-tickets-2
+ 
+005162122887
+URL:https://www.eventbrite.com/e/barry-weintraub-harrison-greenbaum-alli-br
+ 
+een-mike-yard-marla-schultz-tickets-2005162122887
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-11@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Nice Try (new-material night)
+LOCATION:New York Comedy Club on 4th Street\, East Village
+DESCRIPTION:Kaneez Surka\, Eric Neumann and friends test fresh jokes live\,
+ 
+ hosted by Daily Show correspondent Michael Kosta — only a handful of sea
+ 
+ts left. Tickets & info: https://newyorkcomedyclub.com/events/nice-try-ft-k
+ 
+aneez-surka-eric-neumann-ashley-austin-morris-kevin-dombrowski
+URL:https://newyorkcomedyclub.com/events/nice-try-ft-kaneez-surka-eric-neum
+ 
+ann-ashley-austin-morris-kevin-dombrowski
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-12@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T213000
+DTEND;TZID=America/New_York:20261222T233000
+SUMMARY:Freedumb Show's Holiday Spectacular
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Ex-Late Show writers and animators keep the Colbert holiday-car
+ 
+toon tradition alive at Caveat\, Cartoon Santa included. Tickets & info: ht
+ 
+tps://www.eventbrite.com/e/freedumb-shows-holiday-spectacular-tickets-20048
+ 
+21202184
+URL:https://www.eventbrite.com/e/freedumb-shows-holiday-spectacular-tickets
+ 
+-2004821202184
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-13@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Not Ripe Bananas
+LOCATION:West Side Comedy Club\, Upper West Side
+DESCRIPTION:No-cover weekly where comics work out fresh material under Play
+ 
+a Betty's — green jokes\, seasoned comedians. Tickets & info: https://wes
+ 
+tsidecomedyclub.com/shows/not-ripe-bananas-9278
+URL:https://westsidecomedyclub.com/shows/not-ripe-bananas-9278
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-14@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T154500
+DTEND;TZID=America/New_York:20261222T174500
+SUMMARY:A Separation
+LOCATION:Metrograph\, Chinatown
+DESCRIPTION:Asghar Farhadi's Oscar-winning marital drama on 35mm at Metrogr
+ 
+aph — an afternoon masterclass. Tickets & info: https://metrograph.com/fi
+ 
+lm/9999002406-a-separation/
+URL:https://metrograph.com/film/9999002406-a-separation/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-15@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T191000
+DTEND;TZID=America/New_York:20261222T211000
+SUMMARY:The Devils
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Ken Russell's once-banned 1971 fever dream on the IFC Center sc
+ 
+reen. Tickets & info: https://www.ifccenter.com/films/the-devils/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-16@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T213000
+DTEND;TZID=America/New_York:20261222T233000
+SUMMARY:Stalker
+LOCATION:Metrograph\, Chinatown
+DESCRIPTION:Tarkovsky's hypnotic pilgrimage into the Zone\, late at Metrogr
+ 
+aph — bring patience\, leave changed. Tickets & info: https://metrograph.
+ 
+com/film/9999001012-stalker/
+URL:https://metrograph.com/film/9999001012-stalker/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-17@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor\, Staten Island
+DESCRIPTION:Handcrafted illuminated lanterns and acrobatic performances acr
+ 
+oss Snug Harbor for its 50th anniversary season. Tickets & info: http://www
+ 
+.nycgovparks.org/events/2026/12/22/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/22/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-18@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T183000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:Winter Solstice Ecstatic Dance with Dance Beyond
+LOCATION:Judson Memorial Church - New York City\, Greenwich Village
+DESCRIPTION:Dance out the longest night of the year at Judson Memorial Chur
+ 
+ch. Tickets & info: https://www.eventbrite.com/e/winter-solstice-ecstatic-d
+ 
+ance-with-dance-beyond-tickets-2003745037346
+URL:https://www.eventbrite.com/e/winter-solstice-ecstatic-dance-with-dance-
+ 
+beyond-tickets-2003745037346
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-19@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Japanese Tea Ceremony Workshop
+LOCATION:RESOBOX East Village\, East Village
+DESCRIPTION:A traditional tea ceremony workshop at RESOBOX\, rooted in an 8
+ 
+00-year-old practice. Tickets & info: https://www.eventbrite.com/e/japanese
+ 
+-tea-ceremony-workshop-at-the-table-tickets-2003257020675
+URL:https://www.eventbrite.com/e/japanese-tea-ceremony-workshop-at-the-tabl
+ 
+e-tickets-2003257020675
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-20@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T183000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:Pasta Making & Cheese Tasting at Murray's
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Roll fresh pasta by hand\, then taste your way through Murray's
+ 
+ cheese counter. Tickets & info: https://www.eventbrite.com/e/holiday-flash
+ 
+-sale-pasta-making-cheese-tasting-tickets-2002310413347
+URL:https://www.eventbrite.com/e/holiday-flash-sale-pasta-making-cheese-tas
+ 
+ting-tickets-2002310413347
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-21@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T200000
+SUMMARY:Chef's Dinner: Rome
+LOCATION:Eataly NYC Flatiron\, Flatiron
+DESCRIPTION:Eataly's Scuola chef cooks a four-course Roman meal in front of
+ 
+ you — splurge territory\, deliciously so. Tickets & info: https://www.ev
+ 
+entbrite.com/e/chefs-dinner-rome-tickets-2004451483345
+URL:https://www.eventbrite.com/e/chefs-dinner-rome-tickets-2004451483345
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-22@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T080000
+DTEND;TZID=America/New_York:20261222T100000
+SUMMARY:Ice Skating at Bryant Park Winter Village
+LOCATION:Bryant Park\, Midtown
+DESCRIPTION:Free-admission skating under the Midtown skyline (rentals extra
+ 
+) — reserve a slot and glide. Tickets & info: https://bryantpark.org/cale
+ 
+ndar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-22
+URL:https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-p
+ 
+ark-late-closing/2026-12-22
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-23@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T184500
+DTEND;TZID=America/New_York:20261222T204500
+SUMMARY:NYRR Open Run: Brooklyn Bridge Park
+LOCATION:Pier 6 (in Brooklyn Bridge Park)\, Brooklyn Bridge Park
+DESCRIPTION:Free ~3-mile community run with Brooklyn Bridge\, Statue of Lib
+ 
+erty and skyline views. Tickets & info: http://www.nycgovparks.org/events/2
+ 
+026/12/22/nyrr-open-run-brooklyn-bridge-park
+URL:http://www.nycgovparks.org/events/2026/12/22/nyrr-open-run-brooklyn-bri
+ 
+dge-park
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-24@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T171500
+DTEND;TZID=America/New_York:20261222T191500
+SUMMARY:Silent Writing Happy Hour
+LOCATION:Pete's Candy Store\, Williamsburg
+DESCRIPTION:Write in companionable silence at Pete's Candy Store\, then soc
+ 
+ialize after — Williamsburg's gentlest happy hour. Tickets & info: https:
+ 
+//www.eventbrite.com/e/silent-writing-happy-hour-tickets-1999636565797
+URL:https://www.eventbrite.com/e/silent-writing-happy-hour-tickets-19996365
+ 
+65797
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-25@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:The Office Trivia: Christmas Party Episodes
+LOCATION:Slattery's Midtown Pub\, Midtown
+DESCRIPTION:Office trivia built entirely around the Christmas party episode
+ 
+s at Slattery's Midtown Pub. Tickets & info: https://www.eventbrite.com/e/t
+ 
+he-office-trivia-christmas-party-episodes-tickets-2003001941727
+URL:https://www.eventbrite.com/e/the-office-trivia-christmas-party-episodes
+ 
+-tickets-2003001941727
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-26@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:New York Rangers vs. New Jersey Devils
+LOCATION:Madison Square Garden\, Midtown
+DESCRIPTION:Rangers–Devils rivalry night at the Garden\, three days befor
+ 
+e Christmas. Tickets & info: https://www.ticketmaster.com/new-york-rangers-
+ 
+vs-new-jersey-new-york-new-york-12-22-2026/event/3B0064F1B1E1446F
+URL:https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-ne
+ 
+w-york-12-22-2026/event/3B0064F1B1E1446F
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261222-27@concierge
+DTSTAMP:20261222T130203Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Dyker Heights Christmas Lights Tour
+LOCATION:Dyker Heights\, Dyker Heights
+DESCRIPTION:Walk the most over-the-top holiday light displays in America wi
+ 
+th a local guide. Tickets & info: https://www.eventbrite.com/e/nyc-dyker-he
+ 
+ights-christmas-lights-bus-tour-guided-walk-tickets-2006956941237
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tou
+ 
+r-guided-walk-tickets-2006956941237
+END:VEVENT
+END:VCALENDAR

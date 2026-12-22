@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Tuesday, December 22</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Tuesday, December 22</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-22.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Maria Stuarda">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.metopera.org/season/2026-27-season/maria-stuarda/">Maria Stuarda</a></h3>
+<div class="meta">7:30 PM · Metropolitan Opera House, Upper West Side · $33</div>
+<p>Final performance of the run: Lisette Oropesa and Angela Meade as rival queens in Donizetti&#x27;s bel canto showdown, tickets from $33.</p>
+<a class="tickets" href="https://www.metopera.org/season/2026-27-season/maria-stuarda/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Chris Botti">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237944">Chris Botti</a></h3>
+<div class="meta">7:00 PM · Blue Note Jazz Club, Greenwich Village · $89.12</div>
+<p>Trumpeter Chris Botti&#x27;s holiday run at the Blue Note — polished, festive, and very December-in-New-York.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237944">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Eric Benet">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/eric-benet-new-york-new-york-12-22-2026/event/00006532CEFACA5A">Eric Benet</a></h3>
+<div class="meta">8:00 PM · Sony Hall, Midtown</div>
+<p>R&amp;B crooner Eric Benet in cabaret mode at Sony Hall.</p>
+<a class="tickets" href="https://www.ticketmaster.com/eric-benet-new-york-new-york-12-22-2026/event/00006532CEFACA5A">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Ajile | Jules Daud | Gary Hood">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/ajile-jules-daud-berlin-tickets/15106953">Ajile | Jules Daud | Gary Hood</a></h3>
+<div class="meta">6:30 PM · Berlin, East Village · $13.22</div>
+<p>A cheap, scrappy East Village triple bill at Berlin — the kind of $13 night that keeps the scene alive.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/ajile-jules-daud-berlin-tickets/15106953">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Stoop East">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/stoop-east-bowery-palace-tickets/15084533">Stoop East</a></h3>
+<div class="meta">8:00 PM · Bowery Palace, East Village · $12.44</div>
+<p>Year-end hip-hop showcase at Bowery Palace with Moses the Marauder, Rhakim Ali and more emerging NYC voices.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/stoop-east-bowery-palace-tickets/15084533">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-5" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxv">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">7:30 PM · New York City Center, Hell&#x27;s Kitchen</div>
+<p>The Ailey company&#x27;s City Center season — Revelations-era power and precision in Hell&#x27;s Kitchen.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvxxv">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ1AvZo-V">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">7:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side</div>
+<p>August Wilson&#x27;s Pittsburgh Cycle gem at Lincoln Center&#x27;s intimate Newhouse Theater.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ1AvZo-V">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Much Ado About Nothing">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ17Jbqo">Much Ado About Nothing</a></h3>
+<div class="meta">7:00 PM · Winter Garden Theatre, Midtown</div>
+<p>First preview of a new Shakespeare staging at the Winter Garden — be there before the reviews land.</p>
+<a class="tickets" href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ17Jbqo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="A View from the Bridge">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZ7fe">A View from the Bridge</a></h3>
+<div class="meta">7:00 PM · La MaMa, East Village</div>
+<p>Arthur Miller&#x27;s waterfront tragedy staged at experimental La MaMa in the East Village.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZ7fe">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-9" data-name="Billy Crystal: 860">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ1AvZa_g">Billy Crystal: 860</a></h3>
+<div class="meta">8:00 PM · Imperial Theatre - NY, Hell&#x27;s Kitchen</div>
+<p>Billy Crystal&#x27;s solo Broadway show at the Imperial — a rare, limited-engagement night of storytelling.</p>
+<a class="tickets" href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-22-2026/event/Z1r9uZruZqGZ1AvZa_g">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Comic Strip Live 50th Anniversary Show">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/barry-weintraub-harrison-greenbaum-alli-breen-mike-yard-marla-schultz-tickets-2005162122887">Comic Strip Live 50th Anniversary Show</a></h3>
+<div class="meta">8:00 PM · Comic Strip Live, Upper East Side · $25.71</div>
+<p>Fifty years of the Comic Strip celebrated by comics from HBO, The Tonight Show and SNL.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/barry-weintraub-harrison-greenbaum-alli-breen-mike-yard-marla-schultz-tickets-2005162122887">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Nice Try (new-material night)">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/nice-try-ft-kaneez-surka-eric-neumann-ashley-austin-morris-kevin-dombrowski">Nice Try (new-material night)</a></h3>
+<div class="meta">8:00 PM · New York Comedy Club on 4th Street, East Village · $30.85</div>
+<p>Kaneez Surka, Eric Neumann and friends test fresh jokes live, hosted by Daily Show correspondent Michael Kosta — only a handful of seats left.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/nice-try-ft-kaneez-surka-eric-neumann-ashley-austin-morris-kevin-dombrowski">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Freedumb Show&#x27;s Holiday Spectacular">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/freedumb-shows-holiday-spectacular-tickets-2004821202184">Freedumb Show&#x27;s Holiday Spectacular</a></h3>
+<div class="meta">9:30 PM · Caveat, Lower East Side · $18.76</div>
+<p>Ex-Late Show writers and animators keep the Colbert holiday-cartoon tradition alive at Caveat, Cartoon Santa included.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/freedumb-shows-holiday-spectacular-tickets-2004821202184">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Not Ripe Bananas">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://westsidecomedyclub.com/shows/not-ripe-bananas-9278">Not Ripe Bananas</a></h3>
+<div class="meta">8:00 PM · West Side Comedy Club, Upper West Side · Free</div>
+<p>No-cover weekly where comics work out fresh material under Playa Betty&#x27;s — green jokes, seasoned comedians.</p>
+<a class="tickets" href="https://westsidecomedyclub.com/shows/not-ripe-bananas-9278">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-14" data-name="A Separation">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999002406-a-separation/">A Separation</a></h3>
+<div class="meta">3:45 PM · Metrograph, Chinatown</div>
+<p>Asghar Farhadi&#x27;s Oscar-winning marital drama on 35mm at Metrograph — an afternoon masterclass.</p>
+<a class="tickets" href="https://metrograph.com/film/9999002406-a-separation/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="The Devils">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/the-devils/">The Devils</a></h3>
+<div class="meta">7:10 PM · IFC Center, Greenwich Village</div>
+<p>Ken Russell&#x27;s once-banned 1971 fever dream on the IFC Center screen.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/the-devils/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Stalker">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001012-stalker/">Stalker</a></h3>
+<div class="meta">9:30 PM · Metrograph, Chinatown</div>
+<p>Tarkovsky&#x27;s hypnotic pilgrimage into the Zone, late at Metrograph — bring patience, leave changed.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001012-stalker/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-17" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/22/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor, Staten Island · $18</div>
+<p>Handcrafted illuminated lanterns and acrobatic performances across Snug Harbor for its 50th anniversary season.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/22/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Winter Solstice Ecstatic Dance with Dance Beyond">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/winter-solstice-ecstatic-dance-with-dance-beyond-tickets-2003745037346">Winter Solstice Ecstatic Dance with Dance Beyond</a></h3>
+<div class="meta">6:30 PM · Judson Memorial Church - New York City, Greenwich Village · $33.85</div>
+<p>Dance out the longest night of the year at Judson Memorial Church.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/winter-solstice-ecstatic-dance-with-dance-beyond-tickets-2003745037346">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-19" data-name="Japanese Tea Ceremony Workshop">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/japanese-tea-ceremony-workshop-at-the-table-tickets-2003257020675">Japanese Tea Ceremony Workshop</a></h3>
+<div class="meta">7:00 PM · RESOBOX East Village, East Village · $65.87</div>
+<p>A traditional tea ceremony workshop at RESOBOX, rooted in an 800-year-old practice.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/japanese-tea-ceremony-workshop-at-the-table-tickets-2003257020675">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Pasta Making &amp; Cheese Tasting at Murray&#x27;s">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/holiday-flash-sale-pasta-making-cheese-tasting-tickets-2002310413347">Pasta Making &amp; Cheese Tasting at Murray&#x27;s</a></h3>
+<div class="meta">6:30 PM · Murray&#x27;s Cheese Shop, West Village · $71.72</div>
+<p>Roll fresh pasta by hand, then taste your way through Murray&#x27;s cheese counter.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/holiday-flash-sale-pasta-making-cheese-tasting-tickets-2002310413347">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-21" data-name="Chef&#x27;s Dinner: Rome">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/chefs-dinner-rome-tickets-2004451483345">Chef&#x27;s Dinner: Rome</a></h3>
+<div class="meta">6:00 PM · Eataly NYC Flatiron, Flatiron · $152.52</div>
+<p>Eataly&#x27;s Scuola chef cooks a four-course Roman meal in front of you — splurge territory, deliciously so.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/chefs-dinner-rome-tickets-2004451483345">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-22" data-name="Ice Skating at Bryant Park Winter Village">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-22">Ice Skating at Bryant Park Winter Village</a></h3>
+<div class="meta">8:00 AM · Bryant Park, Midtown · Free</div>
+<p>Free-admission skating under the Midtown skyline (rentals extra) — reserve a slot and glide.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-22">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="NYRR Open Run: Brooklyn Bridge Park">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/22/nyrr-open-run-brooklyn-bridge-park">NYRR Open Run: Brooklyn Bridge Park</a></h3>
+<div class="meta">6:45 PM · Pier 6 (in Brooklyn Bridge Park), Brooklyn Bridge Park · Free</div>
+<p>Free ~3-mile community run with Brooklyn Bridge, Statue of Liberty and skyline views.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/22/nyrr-open-run-brooklyn-bridge-park">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-24" data-name="Silent Writing Happy Hour">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/silent-writing-happy-hour-tickets-1999636565797">Silent Writing Happy Hour</a></h3>
+<div class="meta">5:15 PM · Pete&#x27;s Candy Store, Williamsburg · Free</div>
+<p>Write in companionable silence at Pete&#x27;s Candy Store, then socialize after — Williamsburg&#x27;s gentlest happy hour.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/silent-writing-happy-hour-tickets-1999636565797">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-25" data-name="The Office Trivia: Christmas Party Episodes">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-office-trivia-christmas-party-episodes-tickets-2003001941727">The Office Trivia: Christmas Party Episodes</a></h3>
+<div class="meta">7:00 PM · Slattery&#x27;s Midtown Pub, Midtown · Free</div>
+<p>Office trivia built entirely around the Christmas party episodes at Slattery&#x27;s Midtown Pub.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-office-trivia-christmas-party-episodes-tickets-2003001941727">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-26" data-name="New York Rangers vs. New Jersey Devils">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-new-york-12-22-2026/event/3B0064F1B1E1446F">New York Rangers vs. New Jersey Devils</a></h3>
+<div class="meta">7:00 PM · Madison Square Garden, Midtown</div>
+<p>Rangers–Devils rivalry night at the Garden, three days before Christmas.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-new-york-12-22-2026/event/3B0064F1B1E1446F">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-27" data-name="Dyker Heights Christmas Lights Tour">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956941237">Dyker Heights Christmas Lights Tour</a></h3>
+<div class="meta">7:00 PM · Dyker Heights, Dyker Heights · $32.78</div>
+<p>Walk the most over-the-top holiday light displays in America with a local guide.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956941237">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-22";
+const NAMES = ["Maria Stuarda", "Chris Botti", "Eric Benet", "Ajile | Jules Daud | Gary Hood", "Stoop East", "Alvin Ailey Dance Theater", "August Wilson's Seven Guitars", "Much Ado About Nothing", "A View from the Bridge", "Billy Crystal: 860", "Comic Strip Live 50th Anniversary Show", "Nice Try (new-material night)", "Freedumb Show's Holiday Spectacular", "Not Ripe Bananas", "A Separation", "The Devils", "Stalker", "Winter Lantern Festival", "Winter Solstice Ecstatic Dance with Dance Beyond", "Japanese Tea Ceremony Workshop", "Pasta Making & Cheese Tasting at Murray's", "Chef's Dinner: Rome", "Ice Skating at Bryant Park Winter Village", "NYRR Open Run: Brooklyn Bridge Park", "Silent Writing Happy Hour", "The Office Trivia: Christmas Party Episodes", "New York Rangers vs. New Jersey Devils", "Dyker Heights Christmas Lights Tour"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
