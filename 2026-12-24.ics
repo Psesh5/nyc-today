@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261224-0@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T140000
+SUMMARY:The Magic Flute
+LOCATION:Metropolitan Opera House\, Lincoln Square
+DESCRIPTION:A Christmas Eve matinee of Mozart's fairy tale at the Met — t
+ 
+ickets from $33\, and you'll be out in daylight. Tickets & info: https://ww
+ 
+w.metopera.org/season/2026-27-season/the-magic-flute/
+URL:https://www.metopera.org/season/2026-27-season/the-magic-flute/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-1@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T133000
+DTEND;TZID=America/New_York:20261224T153000
+SUMMARY:Harlem Gospel Choir
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:The world-famous choir's Christmas Eve brunch set at the Blue N
+ 
+ote — doors at noon\, $20 minimum per person. Tickets & info: https://www
+ 
+.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tic
+ 
+kets/15030293
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-not
+ 
+e-jazz-club-tickets/15030293
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-2@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T190000
+SUMMARY:Christmas Caroling at Washington Square
+LOCATION:Washington Square Park Arch\, Greenwich Village
+DESCRIPTION:A 103-year-old Village sing-along under the Arch tree — brass
+ 
+ quartet\, free songbooks while they last\, no ticket needed. Tickets & inf
+ 
+o: https://www.washingtonsquarenyc.org/events/2019/12/24/christmas-eve-caro
+ 
+ling-myf7g-txrn7-pbwc5-pzfbr-p37y8-lbh34
+URL:https://www.washingtonsquarenyc.org/events/2019/12/24/christmas-eve-car
+ 
+oling-myf7g-txrn7-pbwc5-pzfbr-p37y8-lbh34
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-3@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T193000
+SUMMARY:Christmas with Champian Fulton
+LOCATION:Birdland Jazz Club\, Hell's Kitchen
+DESCRIPTION:Pianist-singer Champian Fulton's early Christmas Eve set at Bir
+ 
+dland — swing standards\, done by 6:45. Tickets & info: https://www.ticke
+ 
+tweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15
+ 
+005903
+URL:https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland
+ 
+-jazz-club-tickets/15005903
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-4@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T210000
+SUMMARY:Chris Botti
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Botti's annual Blue Note holiday residency lands on Christmas E
+ 
+ve — polished trumpet in a small room. Tickets & info: https://www.ticket
+ 
+web.com/event/chris-botti-blue-note-jazz-club-tickets/14237724
+URL:https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets
+ 
+/14237724
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-5@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261225T000000
+SUMMARY:XMAS EVE HOLIDAY JAM | Soul in the Horn
+LOCATION:The Chocolate Factory\, 70 Scott Ave\, Bushwick
+DESCRIPTION:Skip the quiet night in — Natasha Diggs and Grandmaster Flash
+ 
+ lead a house\, soul\, disco and funk dance floor till late. Tickets & info
+ 
+: https://www.eventbrite.com/e/xmas-eve-holiday-jam-soul-in-the-horn-brookl
+ 
+yn-ny-dec-24-tickets-2003798813191
+URL:https://www.eventbrite.com/e/xmas-eve-holiday-jam-soul-in-the-horn-broo
+ 
+klyn-ny-dec-24-tickets-2003798813191
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-6@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T130000
+SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown
+DESCRIPTION:The 11am show (also 2\, 5 and 8pm) — the full Rockettes spect
+ 
+acle\, still on sale this morning. Tickets & info: https://www.ticketmaster
+ 
+.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-24-
+ 
+2026/event/3C006457D19D20D0
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-24-2026/event/3C006457D19D20D0
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-7@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T150000
+SUMMARY:A Christmas Carol
+LOCATION:Perelman Performing Arts Center\, Tribeca
+DESCRIPTION:Dickens at PAC NYC for a Christmas Eve matinee — heads up\, r
+ 
+emaining tickets are pricey and thin. Tickets & info: https://pacnyc.org/wh
+ 
+ats-on/a-christmas-carol-2026/
+URL:https://pacnyc.org/whats-on/a-christmas-carol-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-8@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T140000
+DTEND;TZID=America/New_York:20261224T160000
+SUMMARY:George Balanchine's The Nutcracker
+LOCATION:David H. Koch Theater\, Lincoln Square
+DESCRIPTION:NYCB's only Christmas Eve performance — the 2pm matinee\, the
+ 
+n the company takes the night off. Tickets & info: https://www.ticketmaster
+ 
+.com/event/Z7r9jZ1AAZe0F
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZe0F
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-9@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T140000
+DTEND;TZID=America/New_York:20261224T160000
+SUMMARY:Alvin Ailey American Dance Theater
+LOCATION:New York City Center\, Midtown
+DESCRIPTION:A matinee of Forsythe\, Neenan and Grace (no Revelations this t
+ 
+ime) — tickets from $45\, fees included. Tickets & info: https://www.nyci
+ 
+tycenter.org/events/2026-2027-alvin-ailey-american-dance-theater
+URL:https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-danc
+ 
+e-theater
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-10@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T180000
+SUMMARY:A Christmas Carol at the Merchant's House
+LOCATION:Merchant's House Museum\, Greenwich Village
+DESCRIPTION:Dickens performed inside a preserved 19th-century townhouse —
+ 
+ $50-$130\, and there's a 6:30pm show too. Tickets & info: http://www.nycgo
+ 
+vparks.org/events/2026/12/24/a-christmas-carol-at-the-merchants-house
+URL:http://www.nycgovparks.org/events/2026/12/24/a-christmas-carol-at-the-m
+ 
+erchants-house
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-11@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T103500
+DTEND;TZID=America/New_York:20261224T123500
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Last day of IFC's run — Michael Caine\, Gonzo as Dickens\, an
+ 
+d the best Christmas movie argument settled. Tickets & info: https://www.if
+ 
+ccenter.com/films/the-muppet-christmas-carol/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-12@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T210000
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Capra on Christmas Eve at IFC (also 1:20\, 4:10 and 9:45pm) —
+ 
+ bring tissues\, leave humming. Tickets & info: https://www.ifccenter.com/f
+ 
+ilms/its-a-wonderful-life/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-13@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T191500
+DTEND;TZID=America/New_York:20261224T211500
+SUMMARY:Carol [35mm]
+LOCATION:Metrograph\, Chinatown
+DESCRIPTION:Todd Haynes' wintry romance on 35mm — the most elegant Christ
+ 
+mas Eve screening in the city. Tickets & info: https://metrograph.com/film/
+ 
+9999000056-carol-35mm/
+URL:https://metrograph.com/film/9999000056-carol-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-14@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T210000
+SUMMARY:Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All
+LOCATION:New York Comedy Club on 4th Street\, East Village
+DESCRIPTION:A Christmas Eve stand-up show for everyone not doing the family
+ 
+ thing — $29\, tickets still open. Tickets & info: https://newyorkcomedyc
+ 
+lub.com/events/aruba-ray-the-red-nosed-reindeer-xmas-eve-stand-up-for-all
+URL:https://newyorkcomedyclub.com/events/aruba-ray-the-red-nosed-reindeer-x
+ 
+mas-eve-stand-up-for-all
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-15@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T220000
+SUMMARY:Stand-up at Comedy Cellar (Village Underground)
+LOCATION:Comedy Cellar (Village Underground)\, Greenwich Village
+DESCRIPTION:Julio Diaz\, Keith Robinson\, Lenny Marcus\, Maddie Wiener and 
+ 
+Opey Olagbaju — holiday pricing\, two-item minimum\, 21+. Tickets & info:
+ 
+ https://www.comedycellar.com/reservations-newyork/?showid=1798142400
+URL:https://www.comedycellar.com/reservations-newyork/?showid=1798142400
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-16@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T203000
+DTEND;TZID=America/New_York:20261224T223000
+SUMMARY:Kosher Komedy "SINGLES NIGHT"
+LOCATION:Broadway Comedy Club\, Hell's Kitchen
+DESCRIPTION:Jewish Christmas Eve\, comedy-club edition — headliner stand-
+ 
+up\, matchmaker mingling and speed dating after\; advance sales end 2pm. Ti
+ 
+ckets & info: https://donyc.com/events/2026/12/24/kosher-komedy-singles-nig
+ 
+ht-tickets
+URL:https://donyc.com/events/2026/12/24/kosher-komedy-singles-night-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-17@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T090000
+DTEND;TZID=America/New_York:20261224T110000
+SUMMARY:44th Annual Wreath Interpretations at the Arsenal Gallery
+LOCATION:Arsenal Gallery\, Central Park\, Central Park
+DESCRIPTION:Artists reinvent the holiday wreath at the Arsenal — free\, o
+ 
+pen 9 to 5\, an easy Central Park detour. Tickets & info: http://www.nycgov
+ 
+parks.org/events/2026/12/24/44th-annual-wreath-interpretations-at-the-arsen
+ 
+al-gallery
+URL:http://www.nycgovparks.org/events/2026/12/24/44th-annual-wreath-interpr
+ 
+etations-at-the-arsenal-gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-18@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Staten Island
+DESCRIPTION:Glowing lantern sculptures at Snug Harbor\, 5-10pm (last entry 
+ 
+9) — tickets from $18\, worth the ferry. Tickets & info: http://www.nycgo
+ 
+vparks.org/events/2026/12/24/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/24/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-19@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T210000
+SUMMARY:Lipstick & Tarot Readings at Théâtre XIV
+LOCATION:Théâtre XIV by Company XIV\, Bushwick
+DESCRIPTION:Company XIV's burlesque-adjacent tarot night in Bushwick — 21
+ 
++\, a very non-traditional Christmas Eve. Tickets & info: https://www.event
+ 
+brite.com/e/lipstick-tarot-readings-at-theatre-xiv-registration-20023538181
+ 
+72
+URL:https://www.eventbrite.com/e/lipstick-tarot-readings-at-theatre-xiv-reg
+ 
+istration-2002353818172
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-20@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T180000
+SUMMARY:The Gift of Giving: Christmas Eve Skate & Toy Drive
+LOCATION:Xanadu\, 262 Starr Street\, Bushwick
+DESCRIPTION:Roller-skate Christmas Eve and bring a new\, unwrapped toy to d
+ 
+onate — disco\, funk and R&B on the rink\; rental not included. Tickets &
+ 
+ info: https://dice.fm/event/dlkedv-the-gift-of-giving-christmas-eve-skate-
+ 
+toy-drive-skate-24th-dec-xanadu-new-york-city-tickets
+URL:https://dice.fm/event/dlkedv-the-gift-of-giving-christmas-eve-skate-toy
+ 
+-drive-skate-24th-dec-xanadu-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-21@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T140000
+SUMMARY:Juggling Class
+LOCATION:Bryant Park\, Midtown
+DESCRIPTION:Free lunchtime juggling in Bryant Park\, equipment provided —
+ 
+ learn a party trick by 1pm. Tickets & info: https://bryantpark.org/calenda
+ 
+r/event/juggling-weekday/2026-12-24
+URL:https://bryantpark.org/calendar/event/juggling-weekday/2026-12-24
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-22@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T193000
+SUMMARY:Hands-On: Ravioli | Cacio e Pepe
+LOCATION:Eataly NYC Flatiron\, Flatiron
+DESCRIPTION:Roll your own ravioli at Eataly on Christmas Eve — pricey at 
+ 
+$141\, but you eat the evidence. Tickets & info: https://www.eventbrite.com
+ 
+/e/hands-on-ravioli-cacio-e-pepe-tickets-2004496948332
+URL:https://www.eventbrite.com/e/hands-on-ravioli-cacio-e-pepe-tickets-2004
+ 
+496948332
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-23@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T203000
+SUMMARY:Public Craft Night
+LOCATION:NYC Resistor\, Downtown Brooklyn
+DESCRIPTION:The hackerspace's free open craft night\, 6:30-9:30pm — bring
+ 
+ a project\, RSVP appreciated but not required. Tickets & info: https://www
+ 
+.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-19920987
+ 
+52996
+URL:https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-t
+ 
+ickets-1992098752996
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-24@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T210000
+SUMMARY:Christmas Eve Jewish Speed Wine Tasting & Cheese Social (25-49)
+LOCATION:Some Good Wine\, Greenwich Village
+DESCRIPTION:The other Christmas Eve tradition: speed wine tasting and chees
+ 
+e for Jewish singles 25-49 in the Village. Tickets & info: https://www.even
+ 
+tbrite.com/e/christmas-eve-jewish-speed-wine-tasting-cheese-social-nyc-2549
+ 
+-tickets-2004908183347
+URL:https://www.eventbrite.com/e/christmas-eve-jewish-speed-wine-tasting-ch
+ 
+eese-social-nyc-2549-tickets-2004908183347
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-25@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T220000
+SUMMARY:Erev Christmas 2026
+LOCATION:TAO Downtown Restaurant\, Chelsea
+DESCRIPTION:The big Jewish Christmas Eve party at TAO Downtown\, 8pm-midnig
+ 
+ht\, 21+ — tickets up to $107. Tickets & info: https://www.eventbrite.com
+ 
+/e/erev-christmas-2026-tickets-1992571326476
+URL:https://www.eventbrite.com/e/erev-christmas-2026-tickets-1992571326476
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-26@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T183000
+SUMMARY:Fifth Avenue Holiday Lights & Rockefeller Tree Walk
+LOCATION:Paris Theater\, 4 W 58th St\, Midtown
+DESCRIPTION:A guided dusk walk past the Fifth Avenue windows to the Rockefe
+ 
+ller tree — arrive 30 minutes early. Tickets & info: https://www.eventbri
+ 
+te.com/e/nyc-fifth-avenue-holiday-lights-rockefeller-tree-walk-tickets-2005
+ 
+988679139
+URL:https://www.eventbrite.com/e/nyc-fifth-avenue-holiday-lights-rockefelle
+ 
+r-tree-walk-tickets-2005988679139
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261224-27@concierge
+DTSTAMP:20261224T130001Z
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T183000
+SUMMARY:NYC: Dyker Heights Holiday Lights Tour & Hot Cocoa
+LOCATION:Departs 211 W 43rd St\, Midtown to Dyker Heights
+DESCRIPTION:Bus out to Dyker Heights' famously over-the-top Christmas house
+ 
+s\, hot cocoa included — back by 8:30. Tickets & info: https://www.eventb
+ 
+rite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1
+ 
+981507158251
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507158251
+END:VEVENT
+END:VCALENDAR

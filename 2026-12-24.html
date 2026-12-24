@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Thursday, December 24</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Thursday, December 24</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-24.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="The Magic Flute">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.metopera.org/season/2026-27-season/the-magic-flute/">The Magic Flute</a></h3>
+<div class="meta">12:00 PM · Metropolitan Opera House, Lincoln Square · 33</div>
+<p>A Christmas Eve matinee of Mozart&#x27;s fairy tale at the Met — tickets from $33, and you&#x27;ll be out in daylight.</p>
+<a class="tickets" href="https://www.metopera.org/season/2026-27-season/the-magic-flute/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Harlem Gospel Choir">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030293">Harlem Gospel Choir</a></h3>
+<div class="meta">1:30 PM · Blue Note Jazz Club, Greenwich Village</div>
+<p>The world-famous choir&#x27;s Christmas Eve brunch set at the Blue Note — doors at noon, $20 minimum per person.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030293">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Christmas Caroling at Washington Square">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.washingtonsquarenyc.org/events/2019/12/24/christmas-eve-caroling-myf7g-txrn7-pbwc5-pzfbr-p37y8-lbh34">Christmas Caroling at Washington Square</a></h3>
+<div class="meta">5:00 PM · Washington Square Park Arch, Greenwich Village · Free</div>
+<p>A 103-year-old Village sing-along under the Arch tree — brass quartet, free songbooks while they last, no ticket needed.</p>
+<a class="tickets" href="https://www.washingtonsquarenyc.org/events/2019/12/24/christmas-eve-caroling-myf7g-txrn7-pbwc5-pzfbr-p37y8-lbh34">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Christmas with Champian Fulton">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005903">Christmas with Champian Fulton</a></h3>
+<div class="meta">5:30 PM · Birdland Jazz Club, Hell&#x27;s Kitchen · $56.06</div>
+<p>Pianist-singer Champian Fulton&#x27;s early Christmas Eve set at Birdland — swing standards, done by 6:45.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005903">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Chris Botti">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237724">Chris Botti</a></h3>
+<div class="meta">7:00 PM · Blue Note Jazz Club, Greenwich Village · $89.12</div>
+<p>Botti&#x27;s annual Blue Note holiday residency lands on Christmas Eve — polished trumpet in a small room.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237724">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="XMAS EVE HOLIDAY JAM | Soul in the Horn">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/xmas-eve-holiday-jam-soul-in-the-horn-brooklyn-ny-dec-24-tickets-2003798813191">XMAS EVE HOLIDAY JAM | Soul in the Horn</a></h3>
+<div class="meta">10:00 PM · The Chocolate Factory, 70 Scott Ave, Bushwick · $35.99</div>
+<p>Skip the quiet night in — Natasha Diggs and Grandmaster Flash lead a house, soul, disco and funk dance floor till late.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/xmas-eve-holiday-jam-soul-in-the-horn-brooklyn-ny-dec-24-tickets-2003798813191">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-6" data-name="Christmas Spectacular Starring the Radio City Rockettes">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-24-2026/event/3C006457D19D20D0">Christmas Spectacular Starring the Radio City Rockettes</a></h3>
+<div class="meta">11:00 AM · Radio City Music Hall, Midtown</div>
+<p>The 11am show (also 2, 5 and 8pm) — the full Rockettes spectacle, still on sale this morning.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-12-24-2026/event/3C006457D19D20D0">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="A Christmas Carol">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://pacnyc.org/whats-on/a-christmas-carol-2026/">A Christmas Carol</a></h3>
+<div class="meta">1:00 PM · Perelman Performing Arts Center, Tribeca</div>
+<p>Dickens at PAC NYC for a Christmas Eve matinee — heads up, remaining tickets are pricey and thin.</p>
+<a class="tickets" href="https://pacnyc.org/whats-on/a-christmas-carol-2026/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="George Balanchine&#x27;s The Nutcracker">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAZe0F">George Balanchine&#x27;s The Nutcracker</a></h3>
+<div class="meta">2:00 PM · David H. Koch Theater, Lincoln Square</div>
+<p>NYCB&#x27;s only Christmas Eve performance — the 2pm matinee, then the company takes the night off.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAZe0F">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Alvin Ailey American Dance Theater">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater">Alvin Ailey American Dance Theater</a></h3>
+<div class="meta">2:00 PM · New York City Center, Midtown · 45</div>
+<p>A matinee of Forsythe, Neenan and Grace (no Revelations this time) — tickets from $45, fees included.</p>
+<a class="tickets" href="https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/24/a-christmas-carol-at-the-merchants-house">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">4:00 PM · Merchant&#x27;s House Museum, Greenwich Village · 50</div>
+<p>Dickens performed inside a preserved 19th-century townhouse — $50-$130, and there&#x27;s a 6:30pm show too.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/24/a-christmas-carol-at-the-merchants-house">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-11" data-name="The Muppet Christmas Carol">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/the-muppet-christmas-carol/">The Muppet Christmas Carol</a></h3>
+<div class="meta">10:35 AM · IFC Center, Greenwich Village</div>
+<p>Last day of IFC&#x27;s run — Michael Caine, Gonzo as Dickens, and the best Christmas movie argument settled.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/the-muppet-christmas-carol/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="It&#x27;s a Wonderful Life">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/its-a-wonderful-life/">It&#x27;s a Wonderful Life</a></h3>
+<div class="meta">7:00 PM · IFC Center, Greenwich Village</div>
+<p>Capra on Christmas Eve at IFC (also 1:20, 4:10 and 9:45pm) — bring tissues, leave humming.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/its-a-wonderful-life/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Carol [35mm]">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000056-carol-35mm/">Carol [35mm]</a></h3>
+<div class="meta">7:15 PM · Metrograph, Chinatown</div>
+<p>Todd Haynes&#x27; wintry romance on 35mm — the most elegant Christmas Eve screening in the city.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000056-carol-35mm/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-14" data-name="Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/aruba-ray-the-red-nosed-reindeer-xmas-eve-stand-up-for-all">Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All</a></h3>
+<div class="meta">7:00 PM · New York Comedy Club on 4th Street, East Village · 29</div>
+<p>A Christmas Eve stand-up show for everyone not doing the family thing — $29, tickets still open.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/aruba-ray-the-red-nosed-reindeer-xmas-eve-stand-up-for-all">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Stand-up at Comedy Cellar (Village Underground)">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.comedycellar.com/reservations-newyork/?showid=1798142400">Stand-up at Comedy Cellar (Village Underground)</a></h3>
+<div class="meta">8:00 PM · Comedy Cellar (Village Underground), Greenwich Village</div>
+<p>Julio Diaz, Keith Robinson, Lenny Marcus, Maddie Wiener and Opey Olagbaju — holiday pricing, two-item minimum, 21+.</p>
+<a class="tickets" href="https://www.comedycellar.com/reservations-newyork/?showid=1798142400">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Kosher Komedy &quot;SINGLES NIGHT&quot;">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://donyc.com/events/2026/12/24/kosher-komedy-singles-night-tickets">Kosher Komedy &quot;SINGLES NIGHT&quot;</a></h3>
+<div class="meta">8:30 PM · Broadway Comedy Club, Hell&#x27;s Kitchen · 35</div>
+<p>Jewish Christmas Eve, comedy-club edition — headliner stand-up, matchmaker mingling and speed dating after; advance sales end 2pm.</p>
+<a class="tickets" href="https://donyc.com/events/2026/12/24/kosher-komedy-singles-night-tickets">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-17" data-name="44th Annual Wreath Interpretations at the Arsenal Gallery">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/24/44th-annual-wreath-interpretations-at-the-arsenal-gallery">44th Annual Wreath Interpretations at the Arsenal Gallery</a></h3>
+<div class="meta">9:00 AM · Arsenal Gallery, Central Park, Central Park · Free</div>
+<p>Artists reinvent the holiday wreath at the Arsenal — free, open 9 to 5, an easy Central Park detour.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/24/44th-annual-wreath-interpretations-at-the-arsenal-gallery">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/24/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Staten Island · 18</div>
+<p>Glowing lantern sculptures at Snug Harbor, 5-10pm (last entry 9) — tickets from $18, worth the ferry.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/24/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Lipstick &amp; Tarot Readings at Théâtre XIV">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lipstick-tarot-readings-at-theatre-xiv-registration-2002353818172">Lipstick &amp; Tarot Readings at Théâtre XIV</a></h3>
+<div class="meta">7:00 PM · Théâtre XIV by Company XIV, Bushwick · $55.2</div>
+<p>Company XIV&#x27;s burlesque-adjacent tarot night in Bushwick — 21+, a very non-traditional Christmas Eve.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lipstick-tarot-readings-at-theatre-xiv-registration-2002353818172">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-20" data-name="The Gift of Giving: Christmas Eve Skate &amp; Toy Drive">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://dice.fm/event/dlkedv-the-gift-of-giving-christmas-eve-skate-toy-drive-skate-24th-dec-xanadu-new-york-city-tickets">The Gift of Giving: Christmas Eve Skate &amp; Toy Drive</a></h3>
+<div class="meta">4:00 PM · Xanadu, 262 Starr Street, Bushwick · $18.54</div>
+<p>Roller-skate Christmas Eve and bring a new, unwrapped toy to donate — disco, funk and R&amp;B on the rink; rental not included.</p>
+<a class="tickets" href="https://dice.fm/event/dlkedv-the-gift-of-giving-christmas-eve-skate-toy-drive-skate-24th-dec-xanadu-new-york-city-tickets">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-21" data-name="Juggling Class">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/juggling-weekday/2026-12-24">Juggling Class</a></h3>
+<div class="meta">12:00 PM · Bryant Park, Midtown · Free</div>
+<p>Free lunchtime juggling in Bryant Park, equipment provided — learn a party trick by 1pm.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/juggling-weekday/2026-12-24">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Hands-On: Ravioli | Cacio e Pepe">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/hands-on-ravioli-cacio-e-pepe-tickets-2004496948332">Hands-On: Ravioli | Cacio e Pepe</a></h3>
+<div class="meta">5:30 PM · Eataly NYC Flatiron, Flatiron · $141.04</div>
+<p>Roll your own ravioli at Eataly on Christmas Eve — pricey at $141, but you eat the evidence.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/hands-on-ravioli-cacio-e-pepe-tickets-2004496948332">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Public Craft Night">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098752996">Public Craft Night</a></h3>
+<div class="meta">6:30 PM · NYC Resistor, Downtown Brooklyn · Free</div>
+<p>The hackerspace&#x27;s free open craft night, 6:30-9:30pm — bring a project, RSVP appreciated but not required.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/public-craft-night-mondays-and-thursdays-tickets-1992098752996">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-24" data-name="Christmas Eve Jewish Speed Wine Tasting &amp; Cheese Social (25-49)">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/christmas-eve-jewish-speed-wine-tasting-cheese-social-nyc-2549-tickets-2004908183347">Christmas Eve Jewish Speed Wine Tasting &amp; Cheese Social (25-49)</a></h3>
+<div class="meta">7:00 PM · Some Good Wine, Greenwich Village · $55.88</div>
+<p>The other Christmas Eve tradition: speed wine tasting and cheese for Jewish singles 25-49 in the Village.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/christmas-eve-jewish-speed-wine-tasting-cheese-social-nyc-2549-tickets-2004908183347">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-25" data-name="Erev Christmas 2026">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/erev-christmas-2026-tickets-1992571326476">Erev Christmas 2026</a></h3>
+<div class="meta">8:00 PM · TAO Downtown Restaurant, Chelsea</div>
+<p>The big Jewish Christmas Eve party at TAO Downtown, 8pm-midnight, 21+ — tickets up to $107.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/erev-christmas-2026-tickets-1992571326476">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-26" data-name="Fifth Avenue Holiday Lights &amp; Rockefeller Tree Walk">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-fifth-avenue-holiday-lights-rockefeller-tree-walk-tickets-2005988679139">Fifth Avenue Holiday Lights &amp; Rockefeller Tree Walk</a></h3>
+<div class="meta">4:30 PM · Paris Theater, 4 W 58th St, Midtown · $48.46</div>
+<p>A guided dusk walk past the Fifth Avenue windows to the Rockefeller tree — arrive 30 minutes early.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-fifth-avenue-holiday-lights-rockefeller-tree-walk-tickets-2005988679139">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="NYC: Dyker Heights Holiday Lights Tour &amp; Hot Cocoa">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507158251">NYC: Dyker Heights Holiday Lights Tour &amp; Hot Cocoa</a></h3>
+<div class="meta">4:30 PM · Departs 211 W 43rd St, Midtown to Dyker Heights · $76.53</div>
+<p>Bus out to Dyker Heights&#x27; famously over-the-top Christmas houses, hot cocoa included — back by 8:30.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507158251">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-24";
+const NAMES = ["The Magic Flute", "Harlem Gospel Choir", "Christmas Caroling at Washington Square", "Christmas with Champian Fulton", "Chris Botti", "XMAS EVE HOLIDAY JAM | Soul in the Horn", "Christmas Spectacular Starring the Radio City Rockettes", "A Christmas Carol", "George Balanchine's The Nutcracker", "Alvin Ailey American Dance Theater", "A Christmas Carol at the Merchant's House", "The Muppet Christmas Carol", "It's a Wonderful Life", "Carol [35mm]", "Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All", "Stand-up at Comedy Cellar (Village Underground)", "Kosher Komedy \"SINGLES NIGHT\"", "44th Annual Wreath Interpretations at the Arsenal Gallery", "Winter Lantern Festival", "Lipstick & Tarot Readings at Th\u00e9\u00e2tre XIV", "The Gift of Giving: Christmas Eve Skate & Toy Drive", "Juggling Class", "Hands-On: Ravioli | Cacio e Pepe", "Public Craft Night", "Christmas Eve Jewish Speed Wine Tasting & Cheese Social (25-49)", "Erev Christmas 2026", "Fifth Avenue Holiday Lights & Rockefeller Tree Walk", "NYC: Dyker Heights Holiday Lights Tour & Hot Cocoa"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
