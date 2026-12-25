@@ -1,0 +1,465 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261225-0@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T160000
+DTEND;TZID=America/New_York:20261225T180000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:The Rockettes do five shows today (10\, 1\, 4\, 7\, 10) — the
+ 
+ 4pm is the sweet spot\, out in time for dinner. On sale via Ticketmaster. 
+ 
+Tickets & info: https://www.ticketmaster.com/christmas-spectacular-starring
+ 
+-the-radio-city-new-york-new-york-12-25-2026/event/3C006457D1A620D5
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-12-25-2026/event/3C006457D1A620D5
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-1@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:Wicked (NY)
+LOCATION:Gershwin Theatre\, Midtown-Times Square
+DESCRIPTION:Broadway is dark for almost no one on Christmas — Wicked play
+ 
+s a 7pm show at the Gershwin tonight. Tickets & info: https://www.ticketmas
+ 
+ter.com/wicked-ny-new-york-new-york-12-25-2026/event/Z1r9uZrrZbpZ1Av-Ajd
+URL:https://www.ticketmaster.com/wicked-ny-new-york-new-york-12-25-2026/eve
+ 
+nt/Z1r9uZrrZbpZ1Av-Ajd
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-2@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T200000
+DTEND;TZID=America/New_York:20261225T220000
+SUMMARY:Chicago
+LOCATION:Ambassador Theatre\, Midtown-Times Square
+DESCRIPTION:All that jazz\, Christmas edition: Chicago plays 8pm at the Amb
+ 
+assador. Tickets & info: https://www.ticketmaster.com/chicago-new-york-new-
+ 
+york-12-25-2026/event/Z1r9uZruZqGZ17J_Os
+URL:https://www.ticketmaster.com/chicago-new-york-new-york-12-25-2026/event
+ 
+/Z1r9uZruZqGZ17J_Os
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-3@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T140000
+SUMMARY:New York Knicks vs. San Antonio Spurs
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:The Christmas Day Garden tradition: Knicks vs. Spurs\, noon tip
+ 
+-off to open the NBA holiday slate. Tickets & info: https://www.ticketmaste
+ 
+r.com/new-york-knicks-vs-san-antonio-new-york-new-york-12-25-2026/event/3B0
+ 
+06511E9258647
+URL:https://www.ticketmaster.com/new-york-knicks-vs-san-antonio-new-york-ne
+ 
+w-york-12-25-2026/event/3B006511E9258647
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-4@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T133000
+DTEND;TZID=America/New_York:20261225T153000
+SUMMARY:The World Famous Harlem Gospel Choir
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Gospel brunch at the Blue Note — doors at noon\, $20 minimum\
+ 
+, first-come seating so arrive early. Tickets & info: https://www.ticketweb
+ 
+.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030
+ 
+343
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-not
+ 
+e-jazz-club-tickets/15030343
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-5@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:Chris Botti
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Botti's 22nd annual Blue Note holiday residency\, Christmas nig
+ 
+ht included — trumpet\, strings and a very December room. Tickets & info:
+ 
+ https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14
+ 
+237634
+URL:https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets
+ 
+/14237634
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-6@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T203000
+DTEND;TZID=America/New_York:20261225T223000
+SUMMARY:Christmas with Champian Fulton
+LOCATION:Birdland\, Hell's Kitchen
+DESCRIPTION:Champian Fulton sings and plays piano at Birdland for Christmas
+ 
+ (sets at 5:30\, 8:30 and 10:30). Tickets & info: https://www.ticketmaster.
+ 
+com/event/Z7r9jZ1AAv7Zz
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv7Zz
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-7@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T200000
+DTEND;TZID=America/New_York:20261225T220000
+SUMMARY:Kenny Barron Quartet
+LOCATION:Village Vanguard\, West Village
+DESCRIPTION:Hand find: the greatest living mainstream jazz pianist\, in the
+ 
+ Vanguard basement on Christmas night (8 & 10pm sets). The best seat in the
+ 
+ city tonight. Tickets & info: https://bronder.nyc/jazz/clubs/village_vangu
+ 
+ard/kenny-barron-quartet.html
+URL:https://bronder.nyc/jazz/clubs/village_vanguard/kenny-barron-quartet.ht
+ 
+ml
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-8@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:Cyrus Chestnut Plays Charlie Brown Christmas
+LOCATION:The Pocket Jazz Club\, Hell's Kitchen
+DESCRIPTION:Hand find: Vince Guaraldi's beloved Charlie Brown Christmas sco
+ 
+re\, reimagined by Cyrus Chestnut — 7 & 9pm at The Pocket. Tickets & info
+ 
+: https://jazz.report/shows/2026/12/25/the-pocket-cyrus-chestnut-plays-char
+ 
+lie-brown-christmas
+URL:https://jazz.report/shows/2026/12/25/the-pocket-cyrus-chestnut-plays-ch
+ 
+arlie-brown-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-9@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:A Soulful Harlem Christmas Dinner
+LOCATION:Red Rooster Harlem\, Harlem
+DESCRIPTION:Hand find: Trae Crudup and Friends play soul\, jazz and holiday
+ 
+ classics 7–10pm\; $90 family-style Holiday Feast or à la carte alongsid
+ 
+e. Tickets & info: https://bronder.nyc/jazz/clubs/red_rooster_harlem/a-soul
+ 
+ful-harlem-christmas-dinner.html
+URL:https://bronder.nyc/jazz/clubs/red_rooster_harlem/a-soulful-harlem-chri
+ 
+stmas-dinner.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-10@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T184500
+DTEND;TZID=America/New_York:20261225T204500
+SUMMARY:Stand-up at Comedy Cellar (MacDougal Street)
+LOCATION:Comedy Cellar (MacDougal Street)\, Greenwich Village
+DESCRIPTION:Alex Edelman\, Cipha Sounds\, Mike Yard and Jon Laster on the C
+ 
+hristmas bill — phone-free\, two-item minimum\, $25 holiday cover. Ticket
+ 
+s & info: https://www.comedycellar.com/reservations-newyork/?showid=1798224
+ 
+300
+URL:https://www.comedycellar.com/reservations-newyork/?showid=1798224300
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-11@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T200000
+DTEND;TZID=America/New_York:20261225T220000
+SUMMARY:Harrison Greenbaum\, Mike Yard\, Nick Griffin at Comic Strip Live
+LOCATION:Comic Strip Live\, Upper East Side-Yorkville
+DESCRIPTION:Christmas night stand-up on the Upper East Side\, doors 7:30pm\
+ 
+, two-item minimum. Tickets & info: https://www.eventbrite.com/e/harrison-g
+ 
+reenbaum-mike-yard-nick-griffin-tickets-2005162151974
+URL:https://www.eventbrite.com/e/harrison-greenbaum-mike-yard-nick-griffin-
+ 
+tickets-2005162151974
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-12@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T130000
+SUMMARY:The Muppet Christmas Carol
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Michael Caine\, Kermit and the Ghost of Christmas Present — M
+ 
+etrograph's 35mm holiday matinee. Tickets & info: https://metrograph.com/fi
+ 
+lm/9999001223-the-muppet-christmas-carol/
+URL:https://metrograph.com/film/9999001223-the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-13@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T144500
+DTEND;TZID=America/New_York:20261225T164500
+SUMMARY:Carol [35mm]
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Cate Blanchett and Rooney Mara in Todd Haynes' Christmas romanc
+ 
+e\, on 35mm — a Metrograph holiday tradition. Tickets & info: https://met
+ 
+rograph.com/film/9999000056-carol-35mm/
+URL:https://metrograph.com/film/9999000056-carol-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-14@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Capra's classic closes its annual IFC run today — the definit
+ 
+ive Christmas Day movie\, in a real theater. Tickets & info: https://www.if
+ 
+ccenter.com/films/its-a-wonderful-life/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-15@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T191500
+DTEND;TZID=America/New_York:20261225T211500
+SUMMARY:Batman Returns
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Burton's gothic Christmas: DeVito's Penguin\, Pfeiffer's Catwom
+ 
+an\, on 35mm at Metrograph. Tickets & info: https://metrograph.com/film/999
+ 
+9003758-batman-returns/
+URL:https://metrograph.com/film/9999003758-batman-returns/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-16@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T183000
+DTEND;TZID=America/New_York:20261225T203000
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Cinema Williamsburg\, Williamsburg
+DESCRIPTION:Villeneuve's Dune finale with a paired cocktail menu — dinner
+ 
+-and-a-movie\, Nitehawk style (also 1:30\, 3:30\, 9:30). Tickets & info: ht
+ 
+tps://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-17@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T183000
+DTEND;TZID=America/New_York:20261225T203000
+SUMMARY:Avengers: Doomsday
+LOCATION:Nitehawk Cinema Prospect Park\, Prospect Park
+DESCRIPTION:Marvel's Doomsday at Prospect Park's Nitehawk\, with themed foo
+ 
+d and drink pairings (shows all day). Tickets & info: https://nitehawkcinem
+ 
+a.com/prospectpark/movies/avengers-doomsday/
+URL:https://nitehawkcinema.com/prospectpark/movies/avengers-doomsday/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-18@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T100000
+SUMMARY:Ice Skating at Bryant Park
+LOCATION:Bryant Park\, Midtown-Times Square
+DESCRIPTION:The rink runs 8am–midnight through the holidays\; admission i
+ 
+s free with your own skates\, rentals from about $19. Reserve a session onl
+ 
+ine. Tickets & info: https://bryantpark.org/calendar/event/copy-ice-skating
+ 
+-rink-at-bryant-park-late-closing/2026-12-25
+URL:https://bryantpark.org/calendar/event/copy-ice-skating-rink-at-bryant-p
+ 
+ark-late-closing/2026-12-25
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-19@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T170000
+DTEND;TZID=America/New_York:20261225T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor\, Staten Island
+DESCRIPTION:Glowing handcrafted lanterns plus an acrobatic show at Snug Har
+ 
+bor\, 5–10pm (last entry 9pm)\, tickets from $18. Tickets & info: http://
+ 
+www.nycgovparks.org/events/2026/12/25/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/25/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-20@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T140000
+SUMMARY:Lesbian+ Birding
+LOCATION:Brower Park - Shirley Chisolm Circle\, Crown Heights (North)
+DESCRIPTION:Christmas Bird Count spirit in Brower Park: woodpeckers\, cardi
+ 
+nals and red-tailed hawks with local naturalists\, noon–2pm\, binoculars 
+ 
+optional. Tickets & info: https://www.eventbrite.com/e/lesbian-birding-tick
+ 
+ets-2007691526401
+URL:https://www.eventbrite.com/e/lesbian-birding-tickets-2007691526401
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-21@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T163000
+DTEND;TZID=America/New_York:20261225T183000
+SUMMARY:NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Luxury bus from Times Square to Dyker Heights' famous light dis
+ 
+plays\, hot cocoa and cookie included\, guided walk at the other end. Ticke
+ 
+ts & info: https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-li
+ 
+ghts-tour-hot-cocoa-tickets-1981507159254
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507159254
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-22@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:Christmas Lights Walking Tour of Manhattan
+LOCATION:18 E 42nd St\, Midtown-Times Square
+DESCRIPTION:Three-hour guided stroll: Bryant Park\, Macy's windows\, the Ro
+ 
+ckefeller tree\, Saks light show and St. Patrick's — bring a MetroCard fo
+ 
+r two subway hops. Tickets & info: https://www.eventbrite.com/e/christmas-l
+ 
+ights-walking-tour-of-manhattan-tickets-2006050344582
+URL:https://www.eventbrite.com/e/christmas-lights-walking-tour-of-manhattan
+ 
+-tickets-2006050344582
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-23@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T160000
+DTEND;TZID=America/New_York:20261225T180000
+SUMMARY:Scoop Into the Holidays: A Boozy Christmas Sundae Class!
+LOCATION:Tipsy Scoop\, Astoria (North)-Ditmars-Steinway
+DESCRIPTION:Make a boozy Christmas sundae with liquor-infused ice cream in 
+ 
+Astoria\, keepsake glass included\, 21+. Tickets & info: https://www.eventb
+ 
+rite.com/e/scoop-into-the-holidays-a-boozy-christmas-sundae-class-tickets-2
+ 
+003645333128
+URL:https://www.eventbrite.com/e/scoop-into-the-holidays-a-boozy-christmas-
+ 
+sundae-class-tickets-2003645333128
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-24@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T160000
+DTEND;TZID=America/New_York:20261225T180000
+SUMMARY:Open Christmas Day at Above NYC Rooftop
+LOCATION:Above NYC Rooftop\, Midtown-Times Square
+DESCRIPTION:Free RSVP rooftop\, open 4–11pm Christmas Day — skyline vie
+ 
+ws and drinks when most of Midtown is dark. Tickets & info: https://www.eve
+ 
+ntbrite.com/e/open-christmas-day-at-above-nyc-rooftop-tickets-2006810679765
+URL:https://www.eventbrite.com/e/open-christmas-day-at-above-nyc-rooftop-ti
+ 
+ckets-2006810679765
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-25@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T210000
+SUMMARY:XMAS Coping Mechanisms: Chinese Food + a Movie
+LOCATION:Brooklyn\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:The Jewish Christmas playbook\, group edition: dumplings and an
+ 
+ AMC movie with good company\, exact spot TBA in Brooklyn/Lower Manhattan. 
+ 
+Tickets & info: https://www.eventbrite.com/e/xmas-coping-mechanisms-tickets
+ 
+-2007543463541
+URL:https://www.eventbrite.com/e/xmas-coping-mechanisms-tickets-20075434635
+ 
+41
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-26@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T200000
+DTEND;TZID=America/New_York:20261225T220000
+SUMMARY:Christmas Day Night PARTY @ 230 Fifth Rooftop
+LOCATION:1150 Broadway\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Christmas night party high above the city at 230 Fifth\, 8pm–
+ 
+2am. Tickets & info: https://www.eventbrite.com/e/christmas-day-night-party
+ 
+-230-fifth-rooftop-tickets-2003180253061
+URL:https://www.eventbrite.com/e/christmas-day-night-party-230-fifth-roofto
+ 
+p-tickets-2003180253061
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261225-27@concierge
+DTSTAMP:20261225T125943Z
+DTSTART;TZID=America/New_York:20261225T220000
+DTEND;TZID=America/New_York:20261226T000000
+SUMMARY:Refuge: Home For The Holidays with Mario Polanco\, Heidy P.\, Simon
+ 
+ Heyliger
+LOCATION:Refuge\, East Williamsburg
+DESCRIPTION:Home for the holidays at East Williamsburg's hi-def dance club 
+ 
+— Mario Polanco\, Heidy P. and Simon Heyliger on the REX system\, 21+. Ti
+ 
+ckets & info: https://www.eventbrite.com/e/refuge-home-for-the-holidays-wit
+ 
+h-mario-polanco-heidy-p-simon-heyliger-tickets-2007177287298
+URL:https://www.eventbrite.com/e/refuge-home-for-the-holidays-with-mario-po
+ 
+lanco-heidy-p-simon-heyliger-tickets-2007177287298
+END:VEVENT
+END:VCALENDAR
