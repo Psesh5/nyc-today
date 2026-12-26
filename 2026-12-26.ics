@@ -1,0 +1,447 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261226-0@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:George Balanchine's The Nutcracker
+LOCATION:David H. Koch Theater\, Upper West Side-Lincoln Square
+DESCRIPTION:Balanchine's holiday ballet in its final week — the 2pm matin
+ 
+ee is the classic day-after-Christmas move. Tickets & info: https://www.tic
+ 
+ketmaster.com/event/Z7r9jZ1AAZe0d
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZe0d
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-1@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Ailey's City Center season\, Revelations and new works\, at a c
+ 
+ivilized 2pm. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAv
+ 
+Nub
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvNub
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-2@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T170000
+DTEND;TZID=America/New_York:20261226T190000
+SUMMARY:Oh\, Mary!
+LOCATION:Lyceum Theatre\, Midtown-Times Square
+DESCRIPTION:Cole Escola's deranged Mary Todd Lincoln comedy at 5pm — out 
+ 
+in time for a full evening after. Tickets & info: https://www.ticketmaster.
+ 
+com/oh-mary-new-york-new-york-12-26-2026/event/Z1r9uZruZqGZ17J9x_
+URL:https://www.ticketmaster.com/oh-mary-new-york-new-york-12-26-2026/event
+ 
+/Z1r9uZruZqGZ17J9x_
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-3@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T140000
+SUMMARY:Bad Boy Mowers Pinstripe Bowl: Virginia v Northwestern
+LOCATION:Yankee Stadium\, Yankee Stadium-Macombs Dam Park
+DESCRIPTION:College football at Yankee Stadium: Virginia vs. Northwestern\,
+ 
+ noon kickoff in the Bronx. Tickets & info: https://www.ticketmaster.com/ba
+ 
+d-boy-mowers-pinstripe-bowlvirginia-v-bronx-new-york-12-26-2026/event/1D006
+ 
+55BCDBC2980
+URL:https://www.ticketmaster.com/bad-boy-mowers-pinstripe-bowlvirginia-v-br
+ 
+onx-new-york-12-26-2026/event/1D00655BCDBC2980
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-4@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T213000
+SUMMARY:WWE Holiday Live Tour
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:WWE's holiday tour takes over the Garden for a Saturday-night s
+ 
+pectacle. Tickets & info: https://www.ticketmaster.com/wwe-holiday-live-tou
+ 
+r-new-york-new-york-12-26-2026/event/3B006538931C2A81
+URL:https://www.ticketmaster.com/wwe-holiday-live-tour-new-york-new-york-12
+ 
+-26-2026/event/3B006538931C2A81
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-5@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T140000
+SUMMARY:The Magic Flute
+LOCATION:Metropolitan Opera House\, Upper West Side-Lincoln Square
+DESCRIPTION:Julie Taymor's 90-minute English-language Magic Flute\; today's
+ 
+ noon show is a relaxed performance. Tickets & info: https://www.metopera.o
+ 
+rg/season/2026-27-season/the-magic-flute/
+URL:https://www.metopera.org/season/2026-27-season/the-magic-flute/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-6@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:Emma Smith Quartet "Snowbound"
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:British jazz vocalist Emma Smith brings her Snowbound quartet t
+ 
+o Birdland Theater. Tickets & info: https://www.ticketweb.com/event/emma-sm
+ 
+ith-quartet-snowbound-birdland-theater-tickets/15006883
+URL:https://www.ticketweb.com/event/emma-smith-quartet-snowbound-birdland-t
+ 
+heater-tickets/15006883
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-7@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T210000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:Big Shrimp: Visions Album Release Party
+LOCATION:Mercury Lounge\, Lower East Side
+DESCRIPTION:Big Shrimp celebrate their Visions album release at Mercury Lou
+ 
+nge. Tickets & info: https://www.ticketmaster.com/big-shrimp-visions-album-
+ 
+release-party-new-york-new-york-12-26-2026/event/0000655EC9B0D424
+URL:https://www.ticketmaster.com/big-shrimp-visions-album-release-party-new
+ 
+-york-new-york-12-26-2026/event/0000655EC9B0D424
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-8@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T223000
+DTEND;TZID=America/New_York:20261227T003000
+SUMMARY:Disco Tehran - End of Year Party
+LOCATION:Elsewhere\, East Williamsburg
+DESCRIPTION:Disco Tehran's end-of-year party at Elsewhere\, with Matias Agu
+ 
+ayo live in the Hall. Tickets & info: https://www.eventbrite.com/e/disco-te
+ 
+hran-end-of-year-party-tickets-2003976487620
+URL:https://www.eventbrite.com/e/disco-tehran-end-of-year-party-tickets-200
+ 
+3976487620
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-9@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:Holiday Concert in Celebration of New Year's: Vivaldi's Four Season
+ 
+s and More
+LOCATION:Brooklyn Bridge Park Boathouse at Pier 5\, Brooklyn Heights
+DESCRIPTION:Free Bargemusic concert: Mark Peskanov and the Semplice Players
+ 
+ play Vivaldi's Four Seasons — first come\, doors 20 minutes early. Ticke
+ 
+ts & info: https://www.bargemusic.org/concert/holiday-concert-vivaldis-four
+ 
+-seasons-and-more-2/
+URL:https://www.bargemusic.org/concert/holiday-concert-vivaldis-four-season
+ 
+s-and-more-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-10@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:Sarah Cooper\, Eagle Witt\, Isiah Kelly\, Ian Fidance
+LOCATION:New York Comedy Club
+DESCRIPTION:Sarah Cooper and Ian Fidance headline a sharp Midtown stand-up 
+ 
+showcase. Tickets & info: https://newyorkcomedyclub.com/events/sarah-cooper
+ 
+-eagle-witt-isiah-kelly-ian-fidance
+URL:https://newyorkcomedyclub.com/events/sarah-cooper-eagle-witt-isiah-kell
+ 
+y-ian-fidance
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-11@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T220000
+SUMMARY:The Prime Time Show at Flop House
+LOCATION:Flop House (362 Grand St)\, Williamsburg
+DESCRIPTION:Six to eight working comics\, tight sets\, no drink minimum —
+ 
+ Williamsburg's friendliest comedy room. Tickets & info: https://www.meetup
+ 
+.com/new-friends-williamsburg/events/317590009/?eventOrigin=group_events_li
+ 
+st
+URL:https://www.meetup.com/new-friends-williamsburg/events/317590009/?event
+ 
+Origin=group_events_list
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-12@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T220000
+DTEND;TZID=America/New_York:20261227T000000
+SUMMARY:Patricia Dinglasan\, Mike Yard\, Vanessa Hollingshead\, Adam Gabel\
+ 
+, Akeem Woods and Chase DuRousseau
+LOCATION:West Side Comedy Club\, Upper West Side
+DESCRIPTION:A strong late Saturday lineup under Playa Betty's\, Mike Yard a
+ 
+nd Akeem Woods included. Tickets & info: https://westsidecomedyclub.com/sho
+ 
+ws/patricia-dinglasan-mike-yard-vanessa-hollingshead-adam-gabel-akeem-woods
+ 
+-and-cha-9374
+URL:https://westsidecomedyclub.com/shows/patricia-dinglasan-mike-yard-vanes
+ 
+sa-hollingshead-adam-gabel-akeem-woods-and-cha-9374
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-13@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T130000
+SUMMARY:Fantasia
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Disney's Fantasia on 35mm at Metrograph — Sorcerer's Apprenti
+ 
+ce and all. Tickets & info: https://metrograph.com/film/9999004578-fantasia
+ 
+/
+URL:https://metrograph.com/film/9999004578-fantasia/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-14@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T162000
+DTEND;TZID=America/New_York:20261226T182000
+SUMMARY:Ikiru
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Kurosawa's Ikiru\, his most compassionate film\, on the big scr
+ 
+een this afternoon. Tickets & info: https://metrograph.com/film/9999000381-
+ 
+ikiru/
+URL:https://metrograph.com/film/9999000381-ikiru/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-15@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T191000
+DTEND;TZID=America/New_York:20261226T211000
+SUMMARY:The Grandmaster [Extended Hong Kong Cut]
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Wong Kar-wai's The Grandmaster in the extended Hong Kong cut\, 
+ 
+with Tony Leung as Ip Man. Tickets & info: https://metrograph.com/film/9999
+ 
+001260-the-grandmaster-extended-hong-kong-cut/
+URL:https://metrograph.com/film/9999001260-the-grandmaster-extended-hong-ko
+ 
+ng-cut/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-16@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T235500
+DTEND;TZID=America/New_York:20261227T015500
+SUMMARY:Tokyo Godfathers
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Satoshi Kon's Christmas Eve masterpiece as a late-night IFC Cen
+ 
+ter screening. Tickets & info: https://www.ifccenter.com/films/tokyo-godfat
+ 
+hers/
+URL:https://www.ifccenter.com/films/tokyo-godfathers/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-17@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T170000
+SUMMARY:DRAWING CLUB Open Session 03: OPEN SKETCHBOOK 🎨
+LOCATION:Selva\, Bushwick (West)
+DESCRIPTION:Open-sketchbook drawing club in Bushwick — coffee\, a pandebo
+ 
+no\, and supplies included. Tickets & info: https://luma.com/7lfl529p
+URL:https://luma.com/7lfl529p
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-18@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T213000
+SUMMARY:The SoulTree: Poetry & R&B
+LOCATION:The Univerxity\, Chelsea-Hudson Yards
+DESCRIPTION:An intimate night of live R&B and poetic storytelling near Time
+ 
+s Square. Tickets & info: https://luma.com/72tzyhe2
+URL:https://luma.com/72tzyhe2
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-19@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T213000
+SUMMARY:Festivus Party 2026
+LOCATION:Whiskey Tavern\, Chinatown-Two Bridges
+DESCRIPTION:A Festivus party for the rest of us at Whiskey Tavern — icebr
+ 
+eakers\, drink specials\, new faces. Tickets & info: https://www.eventbrite
+ 
+.com/e/festivus-party-2026-tickets-2006819068857
+URL:https://www.eventbrite.com/e/festivus-party-2026-tickets-2006819068857
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-20@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:Shuck Yea! and Oyster Shucking Experience
+LOCATION:Festival Cafe\, Upper East Side-Lenox Hill-Roosevelt Island
+DESCRIPTION:Shuck a dozen oysters yourself\, glass in hand\, at Festival Ca
+ 
+fe. Tickets & info: https://www.eventbrite.com/e/shuck-yea-and-oyster-shuck
+ 
+ing-experience-tickets-1987517338863
+URL:https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-t
+ 
+ickets-1987517338863
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-21@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:Mozzarella & Burrata Making: Double Feature!
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Stretch fresh curds into mozzarella and burrata to take home\, 
+ 
+wine included. Tickets & info: https://www.eventbrite.com/e/mozzarella-burr
+ 
+ata-making-double-feature-tickets-2001000621725
+URL:https://www.eventbrite.com/e/mozzarella-burrata-making-double-feature-t
+ 
+ickets-2001000621725
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-22@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T173000
+DTEND;TZID=America/New_York:20261226T193000
+SUMMARY:Winter Sparklers: Cheese & Sparkling Wine Pairing
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Champagne to lambrusco\, four bubblies paired with Murray's che
+ 
+eses. Tickets & info: https://www.eventbrite.com/e/winter-sparklers-cheese-
+ 
+sparkling-wine-pairing-tickets-1997986714046
+URL:https://www.eventbrite.com/e/winter-sparklers-cheese-sparkling-wine-pai
+ 
+ring-tickets-1997986714046
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-23@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T183000
+SUMMARY:NYC: Dyker Heights Luxury Holiday Lights Tour & Hot Cocoa
+LOCATION:211 W 43rd St\, Midtown-Times Square
+DESCRIPTION:Bus from Times Square to Dyker Heights' famous light displays\,
+ 
+ hot cocoa in hand. Tickets & info: https://www.eventbrite.com/e/nyc-dyker-
+ 
+heights-luxury-holiday-lights-tour-hot-cocoa-tickets-1981507160257
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-luxury-holiday-lights-to
+ 
+ur-hot-cocoa-tickets-1981507160257
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-24@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T213000
+SUMMARY:Speakeasy Pub and Prohibition History Tour NYC
+LOCATION:Outside the 8th Avenue business entrance to Worldwide Plaza betwee
+ 
+n 49th Street and 50th Street\, Midtown-Times Square
+DESCRIPTION:A tipsy walk through Prohibition-era speakeasies and the storie
+ 
+s behind them. Tickets & info: https://www.eventbrite.com/e/speakeasy-pub-a
+ 
+nd-prohibition-history-tour-nyc-tickets-2007538249947
+URL:https://www.eventbrite.com/e/speakeasy-pub-and-prohibition-history-tour
+ 
+-nyc-tickets-2007538249947
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-25@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T170000
+DTEND;TZID=America/New_York:20261226T190000
+SUMMARY:Astronomy: The Winter Sky
+LOCATION:West 218th Street and Indian Road (in Inwood Hill Park)\, Inwood H
+ 
+ill Park
+DESCRIPTION:Urban Park Rangers lead free winter stargazing in Inwood Hill P
+ 
+ark — clear cold skies help. Tickets & info: http://www.nycgovparks.org/e
+ 
+vents/2026/12/26/astronomy-the-winter-sky
+URL:http://www.nycgovparks.org/events/2026/12/26/astronomy-the-winter-sky
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-26@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T170000
+SUMMARY:Holiday Cookie Swap
+LOCATION:342 Hewes St\, Williamsburg
+DESCRIPTION:Bring a dozen cookies to Come Forever in Williamsburg\; masks r
+ 
+equired\, free-store donations welcome. Tickets & info: https://luma.com/pu
+ 
+wz7aln
+URL:https://luma.com/puwz7aln
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261226-27@concierge
+DTSTAMP:20261226T125958Z
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:Harlem4Families: Legacy\, Literacy & Unity | Kwanzaa Tribute to Zur
+ 
+n Porter
+LOCATION:Silvana\, Harlem (South)
+DESCRIPTION:First day of Kwanzaa in Harlem: literacy\, family\, and a tribu
+ 
+te to Zurn Porter at Silvana. Tickets & info: https://www.eventbrite.com/e/
+ 
+harlem4families-legacy-literacy-unity-kwanzaa-tribute-to-zurn-porter-ticket
+ 
+s-2005662950877
+URL:https://www.eventbrite.com/e/harlem4families-legacy-literacy-unity-kwan
+ 
+zaa-tribute-to-zurn-porter-tickets-2005662950877
+END:VEVENT
+END:VCALENDAR
