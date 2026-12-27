@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Sunday, December 27</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Sunday, December 27</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-27.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-0" data-name="Imitation of Life (Appropriate for ages 12 and up)">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAAzFO">Imitation of Life (Appropriate for ages 12 and up)</a></h3>
+<div class="meta">1:00 PM · The Griffin Theater - The Shed, Chelsea-Hudson Yards</div>
+<p>The Shed&#x27;s stage take on the Douglas Sirk melodrama — big feelings, gorgeous design, Sunday matinee.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAAzFO">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Maybe Happy Ending">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/maybe-happy-ending-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZF4d">Maybe Happy Ending</a></h3>
+<div class="meta">2:00 PM · Belasco Theatre, Midtown-Times Square</div>
+<p>The sweet robot love story that&#x27;s become Broadway&#x27;s word-of-mouth darling, at a friendly 2pm.</p>
+<a class="tickets" href="https://www.ticketmaster.com/maybe-happy-ending-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZF4d">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Buena Vista Social Club">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZ6aa">Buena Vista Social Club</a></h3>
+<div class="meta">2:00 PM · Gerald Schoenfeld Theatre, Midtown-Times Square</div>
+<p>Cuban son classics live on Broadway — the 2pm show is pure warmth on a cold Sunday.</p>
+<a class="tickets" href="https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZ6aa">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-3" data-name="New York Knicks vs. Brooklyn Nets">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-knicks-vs-brooklyn-nets-new-york-new-york-12-27-2026/event/3B006511E9268649">New York Knicks vs. Brooklyn Nets</a></h3>
+<div class="meta">6:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>The borough rivalry at the Garden, 6pm tip — the day&#x27;s biggest room.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-knicks-vs-brooklyn-nets-new-york-new-york-12-27-2026/event/3B006511E9268649">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-4" data-name="REGGAE FEST PRESENTS POPCAAN NO BORDERS">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/reggae-fest-presents-popcaan-no-borders-brooklyn-new-york-12-27-2026/event/30006569AC3A3084">REGGAE FEST PRESENTS POPCAAN NO BORDERS</a></h3>
+<div class="meta">8:00 PM · Barclays Center, Park Slope</div>
+<p>Popcaan brings the Unruly energy to Barclays for a holiday-weekend dancehall blowout.</p>
+<a class="tickets" href="https://www.ticketmaster.com/reggae-fest-presents-popcaan-no-borders-brooklyn-new-york-12-27-2026/event/30006569AC3A3084">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="Lew Tabackin Quartet">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/lew-tabackin-quartet-smalls-jazz-club-tickets/14389414">Lew Tabackin Quartet</a></h3>
+<div class="meta">6:00 PM · Smalls Jazz Club, West Village · $43.7</div>
+<p>A tenor-sax master in Smalls&#x27; basement — the real-deal Sunday jazz hang.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/lew-tabackin-quartet-smalls-jazz-club-tickets/14389414">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Wycliffe Gordon &amp; Friends">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/wycliffe-gordon-friends-jazzcultural-tickets/14382194">Wycliffe Gordon &amp; Friends</a></h3>
+<div class="meta">7:00 PM · Jazzcultural, Hell&#x27;s Kitchen · $43.7</div>
+<p>Trombone virtuoso Wycliffe Gordon leads a joyful, swinging early-evening set.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/wycliffe-gordon-friends-jazzcultural-tickets/14382194">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="The Birdland Latin Jazz Orchestra">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/15006813">The Birdland Latin Jazz Orchestra</a></h3>
+<div class="meta">10:30 PM · Birdland Jazz Club, Hell&#x27;s Kitchen · $45.76</div>
+<p>Big-band Latin jazz to close the night, 10:30pm at Birdland.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/15006813">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-8" data-name="Billy Crystal">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZaQv">Billy Crystal</a></h3>
+<div class="meta">3:00 PM · Imperial Theatre - NY, Hell&#x27;s Kitchen</div>
+<p>Billy Crystal live at the Imperial for a Sunday afternoon — a genuine comedy-legend sighting.</p>
+<a class="tickets" href="https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZaQv">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Hari Kondabolu, Jack Finnegan, Anthony Moore, Subhah Agarwal, Eeland Stribling">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://newyorkcomedyclub.com/events/hari-kondabolu-jack-finnegan-anthony-moore-subhah-agarwal-eeland-stribling">Hari Kondabolu, Jack Finnegan, Anthony Moore, Subhah Agarwal, Eeland Stribling</a></h3>
+<div class="meta">8:30 PM · New York Comedy Club · $35</div>
+<p>Hari Kondabolu headlines a stacked New York Comedy Club showcase.</p>
+<a class="tickets" href="https://newyorkcomedyclub.com/events/hari-kondabolu-jack-finnegan-anthony-moore-subhah-agarwal-eeland-stribling">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="The Sunday Reset ft. Nick Smith, Jay Jurden, Yvette Segan, Brittany Carney, Graham Kay, and more!">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-sunday-reset-ft-nick-brooklyn-improv-the-main-room-tickets/15095053">The Sunday Reset ft. Nick Smith, Jay Jurden, Yvette Segan, Brittany Carney, Graham Kay, and more!</a></h3>
+<div class="meta">7:00 PM · Brooklyn Improv (The Main Room), Williamsburg · $15.81</div>
+<p>Jay Jurden and friends reset your week at Brooklyn Improv — cheap, loose, very funny.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-sunday-reset-ft-nick-brooklyn-improv-the-main-room-tickets/15095053">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-28" data-name="Ry Daddy Matinee ft. Subhah Agarwal, Daniel Simonsen, Ryan Dacalos &amp; More">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/ry-daddy-matinee-ft-subhah-agarwal-daniel-simonsen-ryan-dacalos-more-tickets-2007896062173?aff=ebdssbdestsearch">Ry Daddy Matinee ft. Subhah Agarwal, Daniel Simonsen, Ryan Dacalos &amp; More</a></h3>
+<div class="meta">5:00 PM · Rodney&#x27;s Comedy Club, Upper East Side · $17.85</div>
+<p>A 5pm stand-up matinee at Rodney&#x27;s, the old Dangerfield&#x27;s room, with Subhah Agarwal and Daniel Simonsen.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/ry-daddy-matinee-ft-subhah-agarwal-daniel-simonsen-ryan-dacalos-more-tickets-2007896062173?aff=ebdssbdestsearch">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-11" data-name="My Neighbor Totoro">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000143-my-neighbor-totoro/">My Neighbor Totoro</a></h3>
+<div class="meta">11:00 AM · Metrograph, Chinatown-Two Bridges</div>
+<p>Miyazaki&#x27;s gentlest film on the big screen at Metrograph — perfect late-morning comfort.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000143-my-neighbor-totoro/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Millennium Mambo">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001804-millennium-mambo/">Millennium Mambo</a></h3>
+<div class="meta">3:10 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Hou Hsiao-hsien&#x27;s neon Taipei reverie, the kind of revival Metrograph does best.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001804-millennium-mambo/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="Phantom Thread [35mm]">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001750-phantom-thread-35mm/">Phantom Thread [35mm]</a></h3>
+<div class="meta">9:50 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Paul Thomas Anderson&#x27;s poisonous love story on 35mm — dress well, behave badly.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001750-phantom-thread-35mm/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="The Devils">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ifccenter.com/films/the-devils/">The Devils</a></h3>
+<div class="meta">6:50 PM · IFC Center, Greenwich Village</div>
+<p>Ken Russell&#x27;s banned-for-decades shocker at IFC — nuns, politics, and glorious excess.</p>
+<a class="tickets" href="https://www.ifccenter.com/films/the-devils/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-15" data-name="test kitchen vol. 1 :: benefit for a small place 🍲">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/tur4dov2">test kitchen vol. 1 :: benefit for a small place 🍲</a></h3>
+<div class="meta">10:00 AM · Below Grand, Chinatown-Two Bridges · $20</div>
+<p>Twelve hours, twelve artists, one LES gallery: readings, screenings and performances for a new residency.</p>
+<a class="tickets" href="https://luma.com/tur4dov2">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="MoMA PS1 — Free Admission Weekend + La promesa activation">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.momaps1.org/en/post/485-this-weekend-at-mo-ma-ps1">MoMA PS1 — Free Admission Weekend + La promesa activation</a></h3>
+<div class="meta">3:00 PM · MoMA PS1, Long Island City · Free</div>
+<p>Free admission all day for six exhibitions, plus the 3pm La promesa activation in the Margolles show.</p>
+<a class="tickets" href="https://www.momaps1.org/en/post/485-this-weekend-at-mo-ma-ps1">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="Exhibition Tour: The Lost World: The Art of Minnie Evans">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://whitney.org/events/minnie-evans-tour">Exhibition Tour: The Lost World: The Art of Minnie Evans</a></h3>
+<div class="meta">2:00 PM · Whitney Museum of American Art, Meatpacking District</div>
+<p>A docent tour of Minnie Evans&#x27; visionary drawings at the Whitney — free with museum admission, first come.</p>
+<a class="tickets" href="https://whitney.org/events/minnie-evans-tour">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-16" data-name="The Cheese &amp; Wine Pairing Hour">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-cheese-wine-pairing-hour-tickets-2002317831535">The Cheese &amp; Wine Pairing Hour</a></h3>
+<div class="meta">2:00 PM · Murray&#x27;s Cheese Shop, West Village</div>
+<p>Murray&#x27;s experts pair the good stuff for you — an easy, delicious Sunday hour.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-cheese-wine-pairing-hour-tickets-2002317831535">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Boozy Ice Cream Cocktail Class in Astoria">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/boozy-ice-cream-cocktail-class-in-astoria-tickets-2005172118785">Boozy Ice Cream Cocktail Class in Astoria</a></h3>
+<div class="meta">1:00 PM · Tipsy Scoop, Astoria (North)-Ditmars-Steinway</div>
+<p>Tipsy Scoop turns ice cream into cocktails and lets you make your own.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/boozy-ice-cream-cocktail-class-in-astoria-tickets-2005172118785">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Hands-On: Tiramisù">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/hands-on-tiramisu-tickets-2004496652447">Hands-On: Tiramisù</a></h3>
+<div class="meta">5:00 PM · Eataly NYC Flatiron, Midtown South-Flatiron-Union Square</div>
+<p>Roll up your sleeves at Eataly Flatiron and build a proper tiramisù from scratch.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/hands-on-tiramisu-tickets-2004496652447">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-19" data-name="MONTHLY Free Shop - DECEMBER">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/5ofhlivo">MONTHLY Free Shop - DECEMBER</a></h3>
+<div class="meta">11:00 AM · The Laundromat Project, Bedford-Stuyvesant (East)</div>
+<p>The Laundromat Project&#x27;s free shop in Bed-Stuy — take what you need, donate a bag if you can.</p>
+<a class="tickets" href="https://luma.com/5ofhlivo">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="The Last Sunday of 2026 | NYC After-Christmas Social Mixer">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-last-sunday-of-2026-nyc-after-christmas-social-mixer-tickets-2004726763716">The Last Sunday of 2026 | NYC After-Christmas Social Mixer</a></h3>
+<div class="meta">4:00 PM · The Lobby Bar &amp; Garden, Chelsea-Hudson Yards</div>
+<p>An after-Christmas social for the last Sunday of the year — low-key, new faces.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-last-sunday-of-2026-nyc-after-christmas-social-mixer-tickets-2004726763716">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-21" data-name="Tragedy as the Meaning of Life | Aeschylus’ Agamemnon">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/8q25e8lf">Tragedy as the Meaning of Life | Aeschylus’ Agamemnon</a></h3>
+<div class="meta">12:00 PM · 167 E Broadway, Chinatown-Two Bridges · $25</div>
+<p>The NY Philosophy Club digs into Agamemnon: suffering, vengeance, and learning the hard way.</p>
+<a class="tickets" href="https://luma.com/8q25e8lf">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="At the Table: Holiday Brunch &amp; Conversation With Black Women Authors">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/at-the-table-holiday-brunch-conversation-with-black-women-authors-tickets-2000182169713">At the Table: Holiday Brunch &amp; Conversation With Black Women Authors</a></h3>
+<div class="meta">4:30 PM · Angel of Harlem, Harlem (South)</div>
+<p>Holiday brunch and conversation with Black women authors at Angel of Harlem.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/at-the-table-holiday-brunch-conversation-with-black-women-authors-tickets-2000182169713">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-23" data-name="Birds of a Feather, Count Together! A Family Winter Bird Count">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/birds-of-a-feather-count-together-a-family-winter-bird-count-tickets-2005057245195">Birds of a Feather, Count Together! A Family Winter Bird Count</a></h3>
+<div class="meta">12:00 PM · Prospect Park, Prospect Park</div>
+<p>Join Prospect Park&#x27;s winter bird count — binoculars, fresh air, and bragging rights.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/birds-of-a-feather-count-together-a-family-winter-bird-count-tickets-2005057245195">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-24" data-name="NYC Christmas Movie Locations Walking Tour">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-christmas-movie-locations-walking-tour-tickets-2005031778022">NYC Christmas Movie Locations Walking Tour</a></h3>
+<div class="meta">2:00 PM · Columbus Circle, Upper West Side-Lincoln Square</div>
+<p>Walk the real corners from the Christmas movies, starting at Columbus Circle.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-christmas-movie-locations-walking-tour-tickets-2005031778022">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-25" data-name="NYC: Dyker Heights Christmas Lights Guided Walking Tour">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-guided-walking-tour-tickets-2006942162032">NYC: Dyker Heights Christmas Lights Guided Walking Tour</a></h3>
+<div class="meta">7:00 PM · 8216 13th Ave, Dyker Heights</div>
+<p>Dyker Heights at full wattage: the city&#x27;s most extra Christmas lights, on foot.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-guided-walking-tour-tickets-2006942162032">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-27";
+const NAMES = ["Imitation of Life (Appropriate for ages 12 and up)", "Maybe Happy Ending", "Buena Vista Social Club", "New York Knicks vs. Brooklyn Nets", "REGGAE FEST PRESENTS POPCAAN NO BORDERS", "Lew Tabackin Quartet", "Wycliffe Gordon & Friends", "The Birdland Latin Jazz Orchestra", "Billy Crystal", "Hari Kondabolu, Jack Finnegan, Anthony Moore, Subhah Agarwal, Eeland Stribling", "The Sunday Reset ft. Nick Smith, Jay Jurden, Yvette Segan, Brittany Carney, Graham Kay, and more!", "My Neighbor Totoro", "Millennium Mambo", "Phantom Thread [35mm]", "The Devils", "test kitchen vol. 1 :: benefit for a small place \ud83c\udf72", "The Cheese & Wine Pairing Hour", "Boozy Ice Cream Cocktail Class in Astoria", "Hands-On: Tiramis\u00f9", "MONTHLY Free Shop - DECEMBER", "The Last Sunday of 2026 | NYC After-Christmas Social Mixer", "Tragedy as the Meaning of Life | Aeschylus\u2019 Agamemnon", "At the Table: Holiday Brunch & Conversation With Black Women Authors", "Birds of a Feather, Count Together! A Family Winter Bird Count", "NYC Christmas Movie Locations Walking Tour", "NYC: Dyker Heights Christmas Lights Guided Walking Tour", "MoMA PS1 \u2014 Free Admission Weekend + La promesa activation", "Exhibition Tour: The Lost World: The Art of Minnie Evans", "Ry Daddy Matinee ft. Subhah Agarwal, Daniel Simonsen, Ryan Dacalos & More"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

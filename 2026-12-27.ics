@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261227-0@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T130000
+DTEND;TZID=America/New_York:20261227T150000
+SUMMARY:Imitation of Life (Appropriate for ages 12 and up)
+LOCATION:The Griffin Theater - The Shed\, Chelsea-Hudson Yards
+DESCRIPTION:The Shed's stage take on the Douglas Sirk melodrama — big fee
+ 
+lings\, gorgeous design\, Sunday matinee. Tickets & info: https://www.ticke
+ 
+tmaster.com/event/Z7r9jZ1AAAzFO
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAzFO
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-1@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T160000
+SUMMARY:Maybe Happy Ending
+LOCATION:Belasco Theatre\, Midtown-Times Square
+DESCRIPTION:The sweet robot love story that's become Broadway's word-of-mou
+ 
+th darling\, at a friendly 2pm. Tickets & info: https://www.ticketmaster.co
+ 
+m/maybe-happy-ending-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZF4d
+URL:https://www.ticketmaster.com/maybe-happy-ending-new-york-new-york-12-27
+ 
+-2026/event/Z1r9uZruZqGZ1AvZF4d
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-2@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T160000
+SUMMARY:Buena Vista Social Club
+LOCATION:Gerald Schoenfeld Theatre\, Midtown-Times Square
+DESCRIPTION:Cuban son classics live on Broadway — the 2pm show is pure wa
+ 
+rmth on a cold Sunday. Tickets & info: https://www.ticketmaster.com/buena-v
+ 
+ista-social-club-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZ6aa
+URL:https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york-
+ 
+12-27-2026/event/Z1r9uZruZqGZ1AvZ6aa
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-3@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T200000
+SUMMARY:New York Knicks vs. Brooklyn Nets
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:The borough rivalry at the Garden\, 6pm tip — the day's bigge
+ 
+st room. Tickets & info: https://www.ticketmaster.com/new-york-knicks-vs-br
+ 
+ooklyn-nets-new-york-new-york-12-27-2026/event/3B006511E9268649
+URL:https://www.ticketmaster.com/new-york-knicks-vs-brooklyn-nets-new-york-
+ 
+new-york-12-27-2026/event/3B006511E9268649
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-4@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T220000
+SUMMARY:REGGAE FEST PRESENTS POPCAAN NO BORDERS
+LOCATION:Barclays Center\, Park Slope
+DESCRIPTION:Popcaan brings the Unruly energy to Barclays for a holiday-week
+ 
+end dancehall blowout. Tickets & info: https://www.ticketmaster.com/reggae-
+ 
+fest-presents-popcaan-no-borders-brooklyn-new-york-12-27-2026/event/3000656
+ 
+9AC3A3084
+URL:https://www.ticketmaster.com/reggae-fest-presents-popcaan-no-borders-br
+ 
+ooklyn-new-york-12-27-2026/event/30006569AC3A3084
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-5@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T200000
+SUMMARY:Lew Tabackin Quartet
+LOCATION:Smalls Jazz Club\, West Village
+DESCRIPTION:A tenor-sax master in Smalls' basement — the real-deal Sunday
+ 
+ jazz hang. Tickets & info: https://www.ticketweb.com/event/lew-tabackin-qu
+ 
+artet-smalls-jazz-club-tickets/14389414
+URL:https://www.ticketweb.com/event/lew-tabackin-quartet-smalls-jazz-club-t
+ 
+ickets/14389414
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-6@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T210000
+SUMMARY:Wycliffe Gordon & Friends
+LOCATION:Jazzcultural\, Hell's Kitchen
+DESCRIPTION:Trombone virtuoso Wycliffe Gordon leads a joyful\, swinging ear
+ 
+ly-evening set. Tickets & info: https://www.ticketweb.com/event/wycliffe-go
+ 
+rdon-friends-jazzcultural-tickets/14382194
+URL:https://www.ticketweb.com/event/wycliffe-gordon-friends-jazzcultural-ti
+ 
+ckets/14382194
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-7@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T223000
+DTEND;TZID=America/New_York:20261228T003000
+SUMMARY:The Birdland Latin Jazz Orchestra
+LOCATION:Birdland Jazz Club\, Hell's Kitchen
+DESCRIPTION:Big-band Latin jazz to close the night\, 10:30pm at Birdland. T
+ 
+ickets & info: https://www.ticketweb.com/event/the-birdland-latin-jazz-orch
+ 
+estra-birdland-jazz-club-tickets/15006813
+URL:https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdl
+ 
+and-jazz-club-tickets/15006813
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-8@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T170000
+SUMMARY:Billy Crystal
+LOCATION:Imperial Theatre - NY\, Hell's Kitchen
+DESCRIPTION:Billy Crystal live at the Imperial for a Sunday afternoon — a
+ 
+ genuine comedy-legend sighting. Tickets & info: https://www.ticketmaster.c
+ 
+om/billy-crystal-860-new-york-new-york-12-27-2026/event/Z1r9uZruZqGZ1AvZaQv
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-27-
+ 
+2026/event/Z1r9uZruZqGZ1AvZaQv
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-9@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T203000
+DTEND;TZID=America/New_York:20261227T223000
+SUMMARY:Hari Kondabolu\, Jack Finnegan\, Anthony Moore\, Subhah Agarwal\, E
+ 
+eland Stribling
+LOCATION:New York Comedy Club
+DESCRIPTION:Hari Kondabolu headlines a stacked New York Comedy Club showcas
+ 
+e. Tickets & info: https://newyorkcomedyclub.com/events/hari-kondabolu-jack
+ 
+-finnegan-anthony-moore-subhah-agarwal-eeland-stribling
+URL:https://newyorkcomedyclub.com/events/hari-kondabolu-jack-finnegan-antho
+ 
+ny-moore-subhah-agarwal-eeland-stribling
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-10@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T210000
+SUMMARY:The Sunday Reset ft. Nick Smith\, Jay Jurden\, Yvette Segan\, Britt
+ 
+any Carney\, Graham Kay\, and more!
+LOCATION:Brooklyn Improv (The Main Room)\, Williamsburg
+DESCRIPTION:Jay Jurden and friends reset your week at Brooklyn Improv — c
+ 
+heap\, loose\, very funny. Tickets & info: https://www.ticketweb.com/event/
+ 
+the-sunday-reset-ft-nick-brooklyn-improv-the-main-room-tickets/15095053
+URL:https://www.ticketweb.com/event/the-sunday-reset-ft-nick-brooklyn-impro
+ 
+v-the-main-room-tickets/15095053
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-11@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T130000
+SUMMARY:My Neighbor Totoro
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Miyazaki's gentlest film on the big screen at Metrograph — pe
+ 
+rfect late-morning comfort. Tickets & info: https://metrograph.com/film/999
+ 
+9000143-my-neighbor-totoro/
+URL:https://metrograph.com/film/9999000143-my-neighbor-totoro/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-12@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T151000
+DTEND;TZID=America/New_York:20261227T171000
+SUMMARY:Millennium Mambo
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Hou Hsiao-hsien's neon Taipei reverie\, the kind of revival Met
+ 
+rograph does best. Tickets & info: https://metrograph.com/film/9999001804-m
+ 
+illennium-mambo/
+URL:https://metrograph.com/film/9999001804-millennium-mambo/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-13@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T215000
+DTEND;TZID=America/New_York:20261227T235000
+SUMMARY:Phantom Thread [35mm]
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Paul Thomas Anderson's poisonous love story on 35mm — dress w
+ 
+ell\, behave badly. Tickets & info: https://metrograph.com/film/9999001750-
+ 
+phantom-thread-35mm/
+URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-14@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T185000
+DTEND;TZID=America/New_York:20261227T205000
+SUMMARY:The Devils
+LOCATION:IFC Center\, Greenwich Village
+DESCRIPTION:Ken Russell's banned-for-decades shocker at IFC — nuns\, poli
+ 
+tics\, and glorious excess. Tickets & info: https://www.ifccenter.com/films
+ 
+/the-devils/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-15@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T120000
+SUMMARY:test kitchen vol. 1 :: benefit for a small place 🍲
+LOCATION:Below Grand\, Chinatown-Two Bridges
+DESCRIPTION:Twelve hours\, twelve artists\, one LES gallery: readings\, scr
+ 
+eenings and performances for a new residency. Tickets & info: https://luma.
+ 
+com/tur4dov2
+URL:https://luma.com/tur4dov2
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-16@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T160000
+SUMMARY:The Cheese & Wine Pairing Hour
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Murray's experts pair the good stuff for you — an easy\, deli
+ 
+cious Sunday hour. Tickets & info: https://www.eventbrite.com/e/the-cheese-
+ 
+wine-pairing-hour-tickets-2002317831535
+URL:https://www.eventbrite.com/e/the-cheese-wine-pairing-hour-tickets-20023
+ 
+17831535
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-17@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T130000
+DTEND;TZID=America/New_York:20261227T150000
+SUMMARY:Boozy Ice Cream Cocktail Class in Astoria
+LOCATION:Tipsy Scoop\, Astoria (North)-Ditmars-Steinway
+DESCRIPTION:Tipsy Scoop turns ice cream into cocktails and lets you make yo
+ 
+ur own. Tickets & info: https://www.eventbrite.com/e/boozy-ice-cream-cockta
+ 
+il-class-in-astoria-tickets-2005172118785
+URL:https://www.eventbrite.com/e/boozy-ice-cream-cocktail-class-in-astoria-
+ 
+tickets-2005172118785
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-18@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T190000
+SUMMARY:Hands-On: Tiramisù
+LOCATION:Eataly NYC Flatiron\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Roll up your sleeves at Eataly Flatiron and build a proper tira
+ 
+misù from scratch. Tickets & info: https://www.eventbrite.com/e/hands-on-t
+ 
+iramisu-tickets-2004496652447
+URL:https://www.eventbrite.com/e/hands-on-tiramisu-tickets-2004496652447
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-19@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T130000
+SUMMARY:MONTHLY Free Shop - DECEMBER
+LOCATION:The Laundromat Project\, Bedford-Stuyvesant (East)
+DESCRIPTION:The Laundromat Project's free shop in Bed-Stuy — take what yo
+ 
+u need\, donate a bag if you can. Tickets & info: https://luma.com/5ofhlivo
+URL:https://luma.com/5ofhlivo
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-20@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T160000
+DTEND;TZID=America/New_York:20261227T180000
+SUMMARY:The Last Sunday of 2026 | NYC After-Christmas Social Mixer
+LOCATION:The Lobby Bar & Garden\, Chelsea-Hudson Yards
+DESCRIPTION:An after-Christmas social for the last Sunday of the year — l
+ 
+ow-key\, new faces. Tickets & info: https://www.eventbrite.com/e/the-last-s
+ 
+unday-of-2026-nyc-after-christmas-social-mixer-tickets-2004726763716
+URL:https://www.eventbrite.com/e/the-last-sunday-of-2026-nyc-after-christma
+ 
+s-social-mixer-tickets-2004726763716
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-21@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T140000
+SUMMARY:Tragedy as the Meaning of Life | Aeschylus’ Agamemnon
+LOCATION:167 E Broadway\, Chinatown-Two Bridges
+DESCRIPTION:The NY Philosophy Club digs into Agamemnon: suffering\, vengean
+ 
+ce\, and learning the hard way. Tickets & info: https://luma.com/8q25e8lf
+URL:https://luma.com/8q25e8lf
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-22@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T163000
+DTEND;TZID=America/New_York:20261227T183000
+SUMMARY:At the Table: Holiday Brunch & Conversation With Black Women Author
+ 
+s
+LOCATION:Angel of Harlem\, Harlem (South)
+DESCRIPTION:Holiday brunch and conversation with Black women authors at Ang
+ 
+el of Harlem. Tickets & info: https://www.eventbrite.com/e/at-the-table-hol
+ 
+iday-brunch-conversation-with-black-women-authors-tickets-2000182169713
+URL:https://www.eventbrite.com/e/at-the-table-holiday-brunch-conversation-w
+ 
+ith-black-women-authors-tickets-2000182169713
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-23@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T140000
+SUMMARY:Birds of a Feather\, Count Together! A Family Winter Bird Count
+LOCATION:Prospect Park\, Prospect Park
+DESCRIPTION:Join Prospect Park's winter bird count — binoculars\, fresh a
+ 
+ir\, and bragging rights. Tickets & info: https://www.eventbrite.com/e/bird
+ 
+s-of-a-feather-count-together-a-family-winter-bird-count-tickets-2005057245
+ 
+195
+URL:https://www.eventbrite.com/e/birds-of-a-feather-count-together-a-family
+ 
+-winter-bird-count-tickets-2005057245195
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-24@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T160000
+SUMMARY:NYC Christmas Movie Locations Walking Tour
+LOCATION:Columbus Circle\, Upper West Side-Lincoln Square
+DESCRIPTION:Walk the real corners from the Christmas movies\, starting at C
+ 
+olumbus Circle. Tickets & info: https://www.eventbrite.com/e/nyc-christmas-
+ 
+movie-locations-walking-tour-tickets-2005031778022
+URL:https://www.eventbrite.com/e/nyc-christmas-movie-locations-walking-tour
+ 
+-tickets-2005031778022
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-25@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T210000
+SUMMARY:NYC: Dyker Heights Christmas Lights Guided Walking Tour
+LOCATION:8216 13th Ave\, Dyker Heights
+DESCRIPTION:Dyker Heights at full wattage: the city's most extra Christmas 
+ 
+lights\, on foot. Tickets & info: https://www.eventbrite.com/e/nyc-dyker-he
+ 
+ights-christmas-lights-guided-walking-tour-tickets-2006942162032
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-guided-
+ 
+walking-tour-tickets-2006942162032
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-26@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T170000
+SUMMARY:MoMA PS1 — Free Admission Weekend + La promesa activation
+LOCATION:MoMA PS1\, Long Island City
+DESCRIPTION:Free admission all day for six exhibitions\, plus the 3pm La pr
+ 
+omesa activation in the Margolles show. Tickets & info: https://www.momaps1
+ 
+.org/en/post/485-this-weekend-at-mo-ma-ps1
+URL:https://www.momaps1.org/en/post/485-this-weekend-at-mo-ma-ps1
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-27@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T160000
+SUMMARY:Exhibition Tour: The Lost World: The Art of Minnie Evans
+LOCATION:Whitney Museum of American Art\, Meatpacking District
+DESCRIPTION:A docent tour of Minnie Evans' visionary drawings at the Whitne
+ 
+y — free with museum admission\, first come. Tickets & info: https://whit
+ 
+ney.org/events/minnie-evans-tour
+URL:https://whitney.org/events/minnie-evans-tour
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261227-28@concierge
+DTSTAMP:20261227T143718Z
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T190000
+SUMMARY:Ry Daddy Matinee ft. Subhah Agarwal\, Daniel Simonsen\, Ryan Dacalo
+ 
+s & More
+LOCATION:Rodney's Comedy Club\, Upper East Side
+DESCRIPTION:A 5pm stand-up matinee at Rodney's\, the old Dangerfield's room
+ 
+\, with Subhah Agarwal and Daniel Simonsen. Tickets & info: https://www.eve
+ 
+ntbrite.com/e/ry-daddy-matinee-ft-subhah-agarwal-daniel-simonsen-ryan-dacal
+ 
+os-more-tickets-2007896062173?aff=ebdssbdestsearch
+URL:https://www.eventbrite.com/e/ry-daddy-matinee-ft-subhah-agarwal-daniel-
+ 
+simonsen-ryan-dacalos-more-tickets-2007896062173?aff=ebdssbdestsearch
+END:VEVENT
+END:VCALENDAR
