@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261229-0@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T210000
+DTEND;TZID=America/New_York:20261229T230000
+SUMMARY:Lucas Pino Nonet
+LOCATION:Smalls Jazz Club\, West Village
+DESCRIPTION:A nine-piece nonet in the tiny Smalls room — big-band energy\
+ 
+, close enough to hear every breath. Tickets & info: https://www.ticketweb.
+ 
+com/event/lucas-pino-nonet-smalls-jazz-club-tickets/14389784
+URL:https://www.ticketweb.com/event/lucas-pino-nonet-smalls-jazz-club-ticke
+ 
+ts/14389784
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-1@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:Chris Botti
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Botti's holiday run at Blue Note\, polished trumpet and a rotat
+ 
+ing band behind him. Tickets & info: https://www.ticketweb.com/event/chris-
+ 
+botti-blue-note-jazz-club-tickets/14237654
+URL:https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets
+ 
+/14237654
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-2@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Dar Williams
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Dar Williams at the Bell House — sharp\, warm songwriting in 
+ 
+a room that suits it. Tickets & info: https://www.ticketmaster.com/dar-will
+ 
+iams-brooklyn-new-york-12-29-2026/event/3000653CC31A85FC
+URL:https://www.ticketmaster.com/dar-williams-brooklyn-new-york-12-29-2026/
+ 
+event/3000653CC31A85FC
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-3@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:Like A Good Neighbor: Jake Alexander
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Jake Alexander's warm solo show at Caveat about friendship\, bu
+ 
+llying and saving a stray cat. Tickets & info: https://www.eventbrite.com/e
+ 
+/like-a-good-neighbor-jake-alexander-tickets-2004808095983
+URL:https://www.eventbrite.com/e/like-a-good-neighbor-jake-alexander-ticket
+ 
+s-2004808095983
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-4@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Tom Van Horn\, Meghan Hanley\, Dan Naturman\, Jordan Rock\, & Mike 
+ 
+Yard!
+LOCATION:Comic Strip Live\, Upper East Side-Yorkville
+DESCRIPTION:Comic Strip's anniversary-era lineup: Dan Naturman\, Jordan Roc
+ 
+k\, Mike Yard and more. Tickets & info: https://www.eventbrite.com/e/tom-va
+ 
+n-horn-meghan-hanley-dan-naturman-jordan-rock-mike-yard-tickets-20051633936
+ 
+88
+URL:https://www.eventbrite.com/e/tom-van-horn-meghan-hanley-dan-naturman-jo
+ 
+rdan-rock-mike-yard-tickets-2005163393688
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-5@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T121500
+DTEND;TZID=America/New_York:20261229T141500
+SUMMARY:The Godfather Part II
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Coppola's sequel in 4K at Metrograph — clear the afternoon\, 
+ 
+it's worth every minute. Tickets & info: https://metrograph.com/film/999900
+ 
+3350-the-godfather-part-ii/
+URL:https://metrograph.com/film/9999003350-the-godfather-part-ii/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-6@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T185000
+DTEND;TZID=America/New_York:20261229T205000
+SUMMARY:Ikiru
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Kurosawa's 1952 masterpiece about a dying bureaucrat learning h
+ 
+ow to live. Tickets & info: https://metrograph.com/film/9999000381-ikiru/
+URL:https://metrograph.com/film/9999000381-ikiru/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-7@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T172000
+DTEND;TZID=America/New_York:20261229T192000
+SUMMARY:Trouble In Paradise
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Lubitsch's 1932 romantic comedy\, still the gold standard for e
+ 
+legant mischief. Tickets & info: https://filmforum.org/film/trouble-in-para
+ 
+dise
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-8@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side-Linco
+ 
+ln Square
+DESCRIPTION:August Wilson at Lincoln Center's Newhouse — blues\, ambition
+ 
+ and ghosts in Pittsburgh\, 1948. Tickets & info: https://www.ticketmaster.
+ 
+com/august-wilsons-seven-guitars-new-york-new-york-12-29-2026/event/Z1r9uZr
+ 
+uZqGZ1AvZoxv
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-29-2026/event/Z1r9uZruZqGZ1AvZoxv
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-9@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T213000
+SUMMARY:Alvin Ailey Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:The Ailey company in season at City Center\, Revelations-era po
+ 
+wer included. Tickets & info: https://www.ticketmaster.com/event/Z7r9jZ1AAv
+ 
+Nu6
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvNu6
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-10@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T140000
+DTEND;TZID=America/New_York:20261229T160000
+SUMMARY:Much Ado About Nothing
+LOCATION:Winter Garden Theatre\, Midtown-Times Square
+DESCRIPTION:A new Shakespeare staging at the Winter Garden\, on sale for th
+ 
+e 2pm matinee today. Tickets & info: https://www.ticketmaster.com/much-ado-
+ 
+about-nothing-new-york-new-york-12-29-2026/event/Z1r9uZruZqGZ17Jbq_
+URL:https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-1
+ 
+2-29-2026/event/Z1r9uZruZqGZ17Jbq_
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-11@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T184500
+DTEND;TZID=America/New_York:20261229T204500
+SUMMARY:Reading Rhythms Harlem: December 29th
+LOCATION:Fumo Caffe e Vino\, Hamilton Heights-Sugar Hill
+DESCRIPTION:A reading party in Harlem with live music and curated playlists
+ 
+ — bring a book\, meet readers. Tickets & info: https://luma.com/reading-
+ 
+kiuv
+URL:https://luma.com/reading-kiuv
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-12@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T190000
+SUMMARY:Winter Lantern Festival
+LOCATION:Snug Harbor\, Snug Harbor
+DESCRIPTION:Glowing lanterns at Snug Harbor for its 50th-anniversary season
+ 
+ — an easy Staten Island evening. Tickets & info: http://www.nycgovparks.
+ 
+org/events/2026/12/29/winter-lantern-festival
+URL:http://www.nycgovparks.org/events/2026/12/29/winter-lantern-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-13@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T130000
+SUMMARY:Let’s Wrap! A Korean Bojagi Workshop
+LOCATION:214 E 9th St\, East Village
+DESCRIPTION:Learn Korean bojagi fabric wrapping hands-on\; you leave with a
+ 
+ bojagi of your own. Tickets & info: https://www.eventbrite.com/e/lets-wrap
+ 
+-a-korean-bojagi-workshop-tickets-2004907414046
+URL:https://www.eventbrite.com/e/lets-wrap-a-korean-bojagi-workshop-tickets
+ 
+-2004907414046
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-14@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T213000
+SUMMARY:Dumbo Figure Drawing Tuesdays with Living Muses (Dec. 29)
+LOCATION:BeatBrush Studios\, Downtown Brooklyn-DUMBO-Boerum Hill
+DESCRIPTION:Two hours of live-model figure drawing in Dumbo\, supplies and 
+ 
+drinks included\, all levels. Tickets & info: https://www.eventbrite.com/e/
+ 
+dumbo-figure-drawing-tuesdays-with-living-muses-dec-29-tickets-200468230473
+ 
+8
+URL:https://www.eventbrite.com/e/dumbo-figure-drawing-tuesdays-with-living-
+ 
+muses-dec-29-tickets-2004682304738
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-15@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:Shuck Yea! and Oyster Shucking Experience
+LOCATION:Festival Cafe\, Upper East Side-Lenox Hill-Roosevelt Island
+DESCRIPTION:Learn to shuck a dozen oysters at Festival Cafe\, drinks in han
+ 
+d and gloves to take home. Tickets & info: https://www.eventbrite.com/e/shu
+ 
+ck-yea-and-oyster-shucking-experience-tickets-1987517341872
+URL:https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-t
+ 
+ickets-1987517341872
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-16@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T203000
+SUMMARY:Wintertime Cheese & Wine Tasting
+LOCATION:Murray's Cheese Shop\, West Village
+DESCRIPTION:Murray's seasonal cheese-and-wine pairing\, guided by the peopl
+ 
+e who know both best. Tickets & info: https://www.eventbrite.com/e/winterti
+ 
+me-cheese-wine-tasting-tickets-2002317865637
+URL:https://www.eventbrite.com/e/wintertime-cheese-wine-tasting-tickets-200
+ 
+2317865637
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-17@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T183000
+SUMMARY:Aprés Spritz Happy Hour at TALEA
+LOCATION:TALEA Beer Co - Williamsburg\, Greenpoint
+DESCRIPTION:Free Aperol spritzes and Spaghetts at TALEA Williamsburg while 
+ 
+supplies last — RSVP on Luma. Tickets & info: https://luma.com/cm8h2col
+URL:https://luma.com/cm8h2col
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-18@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T203000
+SUMMARY:Lectures on Tap-"Dark Medical History: The Pseudoscience of Reading
+ 
+ Skulls"
+LOCATION:Midtown Manhattan\, Midtown-Times Square
+DESCRIPTION:Lectures on Tap goes dark: skull-reading pseudoscience\, explai
+ 
+ned in a Midtown bar. Tickets & info: https://www.eventbrite.com/e/lectures
+ 
+-on-tap-dark-medical-history-the-pseudoscience-of-reading-skulls-tickets-20
+ 
+04692161219
+URL:https://www.eventbrite.com/e/lectures-on-tap-dark-medical-history-the-p
+ 
+seudoscience-of-reading-skulls-tickets-2004692161219
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-19@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T200000
+SUMMARY:FEYZA ALTUN in New York | Book Talk & Signing
+LOCATION:The Marmara Park Avenue\, Murray Hill-Kips Bay
+DESCRIPTION:Feyza Altun talks and signs at the Marmara Park Avenue — free
+ 
+\, but registration needs approval\, so RSVP early. Tickets & info: https:/
+ 
+/luma.com/ae6q8k6b
+URL:https://luma.com/ae6q8k6b
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-20@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T171500
+DTEND;TZID=America/New_York:20261229T191500
+SUMMARY:True Crime NYC: Mafia Walk w/Ret. NYPD Detective + Cannoli
+LOCATION:John's of 12th Street Italian Restaurant\, East Village
+DESCRIPTION:A retired NYPD detective leads a mafia walk with spaghetti\, me
+ 
+atballs and a cannoli along the way. Tickets & info: https://www.eventbrite
+ 
+.com/e/true-crime-nyc-mafia-walk-wret-nypd-detective-local-food-tickets-196
+ 
+9855940144
+URL:https://www.eventbrite.com/e/true-crime-nyc-mafia-walk-wret-nypd-detect
+ 
+ive-local-food-tickets-1969855940144
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-21@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T183000
+SUMMARY:NYC: Dyker Heights Christmas Lights Guided Walking Tour
+LOCATION:8216 13th Ave\, Dyker Heights
+DESCRIPTION:Bus + guided walk through Dyker Heights' famous holiday light d
+ 
+isplays\, departing 4:30pm. Tickets & info: https://www.eventbrite.com/e/ny
+ 
+c-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956948258
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tou
+ 
+r-guided-walk-tickets-2006956948258
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-22@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T193000
+SUMMARY:Reading Party: Winter Holiday
+LOCATION:Inwood Library\, Midtown-Times Square
+DESCRIPTION:Silent reading to soft music at Inwood Library\, then book reco
+ 
+mmendations swapped. Tickets & info: https://bookevents.nyc/events/reading-
+ 
+party-winter-holiday-inwood-library-dec-29-2026
+URL:https://bookevents.nyc/events/reading-party-winter-holiday-inwood-libra
+ 
+ry-dec-29-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-23@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T184500
+DTEND;TZID=America/New_York:20261229T204500
+SUMMARY:NYRR Open Run: Brooklyn Bridge Park
+LOCATION:Pier 6 (in Brooklyn Bridge Park)\, The Battery-Governors Island-El
+ 
+lis Island-Liberty Island
+DESCRIPTION:A free weekly group run with Brooklyn Bridge views — all pace
+ 
+s\, just show up. Tickets & info: http://www.nycgovparks.org/events/2026/12
+ 
+/29/nyrr-open-run-brooklyn-bridge-park
+URL:http://www.nycgovparks.org/events/2026/12/29/nyrr-open-run-brooklyn-bri
+ 
+dge-park
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-24@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:New York Rangers vs. Detroit Red Wings
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Rangers host Detroit at the Garden in the holiday-week sweet sp
+ 
+ot. Tickets & info: https://www.ticketmaster.com/new-york-rangers-vs-detroi
+ 
+t-red-new-york-new-york-12-29-2026/event/3B0064F1B1E24472
+URL:https://www.ticketmaster.com/new-york-rangers-vs-detroit-red-new-york-n
+ 
+ew-york-12-29-2026/event/3B0064F1B1E24472
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-25@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T203000
+SUMMARY:Chinese / HK Mahjong on the Upper West Side!
+LOCATION:The Throwback\, Upper West Side (Central)
+DESCRIPTION:Hong Kong-style mahjong on the Upper West Side\, optional point
+ 
+s\, all levels welcome. Tickets & info: https://luma.com/gsuchapa
+URL:https://luma.com/gsuchapa
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-26@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T213000
+SUMMARY:High & Mighty Brass Band: Year End Bash
+LOCATION:Sleepwalk\, Bushwick
+DESCRIPTION:Hand find: Brooklyn brass at Sleepwalk — doors 7:30\, music 8
+ 
+:30\, an early-NYE dance party. Tickets & info: https://nyc-shows.brooklynv
+ 
+egan.com/events/2026/12/29/high-mighty-brass-band-year-end-bash-tickets
+URL:https://nyc-shows.brooklynvegan.com/events/2026/12/29/high-mighty-brass
+ 
+-band-year-end-bash-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-27@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Not Ripe Bananas
+LOCATION:West Side Comedy Club\, Upper West Side
+DESCRIPTION:Hand find: free fresh-material stand-up at West Side Comedy Clu
+ 
+b — comics testing new jokes\, no cover. Tickets & info: https://westside
+ 
+comedyclub.com/shows/not-ripe-bananas-9279
+URL:https://westsidecomedyclub.com/shows/not-ripe-bananas-9279
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261229-28@concierge
+DTSTAMP:20261229T140330Z
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Beanie Babe Comedy at Young Ethel's
+LOCATION:Young Ethel's\, Park Slope
+DESCRIPTION:Hand find: free Park Slope stand-up with vintage Beanie Baby gi
+ 
+veaways\; a $5 donation guarantees one. Tickets & info: https://www.broadwa
+ 
+yworld.com/off-off-broadway/regional/Beanie-Babe-Comedy-4428561
+URL:https://www.broadwayworld.com/off-off-broadway/regional/Beanie-Babe-Com
+ 
+edy-4428561
+END:VEVENT
+END:VCALENDAR

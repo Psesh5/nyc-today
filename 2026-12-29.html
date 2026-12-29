@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Tuesday, December 29</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Tuesday, December 29</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-29.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Lucas Pino Nonet">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/lucas-pino-nonet-smalls-jazz-club-tickets/14389784">Lucas Pino Nonet</a></h3>
+<div class="meta">9:00 PM · Smalls Jazz Club, West Village · $43.7</div>
+<p>A nine-piece nonet in the tiny Smalls room — big-band energy, close enough to hear every breath.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/lucas-pino-nonet-smalls-jazz-club-tickets/14389784">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Chris Botti">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237654">Chris Botti</a></h3>
+<div class="meta">7:00 PM · Blue Note Jazz Club, Greenwich Village · $100.45</div>
+<p>Botti&#x27;s holiday run at Blue Note, polished trumpet and a rotating band behind him.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237654">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Dar Williams">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/dar-williams-brooklyn-new-york-12-29-2026/event/3000653CC31A85FC">Dar Williams</a></h3>
+<div class="meta">8:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Dar Williams at the Bell House — sharp, warm songwriting in a room that suits it.</p>
+<a class="tickets" href="https://www.ticketmaster.com/dar-williams-brooklyn-new-york-12-29-2026/event/3000653CC31A85FC">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="High &amp; Mighty Brass Band: Year End Bash">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://nyc-shows.brooklynvegan.com/events/2026/12/29/high-mighty-brass-band-year-end-bash-tickets">High &amp; Mighty Brass Band: Year End Bash</a></h3>
+<div class="meta">7:30 PM · Sleepwalk, Bushwick · 15</div>
+<p>Hand find: Brooklyn brass at Sleepwalk — doors 7:30, music 8:30, an early-NYE dance party.</p>
+<a class="tickets" href="https://nyc-shows.brooklynvegan.com/events/2026/12/29/high-mighty-brass-band-year-end-bash-tickets">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-3" data-name="Like A Good Neighbor: Jake Alexander">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/like-a-good-neighbor-jake-alexander-tickets-2004808095983">Like A Good Neighbor: Jake Alexander</a></h3>
+<div class="meta">7:00 PM · Caveat, Lower East Side · $24.41</div>
+<p>Jake Alexander&#x27;s warm solo show at Caveat about friendship, bullying and saving a stray cat.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/like-a-good-neighbor-jake-alexander-tickets-2004808095983">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, &amp; Mike Yard!">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/tom-van-horn-meghan-hanley-dan-naturman-jordan-rock-mike-yard-tickets-2005163393688">Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, &amp; Mike Yard!</a></h3>
+<div class="meta">8:00 PM · Comic Strip Live, Upper East Side-Yorkville · $25.71</div>
+<p>Comic Strip&#x27;s anniversary-era lineup: Dan Naturman, Jordan Rock, Mike Yard and more.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/tom-van-horn-meghan-hanley-dan-naturman-jordan-rock-mike-yard-tickets-2005163393688">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-27" data-name="Not Ripe Bananas">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://westsidecomedyclub.com/shows/not-ripe-bananas-9279">Not Ripe Bananas</a></h3>
+<div class="meta">8:00 PM · West Side Comedy Club, Upper West Side · Free</div>
+<p>Hand find: free fresh-material stand-up at West Side Comedy Club — comics testing new jokes, no cover.</p>
+<a class="tickets" href="https://westsidecomedyclub.com/shows/not-ripe-bananas-9279">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-28" data-name="Beanie Babe Comedy at Young Ethel&#x27;s">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.broadwayworld.com/off-off-broadway/regional/Beanie-Babe-Comedy-4428561">Beanie Babe Comedy at Young Ethel&#x27;s</a></h3>
+<div class="meta">8:00 PM · Young Ethel&#x27;s, Park Slope · Free</div>
+<p>Hand find: free Park Slope stand-up with vintage Beanie Baby giveaways; a $5 donation guarantees one.</p>
+<a class="tickets" href="https://www.broadwayworld.com/off-off-broadway/regional/Beanie-Babe-Comedy-4428561">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-5" data-name="The Godfather Part II">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999003350-the-godfather-part-ii/">The Godfather Part II</a></h3>
+<div class="meta">12:15 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Coppola&#x27;s sequel in 4K at Metrograph — clear the afternoon, it&#x27;s worth every minute.</p>
+<a class="tickets" href="https://metrograph.com/film/9999003350-the-godfather-part-ii/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Ikiru">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000381-ikiru/">Ikiru</a></h3>
+<div class="meta">6:50 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Kurosawa&#x27;s 1952 masterpiece about a dying bureaucrat learning how to live.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000381-ikiru/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Trouble In Paradise">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/trouble-in-paradise">Trouble In Paradise</a></h3>
+<div class="meta">5:20 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Lubitsch&#x27;s 1932 romantic comedy, still the gold standard for elegant mischief.</p>
+<a class="tickets" href="https://filmforum.org/film/trouble-in-paradise">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-8" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-29-2026/event/Z1r9uZruZqGZ1AvZoxv">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">7:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side-Lincoln Square</div>
+<p>August Wilson at Lincoln Center&#x27;s Newhouse — blues, ambition and ghosts in Pittsburgh, 1948.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-29-2026/event/Z1r9uZruZqGZ1AvZoxv">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Alvin Ailey Dance Theater">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/event/Z7r9jZ1AAvNu6">Alvin Ailey Dance Theater</a></h3>
+<div class="meta">7:30 PM · New York City Center, Hell&#x27;s Kitchen</div>
+<p>The Ailey company in season at City Center, Revelations-era power included.</p>
+<a class="tickets" href="https://www.ticketmaster.com/event/Z7r9jZ1AAvNu6">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Much Ado About Nothing">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-29-2026/event/Z1r9uZruZqGZ17Jbq_">Much Ado About Nothing</a></h3>
+<div class="meta">2:00 PM · Winter Garden Theatre, Midtown-Times Square</div>
+<p>A new Shakespeare staging at the Winter Garden, on sale for the 2pm matinee today.</p>
+<a class="tickets" href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-12-29-2026/event/Z1r9uZruZqGZ17Jbq_">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-11" data-name="Reading Rhythms Harlem: December 29th">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/reading-kiuv">Reading Rhythms Harlem: December 29th</a></h3>
+<div class="meta">6:45 PM · Fumo Caffe e Vino, Hamilton Heights-Sugar Hill · $30</div>
+<p>A reading party in Harlem with live music and curated playlists — bring a book, meet readers.</p>
+<a class="tickets" href="https://luma.com/reading-kiuv">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Winter Lantern Festival">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/29/winter-lantern-festival">Winter Lantern Festival</a></h3>
+<div class="meta">5:00 PM · Snug Harbor, Snug Harbor · 18</div>
+<p>Glowing lanterns at Snug Harbor for its 50th-anniversary season — an easy Staten Island evening.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/29/winter-lantern-festival">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-13" data-name="Let’s Wrap! A Korean Bojagi Workshop">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lets-wrap-a-korean-bojagi-workshop-tickets-2004907414046">Let’s Wrap! A Korean Bojagi Workshop</a></h3>
+<div class="meta">11:00 AM · 214 E 9th St, East Village · $53.07</div>
+<p>Learn Korean bojagi fabric wrapping hands-on; you leave with a bojagi of your own.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lets-wrap-a-korean-bojagi-workshop-tickets-2004907414046">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Dumbo Figure Drawing Tuesdays with Living Muses (Dec. 29)">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/dumbo-figure-drawing-tuesdays-with-living-muses-dec-29-tickets-2004682304738">Dumbo Figure Drawing Tuesdays with Living Muses (Dec. 29)</a></h3>
+<div class="meta">7:30 PM · BeatBrush Studios, Downtown Brooklyn-DUMBO-Boerum Hill · $15.18</div>
+<p>Two hours of live-model figure drawing in Dumbo, supplies and drinks included, all levels.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/dumbo-figure-drawing-tuesdays-with-living-muses-dec-29-tickets-2004682304738">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-15" data-name="Shuck Yea! and Oyster Shucking Experience">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-tickets-1987517341872">Shuck Yea! and Oyster Shucking Experience</a></h3>
+<div class="meta">7:00 PM · Festival Cafe, Upper East Side-Lenox Hill-Roosevelt Island · $156.57</div>
+<p>Learn to shuck a dozen oysters at Festival Cafe, drinks in hand and gloves to take home.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/shuck-yea-and-oyster-shucking-experience-tickets-1987517341872">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Wintertime Cheese &amp; Wine Tasting">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/wintertime-cheese-wine-tasting-tickets-2002317865637">Wintertime Cheese &amp; Wine Tasting</a></h3>
+<div class="meta">6:30 PM · Murray&#x27;s Cheese Shop, West Village · $103.3</div>
+<p>Murray&#x27;s seasonal cheese-and-wine pairing, guided by the people who know both best.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/wintertime-cheese-wine-tasting-tickets-2002317865637">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Aprés Spritz Happy Hour at TALEA">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/cm8h2col">Aprés Spritz Happy Hour at TALEA</a></h3>
+<div class="meta">4:30 PM · TALEA Beer Co - Williamsburg, Greenpoint · Free</div>
+<p>Free Aperol spritzes and Spaghetts at TALEA Williamsburg while supplies last — RSVP on Luma.</p>
+<a class="tickets" href="https://luma.com/cm8h2col">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-18" data-name="Lectures on Tap-&quot;Dark Medical History: The Pseudoscience of Reading Skulls&quot;">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lectures-on-tap-dark-medical-history-the-pseudoscience-of-reading-skulls-tickets-2004692161219">Lectures on Tap-&quot;Dark Medical History: The Pseudoscience of Reading Skulls&quot;</a></h3>
+<div class="meta">6:30 PM · Midtown Manhattan, Midtown-Times Square · $41.32</div>
+<p>Lectures on Tap goes dark: skull-reading pseudoscience, explained in a Midtown bar.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lectures-on-tap-dark-medical-history-the-pseudoscience-of-reading-skulls-tickets-2004692161219">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="FEYZA ALTUN in New York | Book Talk &amp; Signing">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/ae6q8k6b">FEYZA ALTUN in New York | Book Talk &amp; Signing</a></h3>
+<div class="meta">6:00 PM · The Marmara Park Avenue, Murray Hill-Kips Bay</div>
+<p>Feyza Altun talks and signs at the Marmara Park Avenue — free, but registration needs approval, so RSVP early.</p>
+<a class="tickets" href="https://luma.com/ae6q8k6b">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-20" data-name="True Crime NYC: Mafia Walk w/Ret. NYPD Detective + Cannoli">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/true-crime-nyc-mafia-walk-wret-nypd-detective-local-food-tickets-1969855940144">True Crime NYC: Mafia Walk w/Ret. NYPD Detective + Cannoli</a></h3>
+<div class="meta">5:15 PM · John&#x27;s of 12th Street Italian Restaurant, East Village · 129</div>
+<p>A retired NYPD detective leads a mafia walk with spaghetti, meatballs and a cannoli along the way.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/true-crime-nyc-mafia-walk-wret-nypd-detective-local-food-tickets-1969855940144">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-21" data-name="NYC: Dyker Heights Christmas Lights Guided Walking Tour">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956948258">NYC: Dyker Heights Christmas Lights Guided Walking Tour</a></h3>
+<div class="meta">4:30 PM · 8216 13th Ave, Dyker Heights · $32.78</div>
+<p>Bus + guided walk through Dyker Heights&#x27; famous holiday light displays, departing 4:30pm.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956948258">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-22" data-name="Reading Party: Winter Holiday">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/reading-party-winter-holiday-inwood-library-dec-29-2026">Reading Party: Winter Holiday</a></h3>
+<div class="meta">5:30 PM · Inwood Library, Midtown-Times Square · Free</div>
+<p>Silent reading to soft music at Inwood Library, then book recommendations swapped.</p>
+<a class="tickets" href="https://bookevents.nyc/events/reading-party-winter-holiday-inwood-library-dec-29-2026">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-23" data-name="NYRR Open Run: Brooklyn Bridge Park">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/29/nyrr-open-run-brooklyn-bridge-park">NYRR Open Run: Brooklyn Bridge Park</a></h3>
+<div class="meta">6:45 PM · Pier 6 (in Brooklyn Bridge Park), The Battery-Governors Island-Ellis Island-Liberty Island</div>
+<p>A free weekly group run with Brooklyn Bridge views — all paces, just show up.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/29/nyrr-open-run-brooklyn-bridge-park">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Sports</h2>
+
+<article class="event" id="event-24" data-name="New York Rangers vs. Detroit Red Wings">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/new-york-rangers-vs-detroit-red-new-york-new-york-12-29-2026/event/3B0064F1B1E24472">New York Rangers vs. Detroit Red Wings</a></h3>
+<div class="meta">7:00 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>Rangers host Detroit at the Garden in the holiday-week sweet spot.</p>
+<a class="tickets" href="https://www.ticketmaster.com/new-york-rangers-vs-detroit-red-new-york-new-york-12-29-2026/event/3B0064F1B1E24472">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-25" data-name="Chinese / HK Mahjong on the Upper West Side!">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/gsuchapa">Chinese / HK Mahjong on the Upper West Side!</a></h3>
+<div class="meta">6:30 PM · The Throwback, Upper West Side (Central) · $10</div>
+<p>Hong Kong-style mahjong on the Upper West Side, optional points, all levels welcome.</p>
+<a class="tickets" href="https://luma.com/gsuchapa">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-29";
+const NAMES = ["Lucas Pino Nonet", "Chris Botti", "Dar Williams", "Like A Good Neighbor: Jake Alexander", "Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, & Mike Yard!", "The Godfather Part II", "Ikiru", "Trouble In Paradise", "August Wilson's Seven Guitars", "Alvin Ailey Dance Theater", "Much Ado About Nothing", "Reading Rhythms Harlem: December 29th", "Winter Lantern Festival", "Let\u2019s Wrap! A Korean Bojagi Workshop", "Dumbo Figure Drawing Tuesdays with Living Muses (Dec. 29)", "Shuck Yea! and Oyster Shucking Experience", "Wintertime Cheese & Wine Tasting", "Apr\u00e9s Spritz Happy Hour at TALEA", "Lectures on Tap-\"Dark Medical History: The Pseudoscience of Reading Skulls\"", "FEYZA ALTUN in New York | Book Talk & Signing", "True Crime NYC: Mafia Walk w/Ret. NYPD Detective + Cannoli", "NYC: Dyker Heights Christmas Lights Guided Walking Tour", "Reading Party: Winter Holiday", "NYRR Open Run: Brooklyn Bridge Park", "New York Rangers vs. Detroit Red Wings", "Chinese / HK Mahjong on the Upper West Side!", "High & Mighty Brass Band: Year End Bash", "Not Ripe Bananas", "Beanie Babe Comedy at Young Ethel's"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
