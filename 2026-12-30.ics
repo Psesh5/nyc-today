@@ -1,0 +1,421 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261230-0@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T153000
+SUMMARY:The World Famous Harlem Gospel Choir
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Gospel brunch at Blue Note — big voices\, first-come seating\
+ 
+, $20 brunch minimum. Tickets & info: https://www.ticketweb.com/event/the-w
+ 
+orld-famous-harlem-gospel-blue-note-jazz-club-tickets/15030263
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-not
+ 
+e-jazz-club-tickets/15030263
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-1@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T203000
+SUMMARY:Lit & Jazz Night: Tima Volozh Quartet | Arash Azizi
+LOCATION:Dada\, Ridgewood
+DESCRIPTION:Readings from Arash Azizi\, then Tima Volozh's quartet plays Mo
+ 
+tian and Stravinsky in Ridgewood. Tickets & info: https://www.eventbrite.co
+ 
+m/e/lit-jazz-night-tima-volozh-quartet-arash-azizi-tickets-2007597683715
+URL:https://www.eventbrite.com/e/lit-jazz-night-tima-volozh-quartet-arash-a
+ 
+zizi-tickets-2007597683715
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-2@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Marc Rebillet
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:The loop-station chaos merchant\, live and improvised at Bowery
+ 
+ Ballroom. Tickets & info: https://www.ticketmaster.com/marc-rebillet-new-y
+ 
+ork-new-york-12-30-2026/event/00006529E850B808
+URL:https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-30-2026
+ 
+/event/00006529E850B808
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-3@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T213000
+SUMMARY:Phish
+LOCATION:Madison Square Garden\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Night one of the MSG New Year's run — the big-room option ton
+ 
+ight. Tickets & info: https://www.ticketmaster.com/phish-new-york-new-york-
+ 
+12-30-2026/event/3B00653D12D41F7C
+URL:https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3
+ 
+B00653D12D41F7C
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-4@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T213000
+DTEND;TZID=America/New_York:20261230T233000
+SUMMARY:Marilyn Maye
+LOCATION:Birdland\, Hell's Kitchen
+DESCRIPTION:A Great American Songbook legend\, eight decades in\, in Birdla
+ 
+nd's theater room. Tickets & info: https://www.ticketweb.com/event/marilyn-
+ 
+maye-birdland-theater-tickets/15007703
+URL:https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/1
+ 
+5007703
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-5@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:The Pressures\, Changing Modes\, Wolfsuit
+LOCATION:Sleepwalk\, Bushwick
+DESCRIPTION:Three shape-shifting Brooklyn bands in Sleepwalk's hidden back 
+ 
+room — hand find via DICE. Tickets & info: https://dice.fm/event/6ada422e
+ 
+89e14f0001dc8d28
+URL:https://dice.fm/event/6ada422e89e14f0001dc8d28
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-6@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Half Dizzy • Dead Vixens • Regular Degular • Bad Static
+LOCATION:Pianos: Showroom\, Lower East Side
+DESCRIPTION:Four-band punk bill in the Pianos showroom — hand find via DI
+ 
+CE. Tickets & info: https://dice.fm/event/6b061b97ba3f0c0001954955
+URL:https://dice.fm/event/6b061b97ba3f0c0001954955
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-7@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:The Gotham All-Stars
+LOCATION:Gotham Comedy Club\, Chelsea
+DESCRIPTION:Chelsea showcase of TV-credit comics — reliable\, central\, e
+ 
+asy. Tickets & info: https://gothamcomedyclub.com/events/the-gotham-all-sta
+ 
+rs25262pe5p1i
+URL:https://gothamcomedyclub.com/events/the-gotham-all-stars25262pe5p1i
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-8@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T213000
+SUMMARY:Usual Suspects ft. Reg Thomas\, Shannon Fiedler\, Tatiana Frank\, N
+ 
+ico Carney\, Neema Naz\, and Rallo Boykins!
+LOCATION:Brooklyn Improv (The Main Room)\, Williamsburg
+DESCRIPTION:Cheap Williamsburg stand-up with a strong undercard — $9.20 b
+ 
+efore the two-item minimum. Tickets & info: https://www.ticketweb.com/event
+ 
+/usual-suspects-ft-reg-thomas-brooklyn-improv-the-main-room-tickets/1509511
+ 
+3
+URL:https://www.ticketweb.com/event/usual-suspects-ft-reg-thomas-brooklyn-i
+ 
+mprov-the-main-room-tickets/15095113
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-9@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T213000
+SUMMARY:Pa'lante Stand-Up Comedy Show
+LOCATION:BOSKÉ\, Astoria
+DESCRIPTION:Wednesday stand-up with Latin food and cocktails at Boské in A
+ 
+storia — hand find via DICE. Tickets & info: https://dice.fm/event/6b0ed3
+ 
+065833660001a605dd
+URL:https://dice.fm/event/6b0ed3065833660001a605dd
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-10@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T185000
+DTEND;TZID=America/New_York:20261230T205000
+SUMMARY:Carol
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Todd Haynes' holiday romance\, Metrograph's annual tradition. T
+ 
+ickets & info: https://metrograph.com/film/9999000605-carol-dcp/
+URL:https://metrograph.com/film/9999000605-carol-dcp/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-11@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Metropolitan
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Whit Stillman's Upper East Side debutante comedy — endlessly 
+ 
+quotable. Tickets & info: https://metrograph.com/film/9999004611-metropolit
+ 
+an/
+URL:https://metrograph.com/film/9999004611-metropolitan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-12@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T211500
+DTEND;TZID=America/New_York:20261230T231500
+SUMMARY:Boogie Nights
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:PTA's 35mm epic of the Valley porn boom\, late show at Metrogra
+ 
+ph. Tickets & info: https://metrograph.com/film/9999001236-boogie-nights/
+URL:https://metrograph.com/film/9999001236-boogie-nights/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-13@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:A Christmas Carol at the Merchant's House
+LOCATION:Merchant's House Museum\, Greenwich Village
+DESCRIPTION:Dickens performed by candlelight in an intact 1832 Greek Reviva
+ 
+l parlor. Tickets & info: http://www.nycgovparks.org/events/2026/12/30/a-ch
+ 
+ristmas-carol-at-the-merchants-house
+URL:http://www.nycgovparks.org/events/2026/12/30/a-christmas-carol-at-the-m
+ 
+erchants-house
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-14@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Clifford Odets' Awake and Sing!
+LOCATION:Samuel J. Friedman Theatre\, Hell's Kitchen
+DESCRIPTION:Clifford Odets' Bronx family drama\, back on Broadway. Tickets 
+ 
+& info: https://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york
+ 
+-new-york-12-30-2026/event/Z1r9uZruZqGZ1AvZ3ab
+URL:https://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-new
+ 
+-york-12-30-2026/event/Z1r9uZruZqGZ1AvZ3ab
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-15@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Switch N' Play's New Year's Eve Eve
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Brooklyn's beloved drag collective does its annual Eve Eve at t
+ 
+he Bell House. Tickets & info: https://www.ticketmaster.com/switch-n-plays-
+ 
+new-years-eve-brooklyn-new-york-12-30-2026/event/30006521E0A79E32
+URL:https://www.ticketmaster.com/switch-n-plays-new-years-eve-brooklyn-new-
+ 
+york-12-30-2026/event/30006521E0A79E32
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-16@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Lipstick & Tarot Readings at Théâtre XIV
+LOCATION:Théâtre XIV by Company XIV\, Bushwick
+DESCRIPTION:Fifteen-minute lipstick or tarot readings in Company XIV's Bush
+ 
+wick speakeasy bar. Tickets & info: https://www.eventbrite.com/e/lipstick-t
+ 
+arot-readings-at-theatre-xiv-registration-2006005368056
+URL:https://www.eventbrite.com/e/lipstick-tarot-readings-at-theatre-xiv-reg
+ 
+istration-2006005368056
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-17@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Juggling Class
+LOCATION:Bryant Park\, Midtown
+DESCRIPTION:Free drop-in juggling lesson on the Bryant Park lawn\, equipmen
+ 
+t provided. Tickets & info: https://bryantpark.org/calendar/event/juggling-
+ 
+weekday/2026-12-30
+URL:https://bryantpark.org/calendar/event/juggling-weekday/2026-12-30
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-18@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Ikebana Wednesdays: An Evening of Contemporary Ikebana
+LOCATION:36 E Broadway\, Chinatown
+DESCRIPTION:Small-group flower arranging with tea on East Broadway — take
+ 
+ your arrangement home. Tickets & info: https://www.eventbrite.com/e/ikeban
+ 
+a-wednesdays-an-evening-of-contemporary-ikebana-tickets-1996356450885
+URL:https://www.eventbrite.com/e/ikebana-wednesdays-an-evening-of-contempor
+ 
+ary-ikebana-tickets-1996356450885
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-19@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T191500
+DTEND;TZID=America/New_York:20261230T211500
+SUMMARY:Shut Up and Write at Brooklyn Art Haus
+LOCATION:Brooklyn Art Haus\, Williamsburg
+DESCRIPTION:Free focused writing session with other writers in Williamsburg
+ 
+ — timer on\, phones down. Tickets & info: https://www.eventbrite.com/e/s
+ 
+hut-up-and-write-at-brooklyn-art-haus-tickets-2005946643409
+URL:https://www.eventbrite.com/e/shut-up-and-write-at-brooklyn-art-haus-tic
+ 
+kets-2005946643409
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-20@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T213000
+SUMMARY:The Art of the Return — Dining in the Wall Supper Club
+LOCATION:20 Meadow St\, East Williamsburg
+DESCRIPTION:Five-course Jamaican supper club\, black tie\, one long table i
+ 
+n Brooklyn. Tickets & info: https://www.eventbrite.com/e/the-art-of-the-ret
+ 
+urn-the-new-york-edition-presented-by-dining-in-the-wall-tickets-2004889084
+ 
+221
+URL:https://www.eventbrite.com/e/the-art-of-the-return-the-new-york-edition
+ 
+-presented-by-dining-in-the-wall-tickets-2004889084221
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-21@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T203000
+SUMMARY:Lectures on Tap: Why Workplaces Fail
+LOCATION:Lower East Side bar (address on confirmation)\, Lower East Side
+DESCRIPTION:An org psychologist explains workplace failure\, in a Lower Eas
+ 
+t Side bar. Tickets & info: https://www.eventbrite.com/e/lectures-on-tap-or
+ 
+ganizational-psychologist-explains-why-workplaces-fail-tickets-200471806971
+ 
+2
+URL:https://www.eventbrite.com/e/lectures-on-tap-organizational-psychologis
+ 
+t-explains-why-workplaces-fail-tickets-2004718069712
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-22@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Queer Book Club
+LOCATION:Hive Mind Books\, Bushwick
+DESCRIPTION:Free Hive Mind Books club discussing Andrea Long Chu's Females 
+ 
+— unfinished books welcome. Tickets & info: https://www.eventbrite.com/e/
+ 
+queer-book-club-tickets-2007244394016
+URL:https://www.eventbrite.com/e/queer-book-club-tickets-2007244394016
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-23@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T213000
+SUMMARY:Gone Fishing with Wally Baram and Vikrant Sunderlal
+LOCATION:Union Hall\, Park Slope
+DESCRIPTION:Wally Baram and friends at Union Hall — Asha Ward and Gavin M
+ 
+atts on the bill. Tickets & info: https://www.eventbrite.com/e/gone-fishing
+ 
+-with-wally-baram-and-vikrant-sunderlal-tickets-2006511205028
+URL:https://www.eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-
+ 
+sunderlal-tickets-2006511205028
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-24@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T213000
+DTEND;TZID=America/New_York:20261230T233000
+SUMMARY:Merlesque: How an Adult Woman Became a Mermaid
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:A policy expert turned birthday-party mermaid — Edinburgh Fri
+ 
+nge hit\, NY premiere. Tickets & info: https://www.eventbrite.com/e/merlesq
+ 
+ue-how-an-adult-woman-became-a-mermaid-tickets-2005168035572
+URL:https://www.eventbrite.com/e/merlesque-how-an-adult-woman-became-a-merm
+ 
+aid-tickets-2005168035572
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-25@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T203000
+SUMMARY:Modify Murder: A DND Murder Mystery
+LOCATION:Peculier Pub\, Greenwich Village
+DESCRIPTION:Beginner-friendly D&D murder mystery at Peculier Pub\, characte
+ 
+rs and dice provided. Tickets & info: https://www.eventbrite.com/e/modify-m
+ 
+urder-a-dnd-murder-mystery-tickets-2006226113311
+URL:https://www.eventbrite.com/e/modify-murder-a-dnd-murder-mystery-tickets
+ 
+-2006226113311
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261230-26@concierge
+DTSTAMP:20261230T135022Z
+DTSTART;TZID=America/New_York:20261230T191500
+DTEND;TZID=America/New_York:20261230T211500
+SUMMARY:Astoria Chess Club Blitz Tournament
+LOCATION:Bohemian Hall & Beer Garden\, Astoria
+DESCRIPTION:Seven rounds of 3+2 blitz at Bohemian Hall — $20 at the door\
+ 
+, all levels. Tickets & info: https://www.eventbrite.com/e/december-30th-as
+ 
+toria-chess-club-blitz-tournament-registration-2007320570863
+URL:https://www.eventbrite.com/e/december-30th-astoria-chess-club-blitz-tou
+ 
+rnament-registration-2007320570863
+END:VEVENT
+END:VCALENDAR

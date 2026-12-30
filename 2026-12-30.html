@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Wednesday, December 30</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Wednesday, December 30</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-30.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="The World Famous Harlem Gospel Choir">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030263">The World Famous Harlem Gospel Choir</a></h3>
+<div class="meta">1:30 PM · Blue Note Jazz Club, Greenwich Village · $38.24</div>
+<p>Gospel brunch at Blue Note — big voices, first-come seating, $20 brunch minimum.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030263">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Lit &amp; Jazz Night: Tima Volozh Quartet | Arash Azizi">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lit-jazz-night-tima-volozh-quartet-arash-azizi-tickets-2007597683715">Lit &amp; Jazz Night: Tima Volozh Quartet | Arash Azizi</a></h3>
+<div class="meta">6:30 PM · Dada, Ridgewood · $12.51</div>
+<p>Readings from Arash Azizi, then Tima Volozh&#x27;s quartet plays Motian and Stravinsky in Ridgewood.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lit-jazz-night-tima-volozh-quartet-arash-azizi-tickets-2007597683715">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Marc Rebillet">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-30-2026/event/00006529E850B808">Marc Rebillet</a></h3>
+<div class="meta">7:00 PM · Bowery Ballroom, Lower East Side · 65</div>
+<p>The loop-station chaos merchant, live and improvised at Bowery Ballroom.</p>
+<a class="tickets" href="https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-30-2026/event/00006529E850B808">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="Phish">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3B00653D12D41F7C">Phish</a></h3>
+<div class="meta">7:30 PM · Madison Square Garden, Midtown South-Flatiron-Union Square</div>
+<p>Night one of the MSG New Year&#x27;s run — the big-room option tonight.</p>
+<a class="tickets" href="https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3B00653D12D41F7C">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Marilyn Maye">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15007703">Marilyn Maye</a></h3>
+<div class="meta">9:30 PM · Birdland, Hell&#x27;s Kitchen · $66.36</div>
+<p>A Great American Songbook legend, eight decades in, in Birdland&#x27;s theater room.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15007703">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-5" data-name="The Pressures, Changing Modes, Wolfsuit">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://dice.fm/event/6ada422e89e14f0001dc8d28">The Pressures, Changing Modes, Wolfsuit</a></h3>
+<div class="meta">7:00 PM · Sleepwalk, Bushwick · $14.73</div>
+<p>Three shape-shifting Brooklyn bands in Sleepwalk&#x27;s hidden back room — hand find via DICE.</p>
+<a class="tickets" href="https://dice.fm/event/6ada422e89e14f0001dc8d28">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Half Dizzy • Dead Vixens • Regular Degular • Bad Static">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://dice.fm/event/6b061b97ba3f0c0001954955">Half Dizzy • Dead Vixens • Regular Degular • Bad Static</a></h3>
+<div class="meta">7:00 PM · Pianos: Showroom, Lower East Side · 17</div>
+<p>Four-band punk bill in the Pianos showroom — hand find via DICE.</p>
+<a class="tickets" href="https://dice.fm/event/6b061b97ba3f0c0001954955">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-7" data-name="The Gotham All-Stars">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://gothamcomedyclub.com/events/the-gotham-all-stars25262pe5p1i">The Gotham All-Stars</a></h3>
+<div class="meta">7:00 PM · Gotham Comedy Club, Chelsea · 28</div>
+<p>Chelsea showcase of TV-credit comics — reliable, central, easy.</p>
+<a class="tickets" href="https://gothamcomedyclub.com/events/the-gotham-all-stars25262pe5p1i">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Usual Suspects ft. Reg Thomas, Shannon Fiedler, Tatiana Frank, Nico Carney, Neema Naz, and Rallo Boykins!">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/usual-suspects-ft-reg-thomas-brooklyn-improv-the-main-room-tickets/15095113">Usual Suspects ft. Reg Thomas, Shannon Fiedler, Tatiana Frank, Nico Carney, Neema Naz, and Rallo Boykins!</a></h3>
+<div class="meta">7:30 PM · Brooklyn Improv (The Main Room), Williamsburg · $9.2</div>
+<p>Cheap Williamsburg stand-up with a strong undercard — $9.20 before the two-item minimum.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/usual-suspects-ft-reg-thomas-brooklyn-improv-the-main-room-tickets/15095113">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-9" data-name="Pa&#x27;lante Stand-Up Comedy Show">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://dice.fm/event/6b0ed3065833660001a605dd">Pa&#x27;lante Stand-Up Comedy Show</a></h3>
+<div class="meta">7:30 PM · BOSKÉ, Astoria · $22.66</div>
+<p>Wednesday stand-up with Latin food and cocktails at Boské in Astoria — hand find via DICE.</p>
+<a class="tickets" href="https://dice.fm/event/6b0ed3065833660001a605dd">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Gone Fishing with Wally Baram and Vikrant Sunderlal">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-sunderlal-tickets-2006511205028">Gone Fishing with Wally Baram and Vikrant Sunderlal</a></h3>
+<div class="meta">7:30 PM · Union Hall, Park Slope · $15.92</div>
+<p>Wally Baram and friends at Union Hall — Asha Ward and Gavin Matts on the bill.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-sunderlal-tickets-2006511205028">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-10" data-name="Carol">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999000605-carol-dcp/">Carol</a></h3>
+<div class="meta">6:50 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Todd Haynes&#x27; holiday romance, Metrograph&#x27;s annual tradition.</p>
+<a class="tickets" href="https://metrograph.com/film/9999000605-carol-dcp/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Metropolitan">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999004611-metropolitan/">Metropolitan</a></h3>
+<div class="meta">7:00 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Whit Stillman&#x27;s Upper East Side debutante comedy — endlessly quotable.</p>
+<a class="tickets" href="https://metrograph.com/film/9999004611-metropolitan/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Boogie Nights">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001236-boogie-nights/">Boogie Nights</a></h3>
+<div class="meta">9:15 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>PTA&#x27;s 35mm epic of the Valley porn boom, late show at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001236-boogie-nights/">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-13" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/30/a-christmas-carol-at-the-merchants-house">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">7:00 PM · Merchant&#x27;s House Museum, Greenwich Village · 50</div>
+<p>Dickens performed by candlelight in an intact 1832 Greek Revival parlor.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/30/a-christmas-carol-at-the-merchants-house">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Clifford Odets&#x27; Awake and Sing!">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-new-york-12-30-2026/event/Z1r9uZruZqGZ1AvZ3ab">Clifford Odets&#x27; Awake and Sing!</a></h3>
+<div class="meta">7:00 PM · Samuel J. Friedman Theatre, Hell&#x27;s Kitchen</div>
+<p>Clifford Odets&#x27; Bronx family drama, back on Broadway.</p>
+<a class="tickets" href="https://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-new-york-12-30-2026/event/Z1r9uZruZqGZ1AvZ3ab">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Switch N&#x27; Play&#x27;s New Year&#x27;s Eve Eve">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/switch-n-plays-new-years-eve-brooklyn-new-york-12-30-2026/event/30006521E0A79E32">Switch N&#x27; Play&#x27;s New Year&#x27;s Eve Eve</a></h3>
+<div class="meta">8:00 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Brooklyn&#x27;s beloved drag collective does its annual Eve Eve at the Bell House.</p>
+<a class="tickets" href="https://www.ticketmaster.com/switch-n-plays-new-years-eve-brooklyn-new-york-12-30-2026/event/30006521E0A79E32">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Merlesque: How an Adult Woman Became a Mermaid">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/merlesque-how-an-adult-woman-became-a-mermaid-tickets-2005168035572">Merlesque: How an Adult Woman Became a Mermaid</a></h3>
+<div class="meta">9:30 PM · Caveat, Lower East Side · $18.76</div>
+<p>A policy expert turned birthday-party mermaid — Edinburgh Fringe hit, NY premiere.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/merlesque-how-an-adult-woman-became-a-mermaid-tickets-2005168035572">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-16" data-name="Lipstick &amp; Tarot Readings at Théâtre XIV">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lipstick-tarot-readings-at-theatre-xiv-registration-2006005368056">Lipstick &amp; Tarot Readings at Théâtre XIV</a></h3>
+<div class="meta">7:00 PM · Théâtre XIV by Company XIV, Bushwick · $55.2</div>
+<p>Fifteen-minute lipstick or tarot readings in Company XIV&#x27;s Bushwick speakeasy bar.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lipstick-tarot-readings-at-theatre-xiv-registration-2006005368056">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-17" data-name="Juggling Class">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/juggling-weekday/2026-12-30">Juggling Class</a></h3>
+<div class="meta">12:00 PM · Bryant Park, Midtown</div>
+<p>Free drop-in juggling lesson on the Bryant Park lawn, equipment provided.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/juggling-weekday/2026-12-30">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="Ikebana Wednesdays: An Evening of Contemporary Ikebana">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/ikebana-wednesdays-an-evening-of-contemporary-ikebana-tickets-1996356450885">Ikebana Wednesdays: An Evening of Contemporary Ikebana</a></h3>
+<div class="meta">7:00 PM · 36 E Broadway, Chinatown · 98</div>
+<p>Small-group flower arranging with tea on East Broadway — take your arrangement home.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/ikebana-wednesdays-an-evening-of-contemporary-ikebana-tickets-1996356450885">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Shut Up and Write at Brooklyn Art Haus">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/shut-up-and-write-at-brooklyn-art-haus-tickets-2005946643409">Shut Up and Write at Brooklyn Art Haus</a></h3>
+<div class="meta">7:15 PM · Brooklyn Art Haus, Williamsburg</div>
+<p>Free focused writing session with other writers in Williamsburg — timer on, phones down.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/shut-up-and-write-at-brooklyn-art-haus-tickets-2005946643409">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-20" data-name="The Art of the Return — Dining in the Wall Supper Club">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-art-of-the-return-the-new-york-edition-presented-by-dining-in-the-wall-tickets-2004889084221">The Art of the Return — Dining in the Wall Supper Club</a></h3>
+<div class="meta">7:30 PM · 20 Meadow St, East Williamsburg · $161.9</div>
+<p>Five-course Jamaican supper club, black tie, one long table in Brooklyn.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-art-of-the-return-the-new-york-edition-presented-by-dining-in-the-wall-tickets-2004889084221">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-21" data-name="Lectures on Tap: Why Workplaces Fail">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/lectures-on-tap-organizational-psychologist-explains-why-workplaces-fail-tickets-2004718069712">Lectures on Tap: Why Workplaces Fail</a></h3>
+<div class="meta">6:30 PM · Lower East Side bar (address on confirmation), Lower East Side · $41.32</div>
+<p>An org psychologist explains workplace failure, in a Lower East Side bar.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/lectures-on-tap-organizational-psychologist-explains-why-workplaces-fail-tickets-2004718069712">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Queer Book Club">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/queer-book-club-tickets-2007244394016">Queer Book Club</a></h3>
+<div class="meta">7:00 PM · Hive Mind Books, Bushwick</div>
+<p>Free Hive Mind Books club discussing Andrea Long Chu&#x27;s Females — unfinished books welcome.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/queer-book-club-tickets-2007244394016">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-25" data-name="Modify Murder: A DND Murder Mystery">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/modify-murder-a-dnd-murder-mystery-tickets-2006226113311">Modify Murder: A DND Murder Mystery</a></h3>
+<div class="meta">6:30 PM · Peculier Pub, Greenwich Village · $44.52</div>
+<p>Beginner-friendly D&amp;D murder mystery at Peculier Pub, characters and dice provided.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/modify-murder-a-dnd-murder-mystery-tickets-2006226113311">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-26" data-name="Astoria Chess Club Blitz Tournament">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/december-30th-astoria-chess-club-blitz-tournament-registration-2007320570863">Astoria Chess Club Blitz Tournament</a></h3>
+<div class="meta">7:15 PM · Bohemian Hall &amp; Beer Garden, Astoria · 20</div>
+<p>Seven rounds of 3+2 blitz at Bohemian Hall — $20 at the door, all levels.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/december-30th-astoria-chess-club-blitz-tournament-registration-2007320570863">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-30";
+const NAMES = ["The World Famous Harlem Gospel Choir", "Lit & Jazz Night: Tima Volozh Quartet | Arash Azizi", "Marc Rebillet", "Phish", "Marilyn Maye", "The Pressures, Changing Modes, Wolfsuit", "Half Dizzy \u2022 Dead Vixens \u2022 Regular Degular \u2022 Bad Static", "The Gotham All-Stars", "Usual Suspects ft. Reg Thomas, Shannon Fiedler, Tatiana Frank, Nico Carney, Neema Naz, and Rallo Boykins!", "Pa'lante Stand-Up Comedy Show", "Carol", "Metropolitan", "Boogie Nights", "A Christmas Carol at the Merchant's House", "Clifford Odets' Awake and Sing!", "Switch N' Play's New Year's Eve Eve", "Lipstick & Tarot Readings at Th\u00e9\u00e2tre XIV", "Juggling Class", "Ikebana Wednesdays: An Evening of Contemporary Ikebana", "Shut Up and Write at Brooklyn Art Haus", "The Art of the Return \u2014 Dining in the Wall Supper Club", "Lectures on Tap: Why Workplaces Fail", "Queer Book Club", "Gone Fishing with Wally Baram and Vikrant Sunderlal", "Merlesque: How an Adult Woman Became a Mermaid", "Modify Murder: A DND Murder Mystery", "Astoria Chess Club Blitz Tournament"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
