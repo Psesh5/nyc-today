@@ -1,0 +1,493 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20261231-0@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T193000
+DTEND;TZID=America/New_York:20261231T213000
+SUMMARY:Marilyn Maye
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:Eight decades into her career\, Marilyn Maye sings the Great Am
+ 
+erican Songbook at Birdland Theater\, 7:30–8:45pm. Tickets & info: https:
+ 
+//www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15038863
+URL:https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/1
+ 
+5038863
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-1@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Marc Rebillet
+LOCATION:Bowery Ballroom\, Lower East Side
+DESCRIPTION:Looping-improv chaos merchant Marc Rebillet does NYE at Bowery 
+ 
+Ballroom — expect the unexpected\, loudly. Tickets & info: https://www.ti
+ 
+cketmaster.com/marc-rebillet-new-york-new-york-12-31-2026/event/00006529E8C
+ 
+0B938
+URL:https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-31-2026
+ 
+/event/00006529E8C0B938
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-2@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Elsewhere New Year's Eve: San Pacho\, Ben Miller\, MARTA\, Soraya +
+ 
+ more
+LOCATION:Elsewhere\, East Williamsburg
+DESCRIPTION:Elsewhere's multi-room NYE: San Pacho\, MARTA and Soraya in the
+ 
+ Hall\, Ben Miller in Zone One\, 9pm–4am. 21+\, bring real ID. Tickets & 
+ 
+info: https://www.eventbrite.com/e/elsewhere-new-years-eve-san-pacho-ben-mi
+ 
+ller-marta-soraya-more-tickets-2002092482510
+URL:https://www.eventbrite.com/e/elsewhere-new-years-eve-san-pacho-ben-mill
+ 
+er-marta-soraya-more-tickets-2002092482510
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-3@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T223000
+DTEND;TZID=America/New_York:20270101T003000
+SUMMARY:New Year's Eve Countdown with Johnny O'Neal Trio
+LOCATION:Jazzcultural\, Hell's Kitchen
+DESCRIPTION:Pianist Johnny O'Neal's trio plays the countdown set at Jazzcul
+ 
+tural in Hell's Kitchen\, 10:30pm to just before midnight. Tickets & info: 
+ 
+https://www.ticketweb.com/event/new-years-eve-countdown-with-jazzcultural-t
+ 
+ickets/14382354
+URL:https://www.ticketweb.com/event/new-years-eve-countdown-with-jazzcultur
+ 
+al-tickets/14382354
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-4@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T223000
+DTEND;TZID=America/New_York:20270101T003000
+SUMMARY:Abba Lang Syne — New Year's Celebration
+LOCATION:The Bell House\, Carroll Gardens-Cobble Hill-Gowanus-Red Hook
+DESCRIPTION:Brooklyn's ABBA tribute band rings in 2027 at The Bell House in
+ 
+ Gowanus — glitter\, harmonies\, dancing queen energy. Tickets & info: ht
+ 
+tps://www.ticketmaster.com/abba-lang-syne-new-years-celebration-brooklyn-ne
+ 
+w-york-12-31-2026/event/300065713890A80F
+URL:https://www.ticketmaster.com/abba-lang-syne-new-years-celebration-brook
+ 
+lyn-new-york-12-31-2026/event/300065713890A80F
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-5@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T193000
+SUMMARY:Zarna Garg: Million Dollar Excuses
+LOCATION:Beacon Theatre\, Upper West Side (Central)
+DESCRIPTION:An early 5:30pm Beacon set from Zarna Garg — big-room stand-u
+ 
+p that still leaves your whole night open. Tickets & info: https://www.tick
+ 
+etmaster.com/zarna-garg-million-dollar-excuses-new-york-new-york-12-31-2026
+ 
+/event/3B00648F89222360
+URL:https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-new-york
+ 
+-new-york-12-31-2026/event/3B00648F89222360
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-6@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T223000
+DTEND;TZID=America/New_York:20270101T003000
+SUMMARY:New Year's Eve with The Gotham All-Stars at Gotham Comedy Club
+LOCATION:Gotham Comedy Club\, Chelsea-Hudson Yards
+DESCRIPTION:Gotham's All-Stars do the 10:30pm NYE show in Chelsea\; $75 plu
+ 
+s a two-drink minimum\, premium open-bar seats also listed. Tickets & info:
+ 
+ https://gothamcomedyclub.com/events/new-year-s-eve-with-the-gotham-all-sta
+ 
+rs2026bftkomf
+URL:https://gothamcomedyclub.com/events/new-year-s-eve-with-the-gotham-all-
+ 
+stars2026bftkomf
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-7@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T220000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:NYE Presents 2026! (10 PM show)
+LOCATION:Q.E.D. Astoria\, Astoria
+DESCRIPTION:Hand find: Q.E.D. Astoria's late NYE stand-up show with Troy Al
+ 
+an\, Art Cai\, Dan St. Germain and more — midnight countdown and champagn
+ 
+e toast included. Tickets & info: https://destinationditmars.org/event/nye-
+ 
+presents-2026-10-pm-performance/
+URL:https://destinationditmars.org/event/nye-presents-2026-10-pm-performanc
+ 
+e/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-8@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T223000
+DTEND;TZID=America/New_York:20270101T003000
+SUMMARY:New Year's Eve Comedy Celebration at Comedy in Harlem
+LOCATION:Comedy in Harlem\, Harlem
+DESCRIPTION:Hand find: Nicky Sunshine and Jamie Roberts host Harlem's NYE c
+ 
+omedy night on St. Nicholas Ave — doors 10pm\, show 10:30pm\, champagne t
+ 
+oast at midnight. Tickets & info: https://www.comedyinharlem.com/events
+URL:https://www.comedyinharlem.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-9@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T133500
+DTEND;TZID=America/New_York:20261231T153500
+SUMMARY:The Sacrifice
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Tarkovsky's final film on 35mm at Metrograph — a birthday par
+ 
+ty\, an apocalypse\, and a vow. Heavy\, gorgeous\, very Dec 31. Tickets & i
+ 
+nfo: https://metrograph.com/film/9999003679-the-sacrifice/
+URL:https://metrograph.com/film/9999003679-the-sacrifice/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-10@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T203000
+SUMMARY:So This Is Paris
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Lubitsch's 1926 silent comedy with live piano by Steve Sterner 
+ 
+at Film Forum. Charleston chaos\, 80 minutes. Tickets & info: https://filmf
+ 
+orum.org/film/so-this-is-paris-silent-lubitsch
+URL:https://filmforum.org/film/so-this-is-paris-silent-lubitsch
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-11@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T213000
+DTEND;TZID=America/New_York:20261231T233000
+SUMMARY:Phantom Thread [35mm]
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Daniel Day-Lewis' final role on 35mm at 9:30pm — and yes\, th
+ 
+ere's a New Year's Eve ball scene. Dress accordingly. Tickets & info: https
+ 
+://metrograph.com/film/9999001750-phantom-thread-35mm/
+URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-12@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:New Years Eve Cosmic Turtle Drop + Public Domain Film Festival
+LOCATION:Prime Produce\, Hell's Kitchen
+DESCRIPTION:Prime Produce's 4th annual Cosmic Turtle Drop on W 54th St\, pl
+ 
+us a pay-what-you-wish festival of 1931 films entering the public domain. T
+ 
+ickets & info: https://www.eventbrite.com/e/new-years-eve-cosmic-turtle-dro
+ 
+p-public-domain-film-festival-tickets-2005652265918
+URL:https://www.eventbrite.com/e/new-years-eve-cosmic-turtle-drop-public-do
+ 
+main-film-festival-tickets-2005652265918
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-13@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T130000
+DTEND;TZID=America/New_York:20261231T150000
+SUMMARY:August Wilson's Seven Guitars
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, Upper West Side-Linco
+ 
+ln Square
+DESCRIPTION:A 1pm matinee of August Wilson's lyrical Century Cycle play at 
+ 
+the Newhouse — culture first\, countdown later. Tickets & info: https://w
+ 
+ww.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-31-20
+ 
+26/event/Z1r9uZruZqGZ1AvZox7
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-
+ 
+york-12-31-2026/event/Z1r9uZruZqGZ1AvZox7
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-14@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T160000
+SUMMARY:Alvin Ailey American Dance Theater
+LOCATION:New York City Center\, Hell's Kitchen
+DESCRIPTION:Today's 2pm program pairs Jamar Roberts' Luther Vandross tribut
+ 
+e Power of Love with Ailey's immortal Revelations. Tickets & info: https://
+ 
+www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater
+URL:https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-danc
+ 
+e-theater
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-15@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T203000
+SUMMARY:The Poetry Underground: NYE Speakeasy Open Mic
+LOCATION:Secret Location\, Crown Heights (North)
+DESCRIPTION:A secret-location Crown Heights speakeasy: open mic\, poetry sl
+ 
+am\, then an after-party past midnight. Tickets & info: https://www.eventbr
+ 
+ite.com/e/the-poetry-underground-a-speakeasy-open-mic-nye-edition-tickets-2
+ 
+006048847103
+URL:https://www.eventbrite.com/e/the-poetry-underground-a-speakeasy-open-mi
+ 
+c-nye-edition-tickets-2006048847103
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-16@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:The Empire Ball: NYE Masquerade at the Museum of Sex
+LOCATION:Museum of Sex\, Midtown South-Flatiron-Union Square
+DESCRIPTION:Fifth annual masquerade across seven floors and three dance flo
+ 
+ors\, headlined by Marcia Marcia Marcia and Luxx Noir London. 21+. Tickets 
+ 
+& info: https://www.eventbrite.com/e/the-empire-ball-the-legendary-nye-masq
+ 
+uerade-at-the-museum-of-sex-tickets-2005740744560
+URL:https://www.eventbrite.com/e/the-empire-ball-the-legendary-nye-masquera
+ 
+de-at-the-museum-of-sex-tickets-2005740744560
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-17@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T220000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:New Year's Eve Fireworks in Prospect Park
+LOCATION:Grand Army Plaza\, Park Slope
+DESCRIPTION:Brooklyn's 46-year tradition: live music from 10pm at Grand Arm
+ 
+y Plaza\, fireworks at midnight\, completely free. Tickets & info: http://w
+ 
+ww.nycgovparks.org/events/2026/12/31/new-years-eve-celebration-in-prospect-
+ 
+park
+URL:http://www.nycgovparks.org/events/2026/12/31/new-years-eve-celebration-
+ 
+in-prospect-park
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-18@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T220000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:New Year's @ the New Museum
+LOCATION:7 Freeman Alley\, Lower East Side
+DESCRIPTION:Body Count's Tumblr-party NYE at Oberon inside the New Museum 
+ 
+ open bar 10pm–1am\, then cash-bar dancing till 4am. Tickets & info: ht
+ 
+tps://luma.com/r1hnf1ht
+URL:https://luma.com/r1hnf1ht
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-19@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Let Them Drink Champagne: New Year's Eve at Le Boudoir
+LOCATION:Le Boudoir\, Brooklyn Heights
+DESCRIPTION:A Versailles-themed hidden bar behind Chez Moi in Brooklyn Heig
+ 
+hts: DJ\, party favors\, champagne toast at midnight. Tickets & info: https
+ 
+://www.eventbrite.com/e/let-them-drink-champagne-new-years-eve-at-le-boudoi
+ 
+r-tickets-2006421016271
+URL:https://www.eventbrite.com/e/let-them-drink-champagne-new-years-eve-at-
+ 
+le-boudoir-tickets-2006421016271
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-20@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T220000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:NYE Venezuelan Way — Casa Ora x Lulla's
+LOCATION:Lulla's Bakery Café & Cocktails\, East Williamsburg
+DESCRIPTION:Casa Ora x Lulla's Venezuelan NYE in Williamsburg — plato nav
+ 
+ideño\, pasapalos buffet\, live band and DJ till 3am. Tickets & info: http
+ 
+s://www.eventbrite.com/e/nye-venezuelan-way-casa-ora-x-lullas-tickets-20079
+ 
+66861937
+URL:https://www.eventbrite.com/e/nye-venezuelan-way-casa-ora-x-lullas-ticke
+ 
+ts-2007966861937
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-21@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Lady Luck: An R&B 30+ NYE Experience
+LOCATION:Gladys Books & Wine\, Bedford-Stuyvesant (East)
+DESCRIPTION:R&B NYE for the 30+ crowd at Gladys Books & Wine in Bed-Stuy: D
+ 
+J Timalikesmusic\, burlesque\, free entry 9–10pm\, $40 at the door. Ticke
+ 
+ts & info: https://luma.com/ladyluck
+URL:https://luma.com/ladyluck
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-22@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:teagather | a late night teahouse | NYE
+LOCATION:Dutch Kills\, Queensbridge-Ravenswood-Dutch Kills
+DESCRIPTION:A softer midnight: a late-night teahouse in a LIC loft — loos
+ 
+e-leaf teas\, candlelight\, first tea of 2027 at midnight. BYOB\, pets welc
+ 
+ome. Tickets & info: https://luma.com/qpymbs2q
+URL:https://luma.com/qpymbs2q
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-23@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:Going Down With the Ship - New Year's Eve at Book Club Bar
+LOCATION:Book Club Bar - Bushwick\, Bushwick
+DESCRIPTION:Titanic-themed NYE at Book Club Bar in Bushwick — live jazz t
+ 
+rio\, flash tattoos\, era-inspired martinis\, champagne and pizza at midnig
+ 
+ht. Tickets & info: https://www.eventbrite.com/e/going-down-with-the-ship-n
+ 
+ew-years-eve-at-book-club-bar-tickets-2006623095696
+URL:https://www.eventbrite.com/e/going-down-with-the-ship-new-years-eve-at-
+ 
+book-club-bar-tickets-2006623095696
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-24@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:Brooklyn Ball Drop
+LOCATION:Habana Outpost - Brooklyn\, Fort Greene
+DESCRIPTION:Habana Outpost throws Brooklyn its own ball drop: free old-scho
+ 
+ol block party with DJs and margaritas in Fort Greene. Tickets & info: http
+ 
+s://www.eventbrite.com/e/brooklyn-ball-drop-tickets-2006035034790
+URL:https://www.eventbrite.com/e/brooklyn-ball-drop-tickets-2006035034790
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-25@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T214500
+DTEND;TZID=America/New_York:20261231T234500
+SUMMARY:Time's UP! Annual New Year's Eve Bike Ride
+LOCATION:Williamsburg Bridge (Brooklyn Side)\, Williamsburg
+DESCRIPTION:Ride into 2027: meet 9:45pm at the Williamsburg Bridge (or Wash
+ 
+ington Sq 10pm\, Madison Sq 10:20pm) for a Central Park after-party at Belv
+ 
+edere Castle. Tickets & info: https://www.eventbrite.com/e/times-up-annual-
+ 
+new-years-eve-bike-ride-tickets-2003571123164
+URL:https://www.eventbrite.com/e/times-up-annual-new-years-eve-bike-ride-ti
+ 
+ckets-2003571123164
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-26@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T100000
+SUMMARY:Ice Skating at Bryant Park
+LOCATION:Bryant Park\, Midtown-Times Square
+DESCRIPTION:Free admission on the Winter Village rink (rentals extra)\; tod
+ 
+ay it closes early at 8pm\, so make it a daytime lap. Tickets & info: https
+ 
+://bryantpark.org/calendar/event/nye-bank-of-america-winter-village-ice-ska
+ 
+ting-rink-at-bryant-park/2026-12-31
+URL:https://bryantpark.org/calendar/event/nye-bank-of-america-winter-villag
+ 
+e-ice-skating-rink-at-bryant-park/2026-12-31
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-27@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T160000
+SUMMARY:Pour Your Intention | New Year’s Eve Candle Making in Long Island
+ 
+ City
+LOCATION:2nd chance candles\, Queensbridge-Ravenswood-Dutch Kills
+DESCRIPTION:Blend a scent from 24 fragrances and pour a soy candle for 2027
+ 
+ in LIC\, with a wish ceremony while it sets. Tickets & info: https://www.e
+ 
+ventbrite.com/e/pour-your-intention-new-years-eve-candle-making-in-long-isl
+ 
+and-city-tickets-2007907360968
+URL:https://www.eventbrite.com/e/pour-your-intention-new-years-eve-candle-m
+ 
+aking-in-long-island-city-tickets-2007907360968
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20261231-28@concierge
+DTSTAMP:20261231T130022Z
+DTSTART;TZID=America/New_York:20261231T223000
+DTEND;TZID=America/New_York:20270101T003000
+SUMMARY:New Year's Eve Meditation & Ceremony
+LOCATION:Three Jewels NYC\, East Village
+DESCRIPTION:Sober midnight at Three Jewels in the East Village — meditate
+ 
+ across the threshold and open your eyes in 2027. Suggested $25\, pay what 
+ 
+you can. Tickets & info: https://luma.com/three-2rw6
+URL:https://luma.com/three-2rw6
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Thursday, December 31</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Thursday, December 31</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2026-12-31.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-0" data-name="Marilyn Maye">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15038863">Marilyn Maye</a></h3>
+<div class="meta">7:30 PM · Birdland Theater, Hell&#x27;s Kitchen · $107.56</div>
+<p>Eight decades into her career, Marilyn Maye sings the Great American Songbook at Birdland Theater, 7:30–8:45pm.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15038863">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Marc Rebillet">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-31-2026/event/00006529E8C0B938">Marc Rebillet</a></h3>
+<div class="meta">9:00 PM · Bowery Ballroom, Lower East Side · 80</div>
+<p>Looping-improv chaos merchant Marc Rebillet does NYE at Bowery Ballroom — expect the unexpected, loudly.</p>
+<a class="tickets" href="https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-31-2026/event/00006529E8C0B938">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-2" data-name="Elsewhere New Year&#x27;s Eve: San Pacho, Ben Miller, MARTA, Soraya + more">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/elsewhere-new-years-eve-san-pacho-ben-miller-marta-soraya-more-tickets-2002092482510">Elsewhere New Year&#x27;s Eve: San Pacho, Ben Miller, MARTA, Soraya + more</a></h3>
+<div class="meta">9:00 PM · Elsewhere, East Williamsburg · $58.36</div>
+<p>Elsewhere&#x27;s multi-room NYE: San Pacho, MARTA and Soraya in the Hall, Ben Miller in Zone One, 9pm–4am. 21+, bring real ID.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/elsewhere-new-years-eve-san-pacho-ben-miller-marta-soraya-more-tickets-2002092482510">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="New Year&#x27;s Eve Countdown with Johnny O&#x27;Neal Trio">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/new-years-eve-countdown-with-jazzcultural-tickets/14382354">New Year&#x27;s Eve Countdown with Johnny O&#x27;Neal Trio</a></h3>
+<div class="meta">10:30 PM · Jazzcultural, Hell&#x27;s Kitchen · $105.5</div>
+<p>Pianist Johnny O&#x27;Neal&#x27;s trio plays the countdown set at Jazzcultural in Hell&#x27;s Kitchen, 10:30pm to just before midnight.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/new-years-eve-countdown-with-jazzcultural-tickets/14382354">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="Abba Lang Syne — New Year&#x27;s Celebration">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/abba-lang-syne-new-years-celebration-brooklyn-new-york-12-31-2026/event/300065713890A80F">Abba Lang Syne — New Year&#x27;s Celebration</a></h3>
+<div class="meta">10:30 PM · The Bell House, Carroll Gardens-Cobble Hill-Gowanus-Red Hook</div>
+<p>Brooklyn&#x27;s ABBA tribute band rings in 2027 at The Bell House in Gowanus — glitter, harmonies, dancing queen energy.</p>
+<a class="tickets" href="https://www.ticketmaster.com/abba-lang-syne-new-years-celebration-brooklyn-new-york-12-31-2026/event/300065713890A80F">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-5" data-name="Zarna Garg: Million Dollar Excuses">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-new-york-new-york-12-31-2026/event/3B00648F89222360">Zarna Garg: Million Dollar Excuses</a></h3>
+<div class="meta">5:30 PM · Beacon Theatre, Upper West Side (Central)</div>
+<p>An early 5:30pm Beacon set from Zarna Garg — big-room stand-up that still leaves your whole night open.</p>
+<a class="tickets" href="https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-new-york-new-york-12-31-2026/event/3B00648F89222360">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="New Year&#x27;s Eve with The Gotham All-Stars at Gotham Comedy Club">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://gothamcomedyclub.com/events/new-year-s-eve-with-the-gotham-all-stars2026bftkomf">New Year&#x27;s Eve with The Gotham All-Stars at Gotham Comedy Club</a></h3>
+<div class="meta">10:30 PM · Gotham Comedy Club, Chelsea-Hudson Yards · 75</div>
+<p>Gotham&#x27;s All-Stars do the 10:30pm NYE show in Chelsea; $75 plus a two-drink minimum, premium open-bar seats also listed.</p>
+<a class="tickets" href="https://gothamcomedyclub.com/events/new-year-s-eve-with-the-gotham-all-stars2026bftkomf">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="NYE Presents 2026! (10 PM show)">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://destinationditmars.org/event/nye-presents-2026-10-pm-performance/">NYE Presents 2026! (10 PM show)</a></h3>
+<div class="meta">10:00 PM · Q.E.D. Astoria, Astoria · 25</div>
+<p>Hand find: Q.E.D. Astoria&#x27;s late NYE stand-up show with Troy Alan, Art Cai, Dan St. Germain and more — midnight countdown and champagne toast included.</p>
+<a class="tickets" href="https://destinationditmars.org/event/nye-presents-2026-10-pm-performance/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="New Year&#x27;s Eve Comedy Celebration at Comedy in Harlem">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.comedyinharlem.com/events">New Year&#x27;s Eve Comedy Celebration at Comedy in Harlem</a></h3>
+<div class="meta">10:30 PM · Comedy in Harlem, Harlem · 45</div>
+<p>Hand find: Nicky Sunshine and Jamie Roberts host Harlem&#x27;s NYE comedy night on St. Nicholas Ave — doors 10pm, show 10:30pm, champagne toast at midnight.</p>
+<a class="tickets" href="https://www.comedyinharlem.com/events">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-9" data-name="The Sacrifice">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999003679-the-sacrifice/">The Sacrifice</a></h3>
+<div class="meta">1:35 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Tarkovsky&#x27;s final film on 35mm at Metrograph — a birthday party, an apocalypse, and a vow. Heavy, gorgeous, very Dec 31.</p>
+<a class="tickets" href="https://metrograph.com/film/9999003679-the-sacrifice/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="So This Is Paris">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/so-this-is-paris-silent-lubitsch">So This Is Paris</a></h3>
+<div class="meta">6:30 PM · Film Forum, SoHo-Little Italy-Hudson Square</div>
+<p>Lubitsch&#x27;s 1926 silent comedy with live piano by Steve Sterner at Film Forum. Charleston chaos, 80 minutes.</p>
+<a class="tickets" href="https://filmforum.org/film/so-this-is-paris-silent-lubitsch">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="Phantom Thread [35mm]">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001750-phantom-thread-35mm/">Phantom Thread [35mm]</a></h3>
+<div class="meta">9:30 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Daniel Day-Lewis&#x27; final role on 35mm at 9:30pm — and yes, there&#x27;s a New Year&#x27;s Eve ball scene. Dress accordingly.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001750-phantom-thread-35mm/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="New Years Eve Cosmic Turtle Drop + Public Domain Film Festival">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/new-years-eve-cosmic-turtle-drop-public-domain-film-festival-tickets-2005652265918">New Years Eve Cosmic Turtle Drop + Public Domain Film Festival</a></h3>
+<div class="meta">9:00 PM · Prime Produce, Hell&#x27;s Kitchen · Free</div>
+<p>Prime Produce&#x27;s 4th annual Cosmic Turtle Drop on W 54th St, plus a pay-what-you-wish festival of 1931 films entering the public domain.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/new-years-eve-cosmic-turtle-drop-public-domain-film-festival-tickets-2005652265918">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-13" data-name="August Wilson&#x27;s Seven Guitars">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-31-2026/event/Z1r9uZruZqGZ1AvZox7">August Wilson&#x27;s Seven Guitars</a></h3>
+<div class="meta">1:00 PM · Lincoln Center - Mitzi E. Newhouse Theater, Upper West Side-Lincoln Square</div>
+<p>A 1pm matinee of August Wilson&#x27;s lyrical Century Cycle play at the Newhouse — culture first, countdown later.</p>
+<a class="tickets" href="https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-12-31-2026/event/Z1r9uZruZqGZ1AvZox7">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-14" data-name="Alvin Ailey American Dance Theater">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater">Alvin Ailey American Dance Theater</a></h3>
+<div class="meta">2:00 PM · New York City Center, Hell&#x27;s Kitchen · 45</div>
+<p>Today&#x27;s 2pm program pairs Jamar Roberts&#x27; Luther Vandross tribute Power of Love with Ailey&#x27;s immortal Revelations.</p>
+<a class="tickets" href="https://www.nycitycenter.org/events/2026-2027-alvin-ailey-american-dance-theater">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-15" data-name="The Poetry Underground: NYE Speakeasy Open Mic">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-poetry-underground-a-speakeasy-open-mic-nye-edition-tickets-2006048847103">The Poetry Underground: NYE Speakeasy Open Mic</a></h3>
+<div class="meta">6:30 PM · Secret Location, Crown Heights (North) · $17.85</div>
+<p>A secret-location Crown Heights speakeasy: open mic, poetry slam, then an after-party past midnight.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-poetry-underground-a-speakeasy-open-mic-nye-edition-tickets-2006048847103">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="The Empire Ball: NYE Masquerade at the Museum of Sex">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/the-empire-ball-the-legendary-nye-masquerade-at-the-museum-of-sex-tickets-2005740744560">The Empire Ball: NYE Masquerade at the Museum of Sex</a></h3>
+<div class="meta">8:00 PM · Museum of Sex, Midtown South-Flatiron-Union Square · $23.18</div>
+<p>Fifth annual masquerade across seven floors and three dance floors, headlined by Marcia Marcia Marcia and Luxx Noir London. 21+.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/the-empire-ball-the-legendary-nye-masquerade-at-the-museum-of-sex-tickets-2005740744560">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="New Year&#x27;s Eve Fireworks in Prospect Park">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2026/12/31/new-years-eve-celebration-in-prospect-park">New Year&#x27;s Eve Fireworks in Prospect Park</a></h3>
+<div class="meta">10:00 PM · Grand Army Plaza, Park Slope · Free</div>
+<p>Brooklyn&#x27;s 46-year tradition: live music from 10pm at Grand Army Plaza, fireworks at midnight, completely free.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2026/12/31/new-years-eve-celebration-in-prospect-park">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-18" data-name="New Year&#x27;s @ the New Museum">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/r1hnf1ht">New Year&#x27;s @ the New Museum</a></h3>
+<div class="meta">10:00 PM · 7 Freeman Alley, Lower East Side · 50</div>
+<p>Body Count&#x27;s Tumblr-party NYE at Oberon inside the New Museum — open bar 10pm–1am, then cash-bar dancing till 4am.</p>
+<a class="tickets" href="https://luma.com/r1hnf1ht">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Food &amp; Drink</h2>
+
+<article class="event" id="event-19" data-name="Let Them Drink Champagne: New Year&#x27;s Eve at Le Boudoir">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/let-them-drink-champagne-new-years-eve-at-le-boudoir-tickets-2006421016271">Let Them Drink Champagne: New Year&#x27;s Eve at Le Boudoir</a></h3>
+<div class="meta">9:00 PM · Le Boudoir, Brooklyn Heights · $39.19</div>
+<p>A Versailles-themed hidden bar behind Chez Moi in Brooklyn Heights: DJ, party favors, champagne toast at midnight.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/let-them-drink-champagne-new-years-eve-at-le-boudoir-tickets-2006421016271">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="NYE Venezuelan Way — Casa Ora x Lulla&#x27;s">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nye-venezuelan-way-casa-ora-x-lullas-tickets-2007966861937">NYE Venezuelan Way — Casa Ora x Lulla&#x27;s</a></h3>
+<div class="meta">10:00 PM · Lulla&#x27;s Bakery Café &amp; Cocktails, East Williamsburg · $65.87</div>
+<p>Casa Ora x Lulla&#x27;s Venezuelan NYE in Williamsburg — plato navideño, pasapalos buffet, live band and DJ till 3am.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nye-venezuelan-way-casa-ora-x-lullas-tickets-2007966861937">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-21" data-name="Lady Luck: An R&amp;B 30+ NYE Experience">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/ladyluck">Lady Luck: An R&amp;B 30+ NYE Experience</a></h3>
+<div class="meta">9:00 PM · Gladys Books &amp; Wine, Bedford-Stuyvesant (East) · 20</div>
+<p>R&amp;B NYE for the 30+ crowd at Gladys Books &amp; Wine in Bed-Stuy: DJ Timalikesmusic, burlesque, free entry 9–10pm, $40 at the door.</p>
+<a class="tickets" href="https://luma.com/ladyluck">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="teagather | a late night teahouse | NYE">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/qpymbs2q">teagather | a late night teahouse | NYE</a></h3>
+<div class="meta">9:00 PM · Dutch Kills, Queensbridge-Ravenswood-Dutch Kills · 85</div>
+<p>A softer midnight: a late-night teahouse in a LIC loft — loose-leaf teas, candlelight, first tea of 2027 at midnight. BYOB, pets welcome.</p>
+<a class="tickets" href="https://luma.com/qpymbs2q">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="Going Down With the Ship - New Year&#x27;s Eve at Book Club Bar">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/going-down-with-the-ship-new-years-eve-at-book-club-bar-tickets-2006623095696">Going Down With the Ship - New Year&#x27;s Eve at Book Club Bar</a></h3>
+<div class="meta">8:00 PM · Book Club Bar - Bushwick, Bushwick · $32.49</div>
+<p>Titanic-themed NYE at Book Club Bar in Bushwick — live jazz trio, flash tattoos, era-inspired martinis, champagne and pizza at midnight.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/going-down-with-the-ship-new-years-eve-at-book-club-bar-tickets-2006623095696">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-24" data-name="Brooklyn Ball Drop">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/brooklyn-ball-drop-tickets-2006035034790">Brooklyn Ball Drop</a></h3>
+<div class="meta">8:00 PM · Habana Outpost - Brooklyn, Fort Greene · Free</div>
+<p>Habana Outpost throws Brooklyn its own ball drop: free old-school block party with DJs and margaritas in Fort Greene.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/brooklyn-ball-drop-tickets-2006035034790">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-25" data-name="Time&#x27;s UP! Annual New Year&#x27;s Eve Bike Ride">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/times-up-annual-new-years-eve-bike-ride-tickets-2003571123164">Time&#x27;s UP! Annual New Year&#x27;s Eve Bike Ride</a></h3>
+<div class="meta">9:45 PM · Williamsburg Bridge (Brooklyn Side), Williamsburg · Free</div>
+<p>Ride into 2027: meet 9:45pm at the Williamsburg Bridge (or Washington Sq 10pm, Madison Sq 10:20pm) for a Central Park after-party at Belvedere Castle.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/times-up-annual-new-years-eve-bike-ride-tickets-2003571123164">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-26" data-name="Ice Skating at Bryant Park">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bryantpark.org/calendar/event/nye-bank-of-america-winter-village-ice-skating-rink-at-bryant-park/2026-12-31">Ice Skating at Bryant Park</a></h3>
+<div class="meta">8:00 AM · Bryant Park, Midtown-Times Square · Free</div>
+<p>Free admission on the Winter Village rink (rentals extra); today it closes early at 8pm, so make it a daytime lap.</p>
+<a class="tickets" href="https://bryantpark.org/calendar/event/nye-bank-of-america-winter-village-ice-skating-rink-at-bryant-park/2026-12-31">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-27" data-name="Pour Your Intention | New Year’s Eve Candle Making in Long Island City">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/pour-your-intention-new-years-eve-candle-making-in-long-island-city-tickets-2007907360968">Pour Your Intention | New Year’s Eve Candle Making in Long Island City</a></h3>
+<div class="meta">2:00 PM · 2nd chance candles, Queensbridge-Ravenswood-Dutch Kills · 50</div>
+<p>Blend a scent from 24 fragrances and pour a soy candle for 2027 in LIC, with a wish ceremony while it sets.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/pour-your-intention-new-years-eve-candle-making-in-long-island-city-tickets-2007907360968">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-28" data-name="New Year&#x27;s Eve Meditation &amp; Ceremony">
+<button class="toggle" data-idx="28" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://luma.com/three-2rw6">New Year&#x27;s Eve Meditation &amp; Ceremony</a></h3>
+<div class="meta">10:30 PM · Three Jewels NYC, East Village · 25</div>
+<p>Sober midnight at Three Jewels in the East Village — meditate across the threshold and open your eyes in 2027. Suggested $25, pay what you can.</p>
+<a class="tickets" href="https://luma.com/three-2rw6">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2026-12-31";
+const NAMES = ["Marilyn Maye", "Marc Rebillet", "Elsewhere New Year's Eve: San Pacho, Ben Miller, MARTA, Soraya + more", "New Year's Eve Countdown with Johnny O'Neal Trio", "Abba Lang Syne \u2014 New Year's Celebration", "Zarna Garg: Million Dollar Excuses", "New Year's Eve with The Gotham All-Stars at Gotham Comedy Club", "NYE Presents 2026! (10 PM show)", "New Year's Eve Comedy Celebration at Comedy in Harlem", "The Sacrifice", "So This Is Paris", "Phantom Thread [35mm]", "New Years Eve Cosmic Turtle Drop + Public Domain Film Festival", "August Wilson's Seven Guitars", "Alvin Ailey American Dance Theater", "The Poetry Underground: NYE Speakeasy Open Mic", "The Empire Ball: NYE Masquerade at the Museum of Sex", "New Year's Eve Fireworks in Prospect Park", "New Year's @ the New Museum", "Let Them Drink Champagne: New Year's Eve at Le Boudoir", "NYE Venezuelan Way \u2014 Casa Ora x Lulla's", "Lady Luck: An R&B 30+ NYE Experience", "teagather | a late night teahouse | NYE", "Going Down With the Ship - New Year's Eve at Book Club Bar", "Brooklyn Ball Drop", "Time's UP! Annual New Year's Eve Bike Ride", "Ice Skating at Bryant Park", "Pour Your Intention | New Year\u2019s Eve Candle Making in Long Island City", "New Year's Eve Meditation & Ceremony"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>
