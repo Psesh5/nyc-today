@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Today — Friday, January 1</title>
+<style>
+:root{--ink:#14201A;--gold:#E39A2D;--paper:#F7F2E9;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;}
+.hero{background:var(--ink);color:var(--paper);text-align:center;padding:44px 24px 36px;}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;}
+.hero h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:12px 0 8px;font-weight:normal;}
+.hero p{opacity:.72;font-size:14px;margin:0;}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px 20px 4px;}
+.btn{display:inline-block;border:none;cursor:pointer;padding:11px 24px;border-radius:999px;font-size:14px;font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;text-decoration:none;}
+.btn-dark{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--ink);font-weight:bold;}
+.picks{max-width:640px;margin:14px auto 0;padding:14px 20px;text-align:center;font-size:14px;}
+.picks strong{font-family:Georgia, 'Times New Roman', serif;font-size:18px;}
+.wrap{max-width:680px;margin:0 auto;padding:8px 20px 60px;}
+.cat h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid #d8d2c2;padding:26px 0 10px;margin:0 0 4px;}
+.event{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #e7e1d2;scroll-margin-top:20px;}
+.toggle{background:none;border:none;cursor:pointer;padding:2px 0;align-self:flex-start;}
+.box{display:inline-block;width:22px;height:22px;border:2px solid var(--gold);border-radius:7px;background:#fff;position:relative;transition:background .15s;}
+.toggle[aria-pressed="true"] .box{background:var(--gold);}
+.toggle[aria-pressed="true"] .box::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(42deg);}
+.event-body{flex:1;}
+.event-body h3{font-family:Georgia, 'Times New Roman', serif;font-size:20px;margin:0 0 4px;}
+.event-body h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;}
+.meta{font-size:13px;color:#6b6b6b;margin-bottom:8px;}
+.event-body p{font-size:14.5px;line-height:1.55;color:#333;margin:0 0 10px;}
+.tickets{display:inline-block;background:var(--ink);color:var(--paper);padding:8px 20px;border-radius:999px;text-decoration:none;font-size:13px;}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:34px 24px;font-size:13px;}
+footer .serif{font-family:Georgia, 'Times New Roman', serif;font-size:17px;margin-bottom:8px;}
+footer p{opacity:.62;line-height:1.6;margin:0;}
+</style></head>
+<body>
+<header class="hero">
+<div class="eyebrow">Friday, January 1</div>
+<h1>NYC Today</h1>
+<p>Hand-picked things to do, all happening today. Tap the boxes to track your picks.</p>
+</header>
+<div class="toolbar">
+<button class="btn btn-dark" id="shareBtn">Share →</button>
+<a class="btn btn-gold" href="https://psesh5.github.io/nyc-today/2027-01-01.ics" download>📥 Download .ics</a>
+</div>
+<div class="picks" id="picksBar"><strong>My picks: <span id="pickCount">0</span></strong><br>
+<span style="font-size:13px;color:#6b6b6b;">Tap the boxes above, then send your picks — it shapes tomorrow's recommendations.</span><br><br>
+<button class="btn btn-dark" id="sendBtn">Send my picks to Cosmo →</button>
+</div>
+<main class="wrap">
+
+<section class="cat">
+<h2>Fitness &amp; Outdoors</h2>
+
+<article class="event" id="event-0" data-name="New Year&#x27;s Day Super Hike">
+<button class="toggle" data-idx="0" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="http://www.nycgovparks.org/events/2027/01/01/new-years-day-super-hike">New Year&#x27;s Day Super Hike</a></h3>
+<div class="meta">10:00 AM · Parkside Avenue and South Lake Drive (in Prospect Park), Prospect Park · Free</div>
+<p>Start 2027 on foot: Urban Park Rangers lead a lengthy free hike through Prospect Park&#x27;s hidden corners — dress warm, no registration needed.</p>
+<a class="tickets" href="http://www.nycgovparks.org/events/2027/01/01/new-years-day-super-hike">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-1" data-name="Coney Island Polar Bear Plunge">
+<button class="toggle" data-idx="1" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://runsignup.com/Race/NY/Brooklyn/ConeyIslandPolarBearPlunge">Coney Island Polar Bear Plunge</a></h3>
+<div class="meta">11:00 AM · Coney Island Beach at Stillwell Avenue, Coney Island · Free</div>
+<p>The 124th annual plunge: check-in from 10am at Stillwell Ave, into the Atlantic 11am–1:30pm. Free to join or watch; $30 donation encouraged.</p>
+<a class="tickets" href="https://runsignup.com/Race/NY/Brooklyn/ConeyIslandPolarBearPlunge">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Tours</h2>
+
+<article class="event" id="event-2" data-name="Tastes of Flushing: Culinary and Cultural Tour of Chinatown">
+<button class="toggle" data-idx="2" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/tastes-of-flushing-culinary-and-cultural-tour-of-chinatown-tickets-1982595268819">Tastes of Flushing: Culinary and Cultural Tour of Chinatown</a></h3>
+<div class="meta">11:00 AM · Tai Pan Bakery, Flushing-Willets Point · $25</div>
+<p>A three-hour wander through Flushing&#x27;s Chinatown and Koreatown to a Hindu temple — pork buns, Peking duck, dosas and bubble tea along the way (food paid separately, bring cash).</p>
+<a class="tickets" href="https://www.eventbrite.com/e/tastes-of-flushing-culinary-and-cultural-tour-of-chinatown-tickets-1982595268819">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-3" data-name="New Year&#x27;s Day High Bridge Walking Tour">
+<button class="toggle" data-idx="3" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/new-years-day-high-bridge-walking-tour-tickets-2005723108811">New Year&#x27;s Day High Bridge Walking Tour</a></h3>
+<div class="meta">12:00 PM · High Bridge, Highbridge Park · Free</div>
+<p>Walk NYC&#x27;s oldest standing bridge with the project manager who renovated it — the 1848 Croton Aqueduct span, meeting at 173rd &amp; Amsterdam.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/new-years-day-high-bridge-walking-tour-tickets-2005723108811">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-4" data-name="NYC: Dyker Heights Christmas Lights Bus Tour &amp; Guided Walk">
+<button class="toggle" data-idx="4" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956951267">NYC: Dyker Heights Christmas Lights Bus Tour &amp; Guided Walk</a></h3>
+<div class="meta">4:30 PM · 8216 13th Ave, Dyker Heights · $32.78</div>
+<p>Dyker Heights&#x27; famous holiday lights by bus and on foot, departing 4:30pm from 8216 13th Ave — one of the last nights before they come down.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tour-guided-walk-tickets-2006956951267">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Arts &amp; Play</h2>
+
+<article class="event" id="event-5" data-name="The 53rd Annual New Year&#x27;s Day Marathon">
+<button class="toggle" data-idx="5" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://bookevents.nyc/events/the-53rd-annual-new-years-day-st-marks-church-jan-1-2027-t1800">The 53rd Annual New Year&#x27;s Day Marathon</a></h3>
+<div class="meta">1:00 PM · St. Mark’s Church, East Village · $35</div>
+<p>The Poetry Project&#x27;s beloved marathon: 140+ poets, musicians and performers nonstop from 1pm to midnight in St. Mark&#x27;s Church. Advance tickets may be gone — try the door.</p>
+<a class="tickets" href="https://bookevents.nyc/events/the-53rd-annual-new-years-day-st-marks-church-jan-1-2027-t1800">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-6" data-name="Free Friday Night at the Whitney">
+<button class="toggle" data-idx="6" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://whitney.org/visit/free-admission/free-friday-nights">Free Friday Night at the Whitney</a></h3>
+<div class="meta">5:00 PM · Whitney Museum of American Art, Meatpacking District · Free</div>
+<p>Free admission 5–10pm with a timed ticket — early entries were already gone overnight, so grab a later slot now for Lichtenstein and city views.</p>
+<a class="tickets" href="https://whitney.org/visit/free-admission/free-friday-nights">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-7" data-name="Lightscape at Brooklyn Botanic Garden">
+<button class="toggle" data-idx="7" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.bbg.org/lightscape">Lightscape at Brooklyn Botanic Garden</a></h3>
+<div class="meta">5:00 PM · Brooklyn Botanic Garden, Prospect Heights</div>
+<p>A million-light trail through the Garden after dark, timed entry from the Visitor Center — final weekend, ends Sunday. Adults $29–$44 depending on the night.</p>
+<a class="tickets" href="https://www.bbg.org/lightscape">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-8" data-name="Story-Oke: Sing and Tell">
+<button class="toggle" data-idx="8" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/story-oke-sing-and-tell-tickets-2004965409512">Story-Oke: Sing and Tell</a></h3>
+<div class="meta">9:30 PM · Caveat, Lower East Side · $18.76</div>
+<p>Part karaoke, part confessional at Caveat: storytellers share the tale behind a song, then sing it — audience stories welcome too.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/story-oke-sing-and-tell-tickets-2004965409512">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Music</h2>
+
+<article class="event" id="event-9" data-name="The World Famous Harlem Gospel Choir">
+<button class="toggle" data-idx="9" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030303">The World Famous Harlem Gospel Choir</a></h3>
+<div class="meta">1:30 PM · Blue Note Jazz Club, Greenwich Village · $38.24</div>
+<p>Gospel brunch at the Blue Note to open the year — doors at noon, $20 brunch minimum, first-come seating.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030303">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-10" data-name="Marilyn Maye">
+<button class="toggle" data-idx="10" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15007663">Marilyn Maye</a></h3>
+<div class="meta">7:00 PM · Birdland Theater, Hell&#x27;s Kitchen · $66.36</div>
+<p>Eight decades in, Marilyn Maye is still the Great American Songbook&#x27;s sharpest storyteller — an early Birdland set, done by 8:15.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/15007663">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-11" data-name="BrownstoneJAZZ FEST CONCERT SERIES">
+<button class="toggle" data-idx="11" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/brownstonejazz-fest-concert-series-brownstonejazz-tickets/14422864">BrownstoneJAZZ FEST CONCERT SERIES</a></h3>
+<div class="meta">7:30 PM · BrownstoneJAZZ, Bedford-Stuyvesant (West) · $55.3</div>
+<p>Intimate acoustic jazz in a restored Bed-Stuy brownstone — dress to impress, BYOB, doors 7pm. It sells out fast.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/brownstonejazz-fest-concert-series-brownstonejazz-tickets/14422864">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-12" data-name="Dezron Douglas &amp; Kinship ft. Donny McCaslin, Adam Rogers, Joe Dyson">
+<button class="toggle" data-idx="12" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketweb.com/event/a-phish-after-party-dezron-the-pocket-jazz-club-tickets/14454754">Dezron Douglas &amp; Kinship ft. Donny McCaslin, Adam Rogers, Joe Dyson</a></h3>
+<div class="meta">10:00 PM · The Pocket Jazz Club, Midtown-Times Square · $30</div>
+<p>Dezron Douglas &amp; Kinship with Donny McCaslin and Adam Rogers at The Pocket — a Phish after-party in all but name, late set at 11:59 too.</p>
+<a class="tickets" href="https://www.ticketweb.com/event/a-phish-after-party-dezron-the-pocket-jazz-club-tickets/14454754">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-13" data-name="New Year&#x27;s Day: Soul Summit">
+<button class="toggle" data-idx="13" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/new-years-day-soul-summit-tickets-2004449764203">New Year&#x27;s Day: Soul Summit</a></h3>
+<div class="meta">11:00 PM · Elsewhere, Bushwick · $20</div>
+<p>Soul Summit&#x27;s house-and-disco New Year&#x27;s Day party at Elsewhere, 11pm–3am, 21+. Tickets start at $20.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/new-years-day-soul-summit-tickets-2004449764203">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Comedy</h2>
+
+<article class="event" id="event-14" data-name="The Gotham All-Stars at Gotham Comedy Club">
+<button class="toggle" data-idx="14" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://gothamcomedyclub.com/events/the-gotham-all-stars2526uye5rxp">The Gotham All-Stars at Gotham Comedy Club</a></h3>
+<div class="meta">7:30 PM · Gotham Comedy Club, Chelsea-Hudson Yards</div>
+<p>Gotham&#x27;s all-star showcase — Netflix, HBO and late-night comics in Chelsea, two-drink minimum.</p>
+<a class="tickets" href="https://gothamcomedyclub.com/events/the-gotham-all-stars2526uye5rxp">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-15" data-name="Comic Strip Live: Tom Van Horn, Subhah Agarwal, Dan Naturman, Mike Yard &amp; Brian McFadden">
+<button class="toggle" data-idx="15" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/tom-van-horn-subhah-agarwal-dan-naturman-mike-yard-brian-mcfadden-tickets-2005945437803">Comic Strip Live: Tom Van Horn, Subhah Agarwal, Dan Naturman, Mike Yard &amp; Brian McFadden</a></h3>
+<div class="meta">8:00 PM · Comic Strip Live, Upper East Side-Yorkville · $25.71</div>
+<p>Comic Strip Live celebrates 50 years with Subhah Agarwal, Dan Naturman, Mike Yard and more — doors 7:30, two-item minimum.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/tom-van-horn-subhah-agarwal-dan-naturman-mike-yard-brian-mcfadden-tickets-2005945437803">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-16" data-name="Black Cat Fridays: Stand-Up Comedy">
+<button class="toggle" data-idx="16" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/black-cat-fridays-stand-up-comedy-tickets-1990458646393">Black Cat Fridays: Stand-Up Comedy</a></h3>
+<div class="meta">9:00 PM · Black Cat LES, Lower East Side · $17.85</div>
+<p>Black Cat&#x27;s packed LES room opens 2027 with Kate Willett, Carmen Lagala, Jenny Tian and more — arrive by 8:45 for a seat.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/black-cat-fridays-stand-up-comedy-tickets-1990458646393">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-17" data-name="Live at the Barbershop: Friday Night Stand-Up (BYOB)">
+<button class="toggle" data-idx="17" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/live-at-the-barbershop-friday-night-stand-up-comedy-in-new-york-city-byob-tickets-2007727682545">Live at the Barbershop: Friday Night Stand-Up (BYOB)</a></h3>
+<div class="meta">10:00 PM · Original Barbershop, 174 East 2nd Street, East Village · $20</div>
+<p>Secret-lineup stand-up inside a real East Village barbershop, 21+, bring your own drinks — past drop-ins include some very big names.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/live-at-the-barbershop-friday-night-stand-up-comedy-in-new-york-city-byob-tickets-2007727682545">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Film</h2>
+
+<article class="event" id="event-18" data-name="Tabu: A Story of the South Seas">
+<button class="toggle" data-idx="18" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/">Tabu: A Story of the South Seas</a></h3>
+<div class="meta">3:45 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Murnau&#x27;s final film, shot in Tahiti with Robert Flaherty — a luminous 35mm matinee at Metrograph.</p>
+<a class="tickets" href="https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-19" data-name="Magnolia">
+<button class="toggle" data-idx="19" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://metrograph.com/film/9999001240-magnolia/">Magnolia</a></h3>
+<div class="meta">6:30 PM · Metrograph, Chinatown-Two Bridges</div>
+<p>Paul Thomas Anderson&#x27;s three-hour mosaic of Valley desperation and Aimee Mann songs, on 35mm. It still rains frogs.</p>
+<a class="tickets" href="https://metrograph.com/film/9999001240-magnolia/">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-20" data-name="Raise The Red Lantern">
+<button class="toggle" data-idx="20" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://filmforum.org/film/raise-the-red-lantern">Raise The Red Lantern</a></h3>
+<div class="meta">7:50 PM · Film Forum, SoHo-Little Italy-Hudson Square · $15</div>
+<p>Zhang Yimou and Gong Li&#x27;s concubine drama returns in a 4K restoration for its 35th anniversary — also at 12:30 and 3:10.</p>
+<a class="tickets" href="https://filmforum.org/film/raise-the-red-lantern">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Theater</h2>
+
+<article class="event" id="event-21" data-name="Christmas Spectacular Starring The Radio City Rockettes">
+<button class="toggle" data-idx="21" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-01-01-2027/event/3C006457CD7A1E70">Christmas Spectacular Starring The Radio City Rockettes</a></h3>
+<div class="meta">1:00 PM · Radio City Music Hall, Midtown-Times Square</div>
+<p>The Rockettes&#x27; Christmas Spectacular, New Year&#x27;s Day edition — also at 4pm and 7pm, near the end of the run.</p>
+<a class="tickets" href="https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-new-york-01-01-2027/event/3C006457CD7A1E70">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-22" data-name="Much Ado About Nothing">
+<button class="toggle" data-idx="22" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-01-01-2027/event/Z1r9uZruZqGZ17JbqN">Much Ado About Nothing</a></h3>
+<div class="meta">7:00 PM · Winter Garden Theatre, Midtown-Times Square</div>
+<p>Shakespeare&#x27;s sparring lovers on Broadway at the Winter Garden — a bright way to start the year.</p>
+<a class="tickets" href="https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-01-01-2027/event/Z1r9uZruZqGZ17JbqN">Tickets &amp; info →</a>
+</div>
+</article>
+<article class="event" id="event-23" data-name="A Christmas Carol at the Merchant&#x27;s House">
+<button class="toggle" data-idx="23" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.summonersensemble.org/a-christmas-carol-at-the-merchantrsquos-house-schedule.html">A Christmas Carol at the Merchant&#x27;s House</a></h3>
+<div class="meta">7:00 PM · Merchant&#x27;s House Museum, NoHo · $50</div>
+<p>Dickens performed by candlelight in the Merchant&#x27;s House&#x27;s intact 1832 parlour — John Kevin Jones tonight, reception at 6pm. $50–$130.</p>
+<a class="tickets" href="https://www.summonersensemble.org/a-christmas-carol-at-the-merchantrsquos-house-schedule.html">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Classes &amp; Workshops</h2>
+
+<article class="event" id="event-24" data-name="Latte Art &amp; Espresso Basics with Milton - Fridays 3 PM">
+<button class="toggle" data-idx="24" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/latte-art-espresso-basics-with-milton-fridays-3-pm-tickets-2005393588206">Latte Art &amp; Espresso Basics with Milton - Fridays 3 PM</a></h3>
+<div class="meta">3:00 PM · Williamsburg workshop (address after booking), Williamsburg · $60.54</div>
+<p>Ninety hands-on minutes in Williamsburg: pull shots, steam milk, pour your first latte art on commercial machines.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/latte-art-espresso-basics-with-milton-fridays-3-pm-tickets-2005393588206">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Talks</h2>
+
+<article class="event" id="event-25" data-name="New Chapter: Coffee, Dialogue &amp; 2027">
+<button class="toggle" data-idx="25" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/new-chapter-coffee-dialogue-2027-tickets-2005997404236">New Chapter: Coffee, Dialogue &amp; 2027</a></h3>
+<div class="meta">2:00 PM · Paris Baguette, Brooklyn Heights · Free</div>
+<p>A free, low-key Brooklyn Heights coffee chat about what&#x27;s next in 2027 — community accountability instead of resolutions.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/new-chapter-coffee-dialogue-2027-tickets-2005997404236">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Meetups &amp; Mixers</h2>
+
+<article class="event" id="event-26" data-name="Brooklyn Book Club: Read your book and then meet some people! BYO Book!">
+<button class="toggle" data-idx="26" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-tickets-2007772112436">Brooklyn Book Club: Read your book and then meet some people! BYO Book!</a></h3>
+<div class="meta">6:00 PM · The Tiny Cupboard, Bushwick · Free</div>
+<p>Bring any book to The Tiny Cupboard, read a while in the board-game bar, then talk about it with fellow readers. Free; buy a drink.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then-meet-some-people-byo-book-tickets-2007772112436">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+<section class="cat">
+<h2>Trivia &amp; Games</h2>
+
+<article class="event" id="event-27" data-name="Trivia Night at The Grey Dog (Columbus Circle)">
+<button class="toggle" data-idx="27" aria-label="Track this event" aria-pressed="false"><span class="box"></span></button>
+<div class="event-body">
+<h3><a href="https://www.eventbrite.com/e/trivia-night-at-the-grey-dog-columbus-circle-tickets-1989364093556">Trivia Night at The Grey Dog (Columbus Circle)</a></h3>
+<div class="meta">7:00 PM · The Grey Dog - Columbus Circle, Hell&#x27;s Kitchen · Free</div>
+<p>King Trivia at the Columbus Circle Grey Dog — free to play, walk-ins welcome, prizes for the sharp.</p>
+<a class="tickets" href="https://www.eventbrite.com/e/trivia-night-at-the-grey-dog-columbus-circle-tickets-1989364093556">Tickets &amp; info →</a>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="serif">Hand-picked for you by your NYC concierge.</div>
+<p>Your picks are tracked when you send them —<br>tomorrow's digest learns what you love.</p>
+</footer>
+<script>
+const DATE = "2027-01-01";
+const NAMES = ["New Year's Day Super Hike", "Coney Island Polar Bear Plunge", "Tastes of Flushing: Culinary and Cultural Tour of Chinatown", "New Year's Day High Bridge Walking Tour", "NYC: Dyker Heights Christmas Lights Bus Tour & Guided Walk", "The 53rd Annual New Year's Day Marathon", "Free Friday Night at the Whitney", "Lightscape at Brooklyn Botanic Garden", "Story-Oke: Sing and Tell", "The World Famous Harlem Gospel Choir", "Marilyn Maye", "BrownstoneJAZZ FEST CONCERT SERIES", "Dezron Douglas & Kinship ft. Donny McCaslin, Adam Rogers, Joe Dyson", "New Year's Day: Soul Summit", "The Gotham All-Stars at Gotham Comedy Club", "Comic Strip Live: Tom Van Horn, Subhah Agarwal, Dan Naturman, Mike Yard & Brian McFadden", "Black Cat Fridays: Stand-Up Comedy", "Live at the Barbershop: Friday Night Stand-Up (BYOB)", "Tabu: A Story of the South Seas", "Magnolia", "Raise The Red Lantern", "Christmas Spectacular Starring The Radio City Rockettes", "Much Ado About Nothing", "A Christmas Carol at the Merchant's House", "Latte Art & Espresso Basics with Milton - Fridays 3 PM", "New Chapter: Coffee, Dialogue & 2027", "Brooklyn Book Club: Read your book and then meet some people! BYO Book!", "Trivia Night at The Grey Dog (Columbus Circle)"];
+const KEY = "nyc-picks-" + DATE;
+let picks = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+function render() {
+  document.querySelectorAll(".toggle").forEach(btn => {
+    const on = picks.has(btn.dataset.idx);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  document.getElementById("pickCount").textContent = picks.size;
+  localStorage.setItem(KEY, JSON.stringify([...picks]));
+}
+document.querySelectorAll(".toggle").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.idx;
+    picks.has(id) ? picks.delete(id) : picks.add(id);
+    render();
+  });
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const data = {title: document.title, text: "Today's NYC picks", url: location.href};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(location.href); alert("Link copied — paste it anywhere to share."); }
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+  if (!picks.size) { alert("Tap a few boxes first, then send your picks."); return; }
+  const list = [...picks].sort().map(i => "• " + NAMES[+i]).join("\n");
+  const subject = encodeURIComponent("Re: NYC today — my picks");
+  const body = encodeURIComponent("My picks for " + DATE + ":\n\n" + list + "\n\n— sent from my NYC Today page");
+  location.href = "mailto:pseshadri91@gmail.com?subject=" + subject + "&body=" + body;
+});
+render();
+</script>
+</body></html>

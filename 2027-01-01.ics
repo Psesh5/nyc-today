@@ -1,0 +1,491 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Concierge//Daily Digest//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nyc-20270101-0@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T120000
+SUMMARY:New Year's Day Super Hike
+LOCATION:Parkside Avenue and South Lake Drive (in Prospect Park)\, Prospect
+ 
+ Park
+DESCRIPTION:Start 2027 on foot: Urban Park Rangers lead a lengthy free hike
+ 
+ through Prospect Park's hidden corners — dress warm\, no registration ne
+ 
+eded. Tickets & info: http://www.nycgovparks.org/events/2027/01/01/new-year
+ 
+s-day-super-hike
+URL:http://www.nycgovparks.org/events/2027/01/01/new-years-day-super-hike
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-1@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T130000
+SUMMARY:Coney Island Polar Bear Plunge
+LOCATION:Coney Island Beach at Stillwell Avenue\, Coney Island
+DESCRIPTION:The 124th annual plunge: check-in from 10am at Stillwell Ave\, 
+ 
+into the Atlantic 11am–1:30pm. Free to join or watch\; $30 donation encou
+ 
+raged. Tickets & info: https://runsignup.com/Race/NY/Brooklyn/ConeyIslandPo
+ 
+larBearPlunge
+URL:https://runsignup.com/Race/NY/Brooklyn/ConeyIslandPolarBearPlunge
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-2@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T130000
+SUMMARY:Tastes of Flushing: Culinary and Cultural Tour of Chinatown
+LOCATION:Tai Pan Bakery\, Flushing-Willets Point
+DESCRIPTION:A three-hour wander through Flushing's Chinatown and Koreatown 
+ 
+to a Hindu temple — pork buns\, Peking duck\, dosas and bubble tea along 
+ 
+the way (food paid separately\, bring cash). Tickets & info: https://www.ev
+ 
+entbrite.com/e/tastes-of-flushing-culinary-and-cultural-tour-of-chinatown-t
+ 
+ickets-1982595268819
+URL:https://www.eventbrite.com/e/tastes-of-flushing-culinary-and-cultural-t
+ 
+our-of-chinatown-tickets-1982595268819
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-3@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T140000
+SUMMARY:New Year's Day High Bridge Walking Tour
+LOCATION:High Bridge\, Highbridge Park
+DESCRIPTION:Walk NYC's oldest standing bridge with the project manager who 
+ 
+renovated it — the 1848 Croton Aqueduct span\, meeting at 173rd & Amsterd
+ 
+am. Tickets & info: https://www.eventbrite.com/e/new-years-day-high-bridge-
+ 
+walking-tour-tickets-2005723108811
+URL:https://www.eventbrite.com/e/new-years-day-high-bridge-walking-tour-tic
+ 
+kets-2005723108811
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-4@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T163000
+DTEND;TZID=America/New_York:20270101T183000
+SUMMARY:NYC: Dyker Heights Christmas Lights Bus Tour & Guided Walk
+LOCATION:8216 13th Ave\, Dyker Heights
+DESCRIPTION:Dyker Heights' famous holiday lights by bus and on foot\, depar
+ 
+ting 4:30pm from 8216 13th Ave — one of the last nights before they come 
+ 
+down. Tickets & info: https://www.eventbrite.com/e/nyc-dyker-heights-christ
+ 
+mas-lights-bus-tour-guided-walk-tickets-2006956951267
+URL:https://www.eventbrite.com/e/nyc-dyker-heights-christmas-lights-bus-tou
+ 
+r-guided-walk-tickets-2006956951267
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-5@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T130000
+DTEND;TZID=America/New_York:20270101T150000
+SUMMARY:The 53rd Annual New Year's Day Marathon
+LOCATION:St. Mark’s Church\, East Village
+DESCRIPTION:The Poetry Project's beloved marathon: 140+ poets\, musicians a
+ 
+nd performers nonstop from 1pm to midnight in St. Mark's Church. Advance ti
+ 
+ckets may be gone — try the door. Tickets & info: https://bookevents.nyc/
+ 
+events/the-53rd-annual-new-years-day-st-marks-church-jan-1-2027-t1800
+URL:https://bookevents.nyc/events/the-53rd-annual-new-years-day-st-marks-ch
+ 
+urch-jan-1-2027-t1800
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-6@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T190000
+SUMMARY:Free Friday Night at the Whitney
+LOCATION:Whitney Museum of American Art\, Meatpacking District
+DESCRIPTION:Free admission 5–10pm with a timed ticket — early entries w
+ 
+ere already gone overnight\, so grab a later slot now for Lichtenstein and 
+ 
+city views. Tickets & info: https://whitney.org/visit/free-admission/free-f
+ 
+riday-nights
+URL:https://whitney.org/visit/free-admission/free-friday-nights
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-7@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T190000
+SUMMARY:Lightscape at Brooklyn Botanic Garden
+LOCATION:Brooklyn Botanic Garden\, Prospect Heights
+DESCRIPTION:A million-light trail through the Garden after dark\, timed ent
+ 
+ry from the Visitor Center — final weekend\, ends Sunday. Adults $29–$4
+ 
+4 depending on the night. Tickets & info: https://www.bbg.org/lightscape
+URL:https://www.bbg.org/lightscape
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-8@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T213000
+DTEND;TZID=America/New_York:20270101T233000
+SUMMARY:Story-Oke: Sing and Tell
+LOCATION:Caveat\, Lower East Side
+DESCRIPTION:Part karaoke\, part confessional at Caveat: storytellers share 
+ 
+the tale behind a song\, then sing it — audience stories welcome too. Tic
+ 
+kets & info: https://www.eventbrite.com/e/story-oke-sing-and-tell-tickets-2
+ 
+004965409512
+URL:https://www.eventbrite.com/e/story-oke-sing-and-tell-tickets-2004965409
+ 
+512
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-9@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T133000
+DTEND;TZID=America/New_York:20270101T153000
+SUMMARY:The World Famous Harlem Gospel Choir
+LOCATION:Blue Note Jazz Club\, Greenwich Village
+DESCRIPTION:Gospel brunch at the Blue Note to open the year — doors at no
+ 
+on\, $20 brunch minimum\, first-come seating. Tickets & info: https://www.t
+ 
+icketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-ticke
+ 
+ts/15030303
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-not
+ 
+e-jazz-club-tickets/15030303
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-10@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T210000
+SUMMARY:Marilyn Maye
+LOCATION:Birdland Theater\, Hell's Kitchen
+DESCRIPTION:Eight decades in\, Marilyn Maye is still the Great American Son
+ 
+gbook's sharpest storyteller — an early Birdland set\, done by 8:15. Tick
+ 
+ets & info: https://www.ticketweb.com/event/marilyn-maye-birdland-theater-t
+ 
+ickets/15007663
+URL:https://www.ticketweb.com/event/marilyn-maye-birdland-theater-tickets/1
+ 
+5007663
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-11@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T213000
+SUMMARY:BrownstoneJAZZ FEST CONCERT SERIES
+LOCATION:BrownstoneJAZZ\, Bedford-Stuyvesant (West)
+DESCRIPTION:Intimate acoustic jazz in a restored Bed-Stuy brownstone — dr
+ 
+ess to impress\, BYOB\, doors 7pm. It sells out fast. Tickets & info: https
+ 
+://www.ticketweb.com/event/brownstonejazz-fest-concert-series-brownstonejaz
+ 
+z-tickets/14422864
+URL:https://www.ticketweb.com/event/brownstonejazz-fest-concert-series-brow
+ 
+nstonejazz-tickets/14422864
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-12@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T220000
+DTEND;TZID=America/New_York:20270102T000000
+SUMMARY:Dezron Douglas & Kinship ft. Donny McCaslin\, Adam Rogers\, Joe Dys
+ 
+on
+LOCATION:The Pocket Jazz Club\, Midtown-Times Square
+DESCRIPTION:Dezron Douglas & Kinship with Donny McCaslin and Adam Rogers at
+ 
+ The Pocket — a Phish after-party in all but name\, late set at 11:59 too
+ 
+. Tickets & info: https://www.ticketweb.com/event/a-phish-after-party-dezro
+ 
+n-the-pocket-jazz-club-tickets/14454754
+URL:https://www.ticketweb.com/event/a-phish-after-party-dezron-the-pocket-j
+ 
+azz-club-tickets/14454754
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-13@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T230000
+DTEND;TZID=America/New_York:20270102T010000
+SUMMARY:New Year's Day: Soul Summit
+LOCATION:Elsewhere\, Bushwick
+DESCRIPTION:Soul Summit's house-and-disco New Year's Day party at Elsewhere
+ 
+\, 11pm–3am\, 21+. Tickets start at $20. Tickets & info: https://www.even
+ 
+tbrite.com/e/new-years-day-soul-summit-tickets-2004449764203
+URL:https://www.eventbrite.com/e/new-years-day-soul-summit-tickets-20044497
+ 
+64203
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-14@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T213000
+SUMMARY:The Gotham All-Stars at Gotham Comedy Club
+LOCATION:Gotham Comedy Club\, Chelsea-Hudson Yards
+DESCRIPTION:Gotham's all-star showcase — Netflix\, HBO and late-night com
+ 
+ics in Chelsea\, two-drink minimum. Tickets & info: https://gothamcomedyclu
+ 
+b.com/events/the-gotham-all-stars2526uye5rxp
+URL:https://gothamcomedyclub.com/events/the-gotham-all-stars2526uye5rxp
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-15@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T220000
+SUMMARY:Comic Strip Live: Tom Van Horn\, Subhah Agarwal\, Dan Naturman\, Mi
+ 
+ke Yard & Brian McFadden
+LOCATION:Comic Strip Live\, Upper East Side-Yorkville
+DESCRIPTION:Comic Strip Live celebrates 50 years with Subhah Agarwal\, Dan 
+ 
+Naturman\, Mike Yard and more — doors 7:30\, two-item minimum. Tickets & 
+ 
+info: https://www.eventbrite.com/e/tom-van-horn-subhah-agarwal-dan-naturman
+ 
+-mike-yard-brian-mcfadden-tickets-2005945437803
+URL:https://www.eventbrite.com/e/tom-van-horn-subhah-agarwal-dan-naturman-m
+ 
+ike-yard-brian-mcfadden-tickets-2005945437803
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-16@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T210000
+DTEND;TZID=America/New_York:20270101T230000
+SUMMARY:Black Cat Fridays: Stand-Up Comedy
+LOCATION:Black Cat LES\, Lower East Side
+DESCRIPTION:Black Cat's packed LES room opens 2027 with Kate Willett\, Carm
+ 
+en Lagala\, Jenny Tian and more — arrive by 8:45 for a seat. Tickets & in
+ 
+fo: https://www.eventbrite.com/e/black-cat-fridays-stand-up-comedy-tickets-
+ 
+1990458646393
+URL:https://www.eventbrite.com/e/black-cat-fridays-stand-up-comedy-tickets-
+ 
+1990458646393
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-17@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T220000
+DTEND;TZID=America/New_York:20270102T000000
+SUMMARY:Live at the Barbershop: Friday Night Stand-Up (BYOB)
+LOCATION:Original Barbershop\, 174 East 2nd Street\, East Village
+DESCRIPTION:Secret-lineup stand-up inside a real East Village barbershop\, 
+ 
+21+\, bring your own drinks — past drop-ins include some very big names. 
+ 
+Tickets & info: https://www.eventbrite.com/e/live-at-the-barbershop-friday-
+ 
+night-stand-up-comedy-in-new-york-city-byob-tickets-2007727682545
+URL:https://www.eventbrite.com/e/live-at-the-barbershop-friday-night-stand-
+ 
+up-comedy-in-new-york-city-byob-tickets-2007727682545
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-18@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T154500
+DTEND;TZID=America/New_York:20270101T174500
+SUMMARY:Tabu: A Story of the South Seas
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Murnau's final film\, shot in Tahiti with Robert Flaherty — a
+ 
+ luminous 35mm matinee at Metrograph. Tickets & info: https://metrograph.co
+ 
+m/film/9999005160-tabu-a-story-of-the-south-seas/
+URL:https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-19@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T203000
+SUMMARY:Magnolia
+LOCATION:Metrograph\, Chinatown-Two Bridges
+DESCRIPTION:Paul Thomas Anderson's three-hour mosaic of Valley desperation 
+ 
+and Aimee Mann songs\, on 35mm. It still rains frogs. Tickets & info: https
+ 
+://metrograph.com/film/9999001240-magnolia/
+URL:https://metrograph.com/film/9999001240-magnolia/
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-20@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T195000
+DTEND;TZID=America/New_York:20270101T215000
+SUMMARY:Raise The Red Lantern
+LOCATION:Film Forum\, SoHo-Little Italy-Hudson Square
+DESCRIPTION:Zhang Yimou and Gong Li's concubine drama returns in a 4K resto
+ 
+ration for its 35th anniversary — also at 12:30 and 3:10. Tickets & info:
+ 
+ https://filmforum.org/film/raise-the-red-lantern
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-21@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T130000
+DTEND;TZID=America/New_York:20270101T150000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+LOCATION:Radio City Music Hall\, Midtown-Times Square
+DESCRIPTION:The Rockettes' Christmas Spectacular\, New Year's Day edition 
+ 
+ also at 4pm and 7pm\, near the end of the run. Tickets & info: https://w
+ 
+ww.ticketmaster.com/christmas-spectacular-starring-the-radio-city-new-york-
+ 
+new-york-01-01-2027/event/3C006457CD7A1E70
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-c
+ 
+ity-new-york-new-york-01-01-2027/event/3C006457CD7A1E70
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-22@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T210000
+SUMMARY:Much Ado About Nothing
+LOCATION:Winter Garden Theatre\, Midtown-Times Square
+DESCRIPTION:Shakespeare's sparring lovers on Broadway at the Winter Garden 
+ 
+— a bright way to start the year. Tickets & info: https://www.ticketmaste
+ 
+r.com/much-ado-about-nothing-new-york-new-york-01-01-2027/event/Z1r9uZruZqG
+ 
+Z17JbqN
+URL:https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-0
+ 
+1-01-2027/event/Z1r9uZruZqGZ17JbqN
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-23@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T210000
+SUMMARY:A Christmas Carol at the Merchant's House
+LOCATION:Merchant's House Museum\, NoHo
+DESCRIPTION:Dickens performed by candlelight in the Merchant's House's inta
+ 
+ct 1832 parlour — John Kevin Jones tonight\, reception at 6pm. $50–$130
+ 
+. Tickets & info: https://www.summonersensemble.org/a-christmas-carol-at-th
+ 
+e-merchantrsquos-house-schedule.html
+URL:https://www.summonersensemble.org/a-christmas-carol-at-the-merchantrsqu
+ 
+os-house-schedule.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-24@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:Latte Art & Espresso Basics with Milton - Fridays 3 PM
+LOCATION:Williamsburg workshop (address after booking)\, Williamsburg
+DESCRIPTION:Ninety hands-on minutes in Williamsburg: pull shots\, steam mil
+ 
+k\, pour your first latte art on commercial machines. Tickets & info: https
+ 
+://www.eventbrite.com/e/latte-art-espresso-basics-with-milton-fridays-3-pm-
+ 
+tickets-2005393588206
+URL:https://www.eventbrite.com/e/latte-art-espresso-basics-with-milton-frid
+ 
+ays-3-pm-tickets-2005393588206
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-25@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T160000
+SUMMARY:New Chapter: Coffee\, Dialogue & 2027
+LOCATION:Paris Baguette\, Brooklyn Heights
+DESCRIPTION:A free\, low-key Brooklyn Heights coffee chat about what's next
+ 
+ in 2027 — community accountability instead of resolutions. Tickets & inf
+ 
+o: https://www.eventbrite.com/e/new-chapter-coffee-dialogue-2027-tickets-20
+ 
+05997404236
+URL:https://www.eventbrite.com/e/new-chapter-coffee-dialogue-2027-tickets-2
+ 
+005997404236
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-26@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T200000
+SUMMARY:Brooklyn Book Club: Read your book and then meet some people! BYO B
+ 
+ook!
+LOCATION:The Tiny Cupboard\, Bushwick
+DESCRIPTION:Bring any book to The Tiny Cupboard\, read a while in the board
+ 
+-game bar\, then talk about it with fellow readers. Free\; buy a drink. Tic
+ 
+kets & info: https://www.eventbrite.com/e/brooklyn-book-club-read-your-book
+ 
+-and-then-meet-some-people-byo-book-tickets-2007772112436
+URL:https://www.eventbrite.com/e/brooklyn-book-club-read-your-book-and-then
+ 
+-meet-some-people-byo-book-tickets-2007772112436
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-20270101-27@concierge
+DTSTAMP:20270101T125959Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T210000
+SUMMARY:Trivia Night at The Grey Dog (Columbus Circle)
+LOCATION:The Grey Dog - Columbus Circle\, Hell's Kitchen
+DESCRIPTION:King Trivia at the Columbus Circle Grey Dog — free to play\, 
+ 
+walk-ins welcome\, prizes for the sharp. Tickets & info: https://www.eventb
+ 
+rite.com/e/trivia-night-at-the-grey-dog-columbus-circle-tickets-19893640935
+ 
+56
+URL:https://www.eventbrite.com/e/trivia-night-at-the-grey-dog-columbus-circ
+ 
+le-tickets-1989364093556
+END:VEVENT
+END:VCALENDAR
